@@ -36,15 +36,18 @@ films:
     title: "Clayface"
     year: 2026
     letterboxd_url: "https://letterboxd.com/daniel_wipert/film/clayface/"
-    director: "[Director]"
-    country: "[Country]"
-    runtime: 0
-    language: "[Language]"
-    writers: "[Writers]"
-    stars: "[Stars]"
-    cinematographer: "[Cinematographer]"
+    still: "img/stills/clayface.jpg"
+    tmdb_id: 1400940
+    director: "James Watkins"
+    country: "USA"
+    runtime: 109
+    language: "English"
+    writers: "Mike Flanagan, Hossein Amini"
+    stars: "Tom Rhys Harries, Naomi Ackie, Eddie Marsan, Max Minghella"
+    cinematographer: "Rob Hardy"
+    production: "DC Studios, Domain Entertainment"
     distributor: "[Distributor]"
-    trailer_url: ""
+    trailer_url: "https://www.youtube.com/watch?v=f7jlCqdtwdM"
     where_to_watch: []
     standfirst: "[One sentence on why this film made the list.]"
     pull_quote: ""
@@ -56,16 +59,19 @@ films:
     title: "Mother Mary"
     year: 2026
     letterboxd_url: "https://letterboxd.com/daniel_wipert/film/mother-mary-2026/"
-    director: "[Director]"
-    country: "[Country]"
-    runtime: 0
-    language: "[Language]"
-    writers: "[Writers]"
-    stars: "[Stars]"
-    cinematographer: "[Cinematographer]"
+    still: "img/stills/mother-mary-2026.jpg"
+    tmdb_id: 1102883
+    director: "David Lowery"
+    country: "USA / Germany"
+    runtime: 112
+    language: "English"
+    writers: "David Lowery"
+    stars: "Anne Hathaway, Michaela Coel, Hunter Schafer, FKA twigs"
+    cinematographer: "Andrew Droz Palermo, Rina Yang"
+    production: "A24, Augenschein Filmproduktion"
     distributor: "[Distributor]"
-    trailer_url: ""
-    where_to_watch: []
+    trailer_url: "https://www.youtube.com/watch?v=aqYHOsuje1E"
+    where_to_watch: [{"label": "HBO Max Amazon Channel", "url": "https://www.themoviedb.org/movie/1102883-mother-mary/watch?locale=US"}, {"label": "HBO Max", "url": "https://www.themoviedb.org/movie/1102883-mother-mary/watch?locale=US"}]
     standfirst: "[One sentence on why this film made the list.]"
     pull_quote: ""
     essay: |
@@ -118,16 +124,19 @@ films:
     title: "The Housemaid"
     year: 2025
     letterboxd_url: "https://letterboxd.com/daniel_wipert/film/the-housemaid-2025/"
-    director: "[Director]"
-    country: "[Country]"
-    runtime: 0
-    language: "[Language]"
-    writers: "[Writers]"
-    stars: "[Stars]"
-    cinematographer: "[Cinematographer]"
+    still: "img/stills/the-housemaid-2025.jpg"
+    tmdb_id: 1368166
+    director: "Paul Feig"
+    country: "USA"
+    runtime: 131
+    language: "English"
+    writers: "Rebecca Sonnenshine"
+    stars: "Sydney Sweeney, Amanda Seyfried, Brandon Sklenar, Michele Morrone"
+    cinematographer: "John Schwartzman"
+    production: "Lionsgate, Media Capital Technologies"
     distributor: "[Distributor]"
-    trailer_url: ""
-    where_to_watch: []
+    trailer_url: "https://www.youtube.com/watch?v=BqWH0KDqm3U"
+    where_to_watch: [{"label": "HBO Max Amazon Channel", "url": "https://www.themoviedb.org/movie/1368166-the-housemaid/watch?locale=US"}, {"label": "Starz Amazon Channel", "url": "https://www.themoviedb.org/movie/1368166-the-housemaid/watch?locale=US"}, {"label": "HBO Max", "url": "https://www.themoviedb.org/movie/1368166-the-housemaid/watch?locale=US"}]
     standfirst: "Erotic Thrillers are back baby."
     pull_quote: ""
     essay: |
@@ -138,15 +147,18 @@ films:
     title: "Resident Evil"
     year: 2026
     letterboxd_url: "https://letterboxd.com/daniel_wipert/film/resident-evil-2026/"
-    director: "[Director]"
-    country: "[Country]"
-    runtime: 0
-    language: "[Language]"
-    writers: "[Writers]"
-    stars: "[Stars]"
-    cinematographer: "[Cinematographer]"
+    still: "img/stills/resident-evil-2026.jpg"
+    tmdb_id: 1423191
+    director: "Zach Cregger"
+    country: "USA / Germany"
+    runtime: 94
+    language: "English"
+    writers: "Shay Hatten, Zach Cregger"
+    stars: "Austin Abrams, Paul Walter Hauser, Kali Reis, Zach Cherry"
+    cinematographer: "Dariusz Wolski"
+    production: "Constantin Film, Subconscious"
     distributor: "[Distributor]"
-    trailer_url: ""
+    trailer_url: "https://www.youtube.com/watch?v=mNd1gb19A-c"
     where_to_watch: []
     standfirst: "A rushed narrative tributary of the Resident Evil franchise is fun romp before it runs dry"
     pull_quote: ""
@@ -210,16 +222,19 @@ films:
     title: "Idiots"
     year: 2026
     letterboxd_url: "https://letterboxd.com/daniel_wipert/film/idiots-2026/"
-    director: "[Director]"
-    country: "[Country]"
-    runtime: 0
-    language: "[Language]"
-    writers: "[Writers]"
-    stars: "[Stars]"
-    cinematographer: "[Cinematographer]"
+    still: "img/stills/idiots-2026.jpg"
+    tmdb_id: 445466
+    director: "Macon Blair"
+    country: "USA"
+    runtime: 100
+    language: "English"
+    writers: "Macon Blair"
+    stars: "Dave Franco, O'Shea Jackson Jr., Mason Thames, Kiernan Shipka"
+    cinematographer: "Guillermo Garza"
+    production: "Gramercy Park Media, Peachtree Media Partners"
     distributor: "[Distributor]"
-    trailer_url: ""
-    where_to_watch: []
+    trailer_url: "https://www.youtube.com/watch?v=UoAf0LNAn30"
+    where_to_watch: [{"label": "Philo", "url": "https://www.themoviedb.org/movie/445466-idiots/watch?locale=US"}, {"label": "AMC Plus Apple TV channel", "url": "https://www.themoviedb.org/movie/445466-idiots/watch?locale=US"}, {"label": "AMC+ Amazon Channel", "url": "https://www.themoviedb.org/movie/445466-idiots/watch?locale=US"}]
     standfirst: "[One sentence on why this film made the list.]"
     pull_quote: ""
     essay: |
@@ -230,16 +245,19 @@ films:
     title: "Insidious: Out of the Further"
     year: 2026
     letterboxd_url: "https://letterboxd.com/daniel_wipert/film/insidious-out-of-the-further/"
-    director: "[Director]"
-    country: "[Country]"
-    runtime: 0
-    language: "[Language]"
-    writers: "[Writers]"
-    stars: "[Stars]"
-    cinematographer: "[Cinematographer]"
+    still: "img/stills/insidious-out-of-the-further.jpg"
+    tmdb_id: 1291595
+    director: "Jacob Chase"
+    country: "USA"
+    runtime: 106
+    language: "English"
+    writers: "Jacob Chase"
+    stars: "Amelia Eve, Island Austin, Brandon Perea, Lin Shaye"
+    cinematographer: "Dave Garbett"
+    production: "Screen Gems, Stage 6 Films"
     distributor: "[Distributor]"
-    trailer_url: ""
-    where_to_watch: []
+    trailer_url: "https://www.youtube.com/watch?v=gXjurDkYnEM"
+    where_to_watch: [{"label": "Netflix", "url": "https://www.themoviedb.org/movie/1291595-insidious-out-of-the-further/watch?locale=US"}, {"label": "Netflix Standard with Ads", "url": "https://www.themoviedb.org/movie/1291595-insidious-out-of-the-further/watch?locale=US"}]
     standfirst: "[One sentence on why this film made the list.]"
     pull_quote: ""
     essay: |
@@ -254,15 +272,18 @@ films:
     title: "I Love Boosters"
     year: 2026
     letterboxd_url: "https://letterboxd.com/daniel_wipert/film/i-love-boosters/"
-    director: "[Director]"
-    country: "[Country]"
-    runtime: 0
-    language: "[Language]"
-    writers: "[Writers]"
-    stars: "[Stars]"
-    cinematographer: "[Cinematographer]"
+    still: "img/stills/i-love-boosters.jpg"
+    tmdb_id: 1227877
+    director: "Boots Riley"
+    country: "USA"
+    runtime: 113
+    language: "English"
+    writers: "Boots Riley"
+    stars: "Keke Palmer, Naomi Ackie, Taylour Paige, Poppy Liu"
+    cinematographer: "Natasha Braier"
+    production: "Savage Rose Films, Waypoint Entertainment"
     distributor: "[Distributor]"
-    trailer_url: ""
+    trailer_url: "https://www.youtube.com/watch?v=I1xZegSgN8w"
     where_to_watch: []
     standfirst: "[One sentence on why this film made the list.]"
     pull_quote: ""
@@ -280,13 +301,14 @@ films:
     title: "Obsession"
     year: 2025
     letterboxd_url: "https://letterboxd.com/daniel_wipert/film/obsession-2025/"
-    director: "[Director]"
+    tmdb_id: 1436161
+    director: "Audrey Collins"
     country: "[Country]"
-    runtime: 0
-    language: "[Language]"
-    writers: "[Writers]"
-    stars: "[Stars]"
-    cinematographer: "[Cinematographer]"
+    runtime: 18
+    language: "English"
+    writers: "Audrey Collins"
+    stars: "Piper Colyar, Angus Chlebecek, Shoshana Gunasekera, Izzy Tiska"
+    cinematographer: "Athena Stamatopoulos"
     distributor: "[Distributor]"
     trailer_url: ""
     where_to_watch: []
@@ -354,16 +376,19 @@ films:
     title: "Project Hail Mary"
     year: 2026
     letterboxd_url: "https://letterboxd.com/daniel_wipert/film/project-hail-mary/"
-    director: "[Director]"
-    country: "[Country]"
-    runtime: 0
-    language: "[Language]"
-    writers: "[Writers]"
-    stars: "[Stars]"
-    cinematographer: "[Cinematographer]"
+    still: "img/stills/project-hail-mary.jpg"
+    tmdb_id: 687163
+    director: "Phil Lord, Christopher Miller"
+    country: "USA"
+    runtime: 157
+    language: "English"
+    writers: "Drew Goddard"
+    stars: "Ryan Gosling, Sandra Hüller, James Ortiz, Lionel Boyce"
+    cinematographer: "Greig Fraser"
+    production: "Lord Miller, Amazon MGM Studios"
     distributor: "[Distributor]"
-    trailer_url: ""
-    where_to_watch: []
+    trailer_url: "https://www.youtube.com/watch?v=Q2UjkMU_ZWQ"
+    where_to_watch: [{"label": "Amazon Prime Video", "url": "https://www.themoviedb.org/movie/687163-project-hail-mary/watch?locale=US"}, {"label": "fuboTV", "url": "https://www.themoviedb.org/movie/687163-project-hail-mary/watch?locale=US"}, {"label": "MGM+ Amazon Channel", "url": "https://www.themoviedb.org/movie/687163-project-hail-mary/watch?locale=US"}]
     standfirst: "[One sentence on why this film made the list.]"
     pull_quote: ""
     essay: |
@@ -424,16 +449,19 @@ films:
     title: "Gail Daughtry and the Celebrity Sex Pass"
     year: 2026
     letterboxd_url: "https://letterboxd.com/daniel_wipert/film/gail-daughtry-and-the-celebrity-sex-pass/"
-    director: "[Director]"
-    country: "[Country]"
-    runtime: 0
-    language: "[Language]"
-    writers: "[Writers]"
-    stars: "[Stars]"
-    cinematographer: "[Cinematographer]"
+    still: "img/stills/gail-daughtry-and-the-celebrity-sex-pass.jpg"
+    tmdb_id: 1476682
+    director: "David Wain"
+    country: "USA"
+    runtime: 94
+    language: "English"
+    writers: "David Wain, Ken Marino"
+    stars: "Zoey Deutch, John Slattery, Ken Marino, Miles Gutierrez-Riley"
+    cinematographer: "Kevin Atkinson"
+    production: "Likely Story, Oval-5"
     distributor: "[Distributor]"
-    trailer_url: ""
-    where_to_watch: []
+    trailer_url: "https://www.youtube.com/watch?v=GEbaLieo_Kw"
+    where_to_watch: [{"label": "Netflix", "url": "https://www.themoviedb.org/movie/1476682-gail-daughtry-and-the-celebrity-sex-pass/watch?locale=US"}, {"label": "Netflix Standard with Ads", "url": "https://www.themoviedb.org/movie/1476682-gail-daughtry-and-the-celebrity-sex-pass/watch?locale=US"}]
     standfirst: "[One sentence on why this film made the list.]"
     pull_quote: ""
     essay: |
@@ -446,16 +474,19 @@ films:
     title: "Pillion"
     year: 2025
     letterboxd_url: "https://letterboxd.com/daniel_wipert/film/pillion-2025/"
-    director: "[Director]"
-    country: "[Country]"
-    runtime: 0
-    language: "[Language]"
-    writers: "[Writers]"
-    stars: "[Stars]"
-    cinematographer: "[Cinematographer]"
+    still: "img/stills/pillion-2025.jpg"
+    tmdb_id: 1287141
+    director: "Harry Lighton"
+    country: "UK / Ireland"
+    runtime: 107
+    language: "English"
+    writers: "Harry Lighton"
+    stars: "Harry Melling, Alexander Skarsgård, Lesley Sharp, Douglas Hodge"
+    cinematographer: "Nick Morris"
+    production: "BBC Film, BFI"
     distributor: "[Distributor]"
-    trailer_url: ""
-    where_to_watch: []
+    trailer_url: "https://www.youtube.com/watch?v=Gl8n5I-IIHU"
+    where_to_watch: [{"label": "HBO Max Amazon Channel", "url": "https://www.themoviedb.org/movie/1287141-pillion/watch?locale=US"}, {"label": "HBO Max", "url": "https://www.themoviedb.org/movie/1287141-pillion/watch?locale=US"}]
     standfirst: "[One sentence on why this film made the list.]"
     pull_quote: ""
     essay: |
@@ -506,15 +537,18 @@ films:
     title: "Union County"
     year: 2026
     letterboxd_url: "https://letterboxd.com/daniel_wipert/film/union-county-2026/"
-    director: "[Director]"
-    country: "[Country]"
-    runtime: 0
-    language: "[Language]"
-    writers: "[Writers]"
-    stars: "[Stars]"
-    cinematographer: "[Cinematographer]"
+    still: "img/stills/union-county-2026.jpg"
+    tmdb_id: 1482938
+    director: "Adam Meeks"
+    country: "USA / UK"
+    runtime: 97
+    language: "English"
+    writers: "Adam Meeks"
+    stars: "Will Poulter, Noah Centineo, Elise Kibler, Emily Meade"
+    cinematographer: "Stefan Weinberger"
+    production: "Seaview Productions, Ley Line Entertainment"
     distributor: "[Distributor]"
-    trailer_url: ""
+    trailer_url: "https://www.youtube.com/watch?v=uA6Fnr2VXkw"
     where_to_watch: []
     standfirst: "[One sentence on why this film made the list.]"
     pull_quote: ""
@@ -526,15 +560,18 @@ films:
     title: "You Can See Everything"
     year: 2026
     letterboxd_url: "https://letterboxd.com/daniel_wipert/film/you-can-see-everything/"
-    director: "[Director]"
-    country: "[Country]"
-    runtime: 0
-    language: "[Language]"
+    still: "img/stills/you-can-see-everything.jpg"
+    tmdb_id: 1765072
+    director: "Nathan Fielder, Lance Oppenheim"
+    country: "USA"
+    runtime: 175
+    language: "English"
     writers: "[Writers]"
-    stars: "[Stars]"
-    cinematographer: "[Cinematographer]"
+    stars: "Elizabeth Holmes, Nathan Fielder, Billy Evans, Amanda Seyfried"
+    cinematographer: "David Bolen"
+    production: "Blow Out Productions, To Be Formed"
     distributor: "[Distributor]"
-    trailer_url: ""
+    trailer_url: "https://www.youtube.com/watch?v=IEx8D1Wb__U"
     where_to_watch: []
     standfirst: "[One sentence on why this film made the list.]"
     pull_quote: ""
@@ -546,16 +583,19 @@ films:
     title: "Carolina Caroline"
     year: 2025
     letterboxd_url: "https://letterboxd.com/daniel_wipert/film/carolina-caroline/"
-    director: "[Director]"
-    country: "[Country]"
-    runtime: 0
-    language: "[Language]"
-    writers: "[Writers]"
-    stars: "[Stars]"
-    cinematographer: "[Cinematographer]"
+    still: "img/stills/carolina-caroline.jpg"
+    tmdb_id: 1329471
+    director: "Adam Rehmeier"
+    country: "USA"
+    runtime: 107
+    language: "English"
+    writers: "Tom Dean, William Thomas Dean IV"
+    stars: "Samara Weaving, Kyle Gallner, Kyra Sedgwick, Jon Gries"
+    cinematographer: "Jean-Philippe Bernier"
+    production: "Bee-Hive Productions, Star Thrower Entertainment"
     distributor: "[Distributor]"
-    trailer_url: ""
-    where_to_watch: []
+    trailer_url: "https://www.youtube.com/watch?v=fNdC6SJ-TxY"
+    where_to_watch: [{"label": "Netflix", "url": "https://www.themoviedb.org/movie/1329471-carolina-caroline/watch?locale=US"}, {"label": "Netflix Standard with Ads", "url": "https://www.themoviedb.org/movie/1329471-carolina-caroline/watch?locale=US"}]
     standfirst: "[One sentence on why this film made the list.]"
     pull_quote: ""
     essay: |
@@ -566,16 +606,19 @@ films:
     title: "The Invite"
     year: 2026
     letterboxd_url: "https://letterboxd.com/daniel_wipert/film/the-invite-2026/"
-    director: "[Director]"
-    country: "[Country]"
-    runtime: 0
-    language: "[Language]"
-    writers: "[Writers]"
-    stars: "[Stars]"
-    cinematographer: "[Cinematographer]"
+    still: "img/stills/the-invite-2026.jpg"
+    tmdb_id: 950028
+    director: "Olivia Wilde"
+    country: "USA"
+    runtime: 107
+    language: "English"
+    writers: "Rashida Jones, Will McCormack"
+    stars: "Olivia Wilde, Seth Rogen, Penélope Cruz, Edward Norton"
+    cinematographer: "Adam Newport-Berra"
+    production: "Annapurna Pictures, FilmNation Entertainment"
     distributor: "[Distributor]"
-    trailer_url: ""
-    where_to_watch: []
+    trailer_url: "https://www.youtube.com/watch?v=nelkiuezJxg"
+    where_to_watch: [{"label": "HBO Max Amazon Channel", "url": "https://www.themoviedb.org/movie/950028-the-invite/watch?locale=US"}, {"label": "HBO Max", "url": "https://www.themoviedb.org/movie/950028-the-invite/watch?locale=US"}]
     standfirst: "[One sentence on why this film made the list.]"
     pull_quote: ""
     essay: |
@@ -586,16 +629,19 @@ films:
     title: "The Devil Wears Prada 2"
     year: 2026
     letterboxd_url: "https://letterboxd.com/daniel_wipert/film/the-devil-wears-prada-2/"
-    director: "[Director]"
-    country: "[Country]"
-    runtime: 0
-    language: "[Language]"
-    writers: "[Writers]"
-    stars: "[Stars]"
-    cinematographer: "[Cinematographer]"
+    still: "img/stills/the-devil-wears-prada-2.jpg"
+    tmdb_id: 1314481
+    director: "David Frankel"
+    country: "USA"
+    runtime: 119
+    language: "English"
+    writers: "Aline Brosh McKenna"
+    stars: "Anne Hathaway, Meryl Streep, Emily Blunt, Stanley Tucci"
+    cinematographer: "Florian Ballhaus"
+    production: "20th Century Studios, Wendy Finerman Productions"
     distributor: "[Distributor]"
-    trailer_url: ""
-    where_to_watch: []
+    trailer_url: "https://www.youtube.com/watch?v=PMd1at7OwiE"
+    where_to_watch: [{"label": "Disney Plus", "url": "https://www.themoviedb.org/movie/1314481-the-devil-wears-prada-2/watch?locale=US"}, {"label": "Hulu", "url": "https://www.themoviedb.org/movie/1314481-the-devil-wears-prada-2/watch?locale=US"}]
     standfirst: "[One sentence on why this film made the list.]"
     pull_quote: ""
     essay: |
@@ -664,16 +710,19 @@ films:
     title: "Evil Dead Burn"
     year: 2026
     letterboxd_url: "https://letterboxd.com/daniel_wipert/film/evil-dead-burn/"
-    director: "[Director]"
-    country: "[Country]"
-    runtime: 0
-    language: "[Language]"
-    writers: "[Writers]"
-    stars: "[Stars]"
-    cinematographer: "[Cinematographer]"
+    still: "img/stills/evil-dead-burn.jpg"
+    tmdb_id: 1212763
+    director: "Sébastien Vaniček"
+    country: "USA"
+    runtime: 110
+    language: "English"
+    writers: "Sébastien Vaniček, Florent Bernard"
+    stars: "Souheila Yacoub, Tandi Wright, Hunter Doohan, Luciane Buchanan"
+    cinematographer: "Philip Lozano"
+    production: "New Line Cinema, Screen Gems"
     distributor: "[Distributor]"
-    trailer_url: ""
-    where_to_watch: []
+    trailer_url: "https://www.youtube.com/watch?v=RddZObTlmA8"
+    where_to_watch: [{"label": "HBO Max Amazon Channel", "url": "https://www.themoviedb.org/movie/1212763-evil-dead-burn/watch?locale=US"}, {"label": "HBO Max", "url": "https://www.themoviedb.org/movie/1212763-evil-dead-burn/watch?locale=US"}]
     standfirst: "A great entry into the Evil Dead series that wields extreme and cruel gore beyond mere sensationalism"
     pull_quote: ""
     essay: |
@@ -724,16 +773,19 @@ films:
     title: "The Drama"
     year: 2026
     letterboxd_url: "https://letterboxd.com/daniel_wipert/film/the-drama/"
-    director: "[Director]"
-    country: "[Country]"
-    runtime: 0
-    language: "[Language]"
-    writers: "[Writers]"
-    stars: "[Stars]"
-    cinematographer: "[Cinematographer]"
+    still: "img/stills/the-drama.jpg"
+    tmdb_id: 1325734
+    director: "Kristoffer Borgli"
+    country: "USA"
+    runtime: 105
+    language: "English"
+    writers: "Kristoffer Borgli"
+    stars: "Zendaya, Robert Pattinson, Alana Haim, Mamoudou Athie"
+    cinematographer: "Arseni Khachaturan"
+    production: "A24, Square Peg"
     distributor: "[Distributor]"
-    trailer_url: ""
-    where_to_watch: []
+    trailer_url: "https://www.youtube.com/watch?v=0ZDzsH3XGFA"
+    where_to_watch: [{"label": "HBO Max Amazon Channel", "url": "https://www.themoviedb.org/movie/1325734-the-drama/watch?locale=US"}, {"label": "HBO Max", "url": "https://www.themoviedb.org/movie/1325734-the-drama/watch?locale=US"}]
     standfirst: "[One sentence on why this film made the list.]"
     pull_quote: ""
     essay: |
@@ -788,15 +840,18 @@ films:
     title: "The Weight"
     year: 2026
     letterboxd_url: "https://letterboxd.com/daniel_wipert/film/the-weight-2026/"
-    director: "[Director]"
-    country: "[Country]"
-    runtime: 0
-    language: "[Language]"
-    writers: "[Writers]"
-    stars: "[Stars]"
-    cinematographer: "[Cinematographer]"
+    still: "img/stills/the-weight-2026.jpg"
+    tmdb_id: 1433583
+    director: "Padraic McKinley"
+    country: "USA / Germany"
+    runtime: 114
+    language: "English"
+    writers: "Shelby Gaines, Matthew Booi"
+    stars: "Ethan Hawke, Russell Crowe, Julia Jones, Austin Amelio"
+    cinematographer: "Matteo Cocco"
+    production: "Fields Entertainment, Under the Influence Productions"
     distributor: "[Distributor]"
-    trailer_url: ""
+    trailer_url: "https://www.youtube.com/watch?v=7YpuMymmiJ8"
     where_to_watch: []
     standfirst: "One of the best debut films I have ever seen"
     pull_quote: ""
@@ -844,16 +899,19 @@ films:
     title: "Backrooms"
     year: 2026
     letterboxd_url: "https://letterboxd.com/daniel_wipert/film/backrooms-2026/"
-    director: "[Director]"
-    country: "[Country]"
-    runtime: 0
-    language: "[Language]"
-    writers: "[Writers]"
-    stars: "[Stars]"
-    cinematographer: "[Cinematographer]"
+    still: "img/stills/backrooms-2026.jpg"
+    tmdb_id: 1083381
+    director: "Kane Parsons"
+    country: "USA / Canada"
+    runtime: 111
+    language: "English"
+    writers: "Will Soodik"
+    stars: "Chiwetel Ejiofor, Renate Reinsve, Finn Bennett, Lukita Maxwell"
+    cinematographer: "Jeremy Cox"
+    production: "Atomic Monster, 21 Laps Entertainment"
     distributor: "[Distributor]"
-    trailer_url: ""
-    where_to_watch: []
+    trailer_url: "https://www.youtube.com/watch?v=0HjdiohVOik"
+    where_to_watch: [{"label": "HBO Max Amazon Channel", "url": "https://www.themoviedb.org/movie/1083381-backrooms/watch?locale=US"}, {"label": "HBO Max", "url": "https://www.themoviedb.org/movie/1083381-backrooms/watch?locale=US"}]
     standfirst: "A superb debut feature. Insane production design and wonderful lead performances carry the film despite a stubby script that fails to nail the landing."
     pull_quote: ""
     essay: |
