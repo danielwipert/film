@@ -11,3 +11,6 @@
 | 2026-12-05 | Info: essentials + credits + trailer + Letterboxd link; essay = Letterboxd review where one exists | Fills the credits block; Dan only writes | films.yaml |
 | 2026-12-05 | Python + Jinja2, one YAML file, GitHub Actions → GitHub Pages | Same toolchain as Uncharted Tracks | this repo |
 | 2026-12-05 | Countdown with `countdown_at`; hidden preview until launch | Release one film at a time; nothing leaks early | films.yaml |
+| 2026-12-05 | Logo: white stripes over a five-ink misprint cascade, Sunset scheme (Mustard, Tomato, Rose, Plum, Cobalt), Mustard glowing through the gaps | Picked after three mockup rounds | home.html, site.css |
+| 2026-12-05 | Phones: logo on two lines and first in the header; stripes scale with the logo | One-line logo was too small on phones | site.css |
+| 2026-12-05 | Header is logo only (logo, OF 2026, web address, swatches) | Too much small text | home.html |
