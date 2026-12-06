@@ -209,3 +209,8 @@ a:focus-visible { outline: 3px solid var(--coral); outline-offset: 3px; }
 .standby-text .serif { font-size: 17px; line-height: 1.5; margin: 14px 0 0; max-width: 34em; }
 .standby-btn { display: inline-block; margin-top: 22px; background: #fff; color: #000; font-family: var(--cond); font-weight: 700; letter-spacing: 2px; font-size: 14px; padding: 12px 18px; border-radius: 6px; }
 .standby-btn:hover { background: var(--coral); }
+
+/* Credit lines TMDB and JustWatch ask for */
+.ticket-note { color: #aaa; margin: 10px 0 0; }
+.tmdb-note { max-width: 960px; margin: 28px auto 0; padding: 0 20px 90px; color: #666; text-align: center; }
+.tmdb-note a { text-decoration: underline; }

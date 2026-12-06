@@ -1,0 +1,55 @@
+# The "Fill film facts from TMDB" button.
+# Repo → Actions → "Fill film facts from TMDB" → Run workflow.
+# Fills directors, credits, runtimes, trailers, where to watch and a still for
+# every film, saves them into films.yaml, then rebuilds and publishes the site.
+# Needs the repo secret TMDB_API_KEY (Settings → Secrets and variables → Actions).
+
+name: Fill film facts from TMDB
+
+on:
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Refresh facts and stills that are already filled in (your essays are never touched)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  fill:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install packages
+        run: pip install -r requirements.txt
+
+      - name: Fill facts and stills from TMDB
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+        run: python tools/fill_tmdb.py ${{ inputs.force && '--force' || '' }}
+
+      - name: Save the changes to the repo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add films.yaml static/img/stills
+          if git diff --cached --quiet; then
+            echo "Nothing new from TMDB."
+          else
+            git commit -m "Fill film facts and stills from TMDB"
+            git push
+          fi
+
+  # A push made by this workflow doesn't start the normal build, so build here.
+  publish:
+    needs: fill
+    uses: ./.github/workflows/site.yml

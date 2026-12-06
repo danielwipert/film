@@ -149,7 +149,8 @@ def add_extras(site, films):
         film["credits"] = [
             (label, film.get(key)) for label, key in [
                 ("Director", "director"), ("Writer", "writers"), ("Starring", "stars"),
-                ("Cinematography", "cinematographer"), ("Distributor", "distributor"),
+                ("Cinematography", "cinematographer"), ("Production", "production"),
+                ("Distributor", "distributor"),
             ] if not is_placeholder(film.get(key))
         ]
     for i, film in enumerate(films):
@@ -205,7 +206,7 @@ def make_share_cards(site, films):
 def report_missing(films):
     """Print (but don't stop for) things still to fill in on live films."""
     for film in films:
-        todo = [k for k in ["standfirst", "country", "writers", "stars", "cinematographer", "distributor"]
+        todo = [k for k in ["standfirst", "country", "writers", "stars", "cinematographer"]
                 if is_placeholder(film.get(k))]
         if not film.get("still"):
             todo.append("still")

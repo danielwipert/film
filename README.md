@@ -19,6 +19,8 @@ Built the same way as Uncharted Tracks (the songs site).
 | `templates/` | The page layouts (HTML with blanks that `build.py` fills in), including the "Please stand by" 404 page. |
 | `static/` | The stylesheet, the favicon files (`static/img/icons/`) and the original film stills (`static/img/stills/`). |
 | `tools/pull_letterboxd.py` | Copies your Letterboxd reviews into `films.yaml` from your Letterboxd data export. |
+| `tools/fill_tmdb.py` | Fills directors, credits, runtimes, trailers, where to watch and a still for each film from TMDB. |
+| `.github/workflows/tmdb.yml` | The "Fill film facts from TMDB" button in the Actions tab. |
 | `tests/films_test.yaml` | Stand-in data with the whole countdown live, for checking the design. |
 | `_site/` | The finished website. Made by `build.py`; not saved in git. |
 | `.github/workflows/site.yml` | Tells GitHub to build and publish the site on every push. |
@@ -82,3 +84,15 @@ python tools/pull_letterboxd.py C:\path\to\letterboxd-export.zip
 
 It fills every film whose essay is still a `[placeholder]` and lists which films still need writing.
 It never overwrites an essay you've already filled in, unless you add `--force`.
+
+## Filling film facts from TMDB
+
+One-time setup: save your TMDB key as a repo secret named `TMDB_API_KEY`
+(repo → **Settings** → **Secrets and variables** → **Actions** → **New repository secret**).
+
+Then any time: repo → **Actions** → **Fill film facts from TMDB** → **Run workflow**.
+It fills only the blanks and placeholders, saves the changes, and republishes the site.
+Tick **force** to refresh everything it fills (your essays and standfirsts are never touched).
+
+- **Wrong film matched?** Change that film's `tmdb_id` to the right one (the number in its themoviedb.org address) and run again with force.
+- **Want a different still?** Add `backdrop: 2` (or 3, 4...) to the film, delete its `still:` line, and run again.

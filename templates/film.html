@@ -52,6 +52,7 @@
           {% for w in film.where_to_watch %}<a href="{{ w.url }}">{{ w.label }} →</a>{% endfor %}
           {% if film.trailer_url %}<a href="{{ film.trailer_url }}">Trailer →</a>{% endif %}
           {% if film.letterboxd_url %}<a href="{{ film.letterboxd_url }}">My Letterboxd entry →</a>{% endif %}
+          {% if film.where_to_watch %}<p class="mono small ticket-note">Streaming info from JustWatch, via TMDB.</p>{% endif %}
         </div>
       </div>
       {% if film.credits %}
@@ -77,6 +78,8 @@
     </div>
     {% endif %}
   </div>
+
+  <p class="tmdb-note mono small">Film facts and stills from <a href="https://www.themoviedb.org/">TMDB</a>. This site uses the TMDB API but is not endorsed or certified by TMDB.</p>
 
   <nav class="bottombar" aria-label="Program">
     {% if film.prev %}<a href="{{ root }}{{ film.prev.url }}">← No. {{ film.prev.rank }}</a>{% else %}<span></span>{% endif %}

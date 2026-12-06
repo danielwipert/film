@@ -9,6 +9,7 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  workflow_call:      # lets the TMDB workflow rebuild the site after it saves new facts
 
 permissions:
   contents: read
@@ -24,6 +25,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main     # always build the newest films.yaml (matters after the TMDB workflow saves)
 
       - uses: actions/setup-python@v5
         with:
