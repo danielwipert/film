@@ -25,3 +25,6 @@
 | 2026-12-06 | Film facts and stills from TMDB via a "Fill film facts from TMDB" button in GitHub Actions (key in repo secret TMDB_API_KEY) | Nothing to install; key stays in GitHub; same pattern as the songs site | tools/fill_tmdb.py, .github/workflows/tmdb.yml |
 | 2026-12-06 | Credits add "Production" (TMDB has no US distributor data); TMDB and JustWatch credit lines added | Required by TMDB's terms; distributor stays optional | film.html, home.html |
 | 2026-12-06 | Stills: the script picks the clearest of each film's top 8 TMDB stills (contrast, not too dark), recorded as backdrop: N | Dark stills printed as solid ink | tools/fill_tmdb.py |
+| 2026-12-06 | No countdown this year: all 20 films live at once (countdown_at: 1); Dan finishes the site in place, then shares it | Rankings may still shift; simpler to build out on the live site | films.yaml |
+| 2026-12-06 | Unfinished essays show "Program note coming soon"; [placeholder] lines never appear on the page; the editor's note box hides until written; countdown wording removed | Site can be live while writing continues | build.py, templates, sharecard.py |
+| 2026-12-06 | Search engines still kept away (hidden_preview: true) until Dan is ready to share | One-line switch at launch | films.yaml |

@@ -8,7 +8,7 @@
   </div>
   {% else %}
   <a class="tile" href="{{ f.url }}" style="{{ inkstyle(f) }}">
-    <div class="tile-strip"><span class="tile-rank">No. {{ f.rank }}</span><span>Dir. {{ f.director }}</span></div>
+    <div class="tile-strip"><span class="tile-rank">No. {{ f.rank }}</span><span>{% if not is_placeholder(f.director) %}Dir. {{ f.director }}{% endif %}</span></div>
     <div class="tile-still ht">{% if f.tile_img %}<img src="{{ f.tile_img }}" alt="" width="900" height="600" loading="lazy">{% endif %}</div>
     <div class="tile-text">
       <span class="tile-title">{{ f.title }}</span>
@@ -19,7 +19,7 @@
 {% endmacro %}
 
 {% block head %}
-  <meta name="description" content="{{ site.author }}'s {{ total }} favorite films of {{ site.year }}, counting down one at a time.">
+  <meta name="description" content="{{ site.author }}'s {{ total }} favorite films of {{ site.year }}.">
   <meta property="og:title" content="{{ site.title }}">
   <meta property="og:url" content="{{ site.url }}/">
   <meta property="og:image" content="{{ site.url }}/static/img/share/home.png">
@@ -44,11 +44,13 @@
 
   <section class="dots" aria-label="The program">
     <div class="panel program">
+      {% if not is_placeholder(site.editors_note) %}
       <div class="booth-note">
         <p class="label coral">FROM THE PROJECTION BOOTH</p>
         <p class="serif">{{ site.editors_note }}</p>
         <p class="serif italic">— {{ site.author }}</p>
       </div>
+      {% endif %}
 
       {% for a, b in pairs %}
       <div class="double">
@@ -88,7 +90,7 @@
       <div class="feature">
         <p class="label dark">THE FEATURE PRESENTATION</p>
         <p class="feature-rank">No. 1</p>
-        <p class="serif italic">Under wraps until the end of the countdown.</p>
+        <p class="serif italic">Coming soon.</p>
       </div>
       {% else %}
       <a class="feature" href="{{ feature.url }}" style="{{ inkstyle(feature) }}">
@@ -112,7 +114,7 @@
             {% if f.sealed %}
             <span class="listing-rank">No. {{ f.rank }}</span><span>Coming soon</span><span class="leader"></span><span class="mono small">—</span>
             {% else %}
-            <a href="{{ f.url }}"><span class="listing-rank">No. {{ f.rank }}</span><span>{{ f.title }} ({{ f.year }})</span><span class="leader"></span><span class="mono small">Dir. {{ f.director }}</span></a>
+            <a href="{{ f.url }}"><span class="listing-rank">No. {{ f.rank }}</span><span>{{ f.title }} ({{ f.year }})</span><span class="leader"></span><span class="mono small">{% if not is_placeholder(f.director) %}Dir. {{ f.director }}{% endif %}</span></a>
             {% endif %}
           </li>
           {% endfor %}

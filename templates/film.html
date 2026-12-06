@@ -32,6 +32,9 @@
       <p class="byline">By <strong>{{ site.author }}</strong></p>
     </header>
     <div class="essay">
+      {% if not film.blocks|selectattr("kind", "equalto", "text")|list %}
+      <p class="coming-note serif italic">Program note coming soon.</p>
+      {% endif %}
       {% for b in film.blocks %}
       {% if b.kind == "heading" %}
       <h2 class="essay-head">{{ b.text }}</h2>

@@ -1,6 +1,7 @@
 # Top 20 Films of 2026 — all the content for the site lives in this file.
 #
-# How the countdown works (same as the songs site):
+# 2026: no countdown. All 20 films are live at once (countdown_at: 1).
+# The countdown machinery still works if you ever want it again:
 #   - "countdown_at" is the lowest rank that's live. Every film from No. 20
 #     down to that number gets its page. The rest show as "Coming soon"
 #     tiles, with no page and nothing hidden in the code.
@@ -20,7 +21,7 @@
 
 site:
   hidden_preview: true          # true = keep search engines away. false on launch day.
-  countdown_at: 21              # 21 = nothing live yet
+  countdown_at: 1               # 1 = all films live (no countdown this year). 21 = nothing live.
   url: "https://film.danielwipert.com"
   year: 2026
   list_size: 20

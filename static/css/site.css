@@ -214,3 +214,6 @@ a:focus-visible { outline: 3px solid var(--coral); outline-offset: 3px; }
 .ticket-note { color: #aaa; margin: 10px 0 0; }
 .tmdb-note { max-width: 960px; margin: 28px auto 0; padding: 0 20px 90px; color: #666; text-align: center; }
 .tmdb-note a { text-decoration: underline; }
+
+/* Shown on a film page until its essay is written */
+.coming-note { font-size: 22px; color: var(--ink); margin: 0; }

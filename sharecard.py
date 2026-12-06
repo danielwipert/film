@@ -26,7 +26,7 @@ from halftone import RECIPE_VERSION, crop_to, halftone
 
 FONTS = Path(__file__).parent / "fonts"
 W, H = 1200, 630
-CARD_VERSION = "2"   # bump this when you change the drawing code, so old cards get redrawn
+CARD_VERSION = "3"   # bump this when you change the drawing code, so old cards get redrawn
 
 # The Sunset cascade behind the logo, back to front: Cobalt, Plum, Rose, Tomato, Mustard.
 CASCADE = ["#2F4E9C", "#7A3B6B", "#B84A62", "#C8452F", "#B8861F"]
@@ -139,7 +139,7 @@ def make_home_card(site, inks, out_path, cache_dir):
         for i, k in enumerate(inks):
             x = 66 + i * 52
             draw.rectangle((x, 440, x + 43, 456), fill=k["ink"])
-        draw_spaced(draw, (66, 500), "COUNTING DOWN ONE FILM AT A TIME", font("cond", 22), "#FF8A7F", 3)
+        draw_spaced(draw, (66, 500), f"MY {site['list_size']} FAVORITE FILMS OF THE YEAR", font("cond", 22), "#FF8A7F", 3)
         return card
 
     cached(cache_dir, key, out_path, draw_it)

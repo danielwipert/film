@@ -32,7 +32,7 @@ STILL_CACHE = ROOT / ".cache" / "stills"
 SHARE_CACHE = ROOT / ".cache" / "share"
 
 # Every live film must have these filled in (not left as a [placeholder]).
-REQUIRED_FIELDS = ["rank", "slug", "title", "year", "director", "essay"]
+REQUIRED_FIELDS = ["rank", "slug", "title", "year"]
 
 # The ten print inks. Films take them in turn: No. 20 = Tomato, 19 = Mustard, ...
 # ink = the main color, tint = pale paper, deep = dark dots on the cover.
@@ -83,9 +83,6 @@ def check_films(films):
         for field in REQUIRED_FIELDS:
             if field != "rank" and is_placeholder(film.get(field)):
                 problems.append(f"'{name}' is missing '{field}'")
-        essay_paras = [p.strip() for p in (film.get("essay") or "").split("\n\n")]
-        if any(p.startswith("[") for p in essay_paras) and not is_placeholder(film.get("essay")):
-            problems.append(f"'{name}' essay still has a [placeholder] line")
         if film.get("rank") in seen:
             problems.append(f"Rank {film.get('rank')} is used more than once")
         seen.add(film.get("rank"))
@@ -117,6 +114,8 @@ def essay_blocks(essay):
         para = " ".join(para.split())
         if not para:
             continue
+        if para.startswith("["):
+            continue          # an unfinished [placeholder] line: kept in films.yaml, never shown on the page
         if para.startswith("## "):
             blocks.append({"kind": "heading", "text": para[3:]})
         else:
@@ -140,7 +139,8 @@ def add_extras(site, films):
             parts.append(f"{film['country']} {film['year']}")
         else:
             parts.append(str(film["year"]))
-        parts.append(f"Dir. {film['director']}")
+        if not is_placeholder(film.get("director")):
+            parts.append(f"Dir. {film['director']}")
         if film.get("runtime"):
             parts.append(f"{film['runtime']} min.")
         if not is_placeholder(film.get("language")):
@@ -212,7 +212,10 @@ def report_missing(films):
             todo.append("still")
         if not film.get("runtime"):
             todo.append("runtime")
-        if "[" in (film.get("essay") or ""):
+        if is_placeholder(film.get("director")):
+            todo.append("director")
+        essay_paras = [p.strip() for p in (film.get("essay") or "").split("\n\n") if p.strip()]
+        if not essay_paras or any(p.startswith("[") for p in essay_paras):
             todo.append("essay")
         if todo:
             print(f"  No. {film['rank']} {film['title']}: still needs {', '.join(todo)}")
@@ -227,6 +230,7 @@ def build():
     env = Environment(loader=FileSystemLoader(TEMPLATES), autoescape=select_autoescape(["html"]))
     env.globals["css_version"] = hashlib.md5((STATIC / "css" / "site.css").read_bytes()).hexdigest()[:8]
     env.globals["inks"] = INKS
+    env.globals["is_placeholder"] = is_placeholder
 
     if OUTPUT.exists():
         shutil.rmtree(OUTPUT)
@@ -265,9 +269,13 @@ def build():
 
     print(f"Built {len(films)} film pages + home page into {OUTPUT.name}/")
     if films:
-        print(f"  Live: No. {films[0]['rank']} down to No. {films[-1]['rank']}. The rest show as Coming soon.")
+        if len(films) == site["list_size"]:
+            print("  All films are live.")
+        else:
+            print(f"  Live: No. {films[0]['rank']} down to No. {films[-1]['rank']}. The rest show as Coming soon.")
     else:
         print("  Nothing live yet: every film shows as Coming soon.")
+    print("  Still to write (shown as 'Program note coming soon' on the site):")
     report_missing(films)
 
 
