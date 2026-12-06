@@ -301,16 +301,19 @@ films:
     title: "Obsession"
     year: 2025
     letterboxd_url: "https://letterboxd.com/daniel_wipert/film/obsession-2025/"
-    director: "[Director]"
-    country: "[Country]"
-    runtime: 0
-    language: "[Language]"
-    writers: "[Writers]"
-    stars: "[Stars]"
-    cinematographer: "[Cinematographer]"
+    still: "img/stills/obsession-2025.jpg"
+    tmdb_id: 1339713
+    director: "Curry Barker"
+    country: "USA / UK"
+    runtime: 109
+    language: "English"
+    writers: "Curry Barker"
+    stars: "Michael Johnston, Inde Navarrette, Cooper Tomlinson, Megan Lawless"
+    cinematographer: "Taylor Clemons"
+    production: "Tea Shop Productions, Under the Shell"
     distributor: "[Distributor]"
-    trailer_url: ""
-    where_to_watch: []
+    trailer_url: "https://www.youtube.com/watch?v=gMC8kkwbIQQ"
+    where_to_watch: [{"label": "Netflix", "url": "https://www.themoviedb.org/movie/1339713-obsession/watch?locale=US"}]
     standfirst: "[One sentence on why this film made the list.]"
     pull_quote: ""
     essay: |
@@ -387,7 +390,7 @@ films:
     production: "Lord Miller, Amazon MGM Studios"
     distributor: "[Distributor]"
     trailer_url: "https://www.youtube.com/watch?v=Q2UjkMU_ZWQ"
-    where_to_watch: [{"label": "Amazon Prime Video", "url": "https://www.themoviedb.org/movie/687163-project-hail-mary/watch?locale=US"}, {"label": "fuboTV", "url": "https://www.themoviedb.org/movie/687163-project-hail-mary/watch?locale=US"}]
+    where_to_watch: [{"label": "Amazon Prime Video", "url": "https://www.themoviedb.org/movie/687163-project-hail-mary/watch?locale=US"}, {"label": "fuboTV", "url": "https://www.themoviedb.org/movie/687163-project-hail-mary/watch?locale=US"}, {"label": "Philo", "url": "https://www.themoviedb.org/movie/687163-project-hail-mary/watch?locale=US"}]
     standfirst: "[One sentence on why this film made the list.]"
     pull_quote: ""
     essay: |
