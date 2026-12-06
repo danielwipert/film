@@ -28,7 +28,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageOps
 
 RECIPE = {
-    "cell": 4,            # size of one grid square, in final pixels (bigger = chunkier dots; was 7 until Dec 6)
+    "cell": 6,            # default grid square, in final pixels (bigger = chunkier dots). See CELLS below.
     "contrast": 1.1,      # above 1 = punchier dots (was 1.25 until Dec 6)
     "max_dot": 0.62,      # biggest dot radius, as a share of the cell (0.71 = dots touch)
     "supersample": 3,     # draw this many times bigger, then shrink (smoother dots)
@@ -39,7 +39,12 @@ SIZES = {
     "tile": (900, 600),      # home page tiles and banners
 }
 
-RECIPE_VERSION = hashlib.md5(json.dumps([RECIPE, SIZES], sort_keys=True).encode()).hexdigest()[:8]
+# Dot size per use. Browsers shrink images to fit the page; if the dots end up
+# smaller than about 3 screen pixels they clash with the screen's pixel grid and
+# show blotchy "moire" patterns. Covers are shown big, so they can have finer dots.
+CELLS = {"cover": 5, "tile": 6, "share": 6}
+
+RECIPE_VERSION = hashlib.md5(json.dumps([RECIPE, SIZES, CELLS], sort_keys=True).encode()).hexdigest()[:8]
 
 
 def crop_to(img, size, focus_y):
@@ -55,12 +60,12 @@ def crop_to(img, size, focus_y):
     return img.crop((left, top, left + target_w, top + target_h))
 
 
-def halftone(img, paper, dot):
+def halftone(img, paper, dot, cell=None):
     """Turn a cropped PIL image into dots of color 'dot' on 'paper' (both hex strings)."""
     R = RECIPE
     w, h = img.size
     ss = R["supersample"]
-    cell = R["cell"]
+    cell = cell or R["cell"]
 
     # Gray, a little more contrast. 0 = black, 1 = white.
     gray = ImageOps.autocontrast(img.convert("L"), cutoff=1)
@@ -108,7 +113,7 @@ def make_halftones(src, out_dir, slug, ink, cache_dir, focus_y=0.4):
             if original is None:
                 original = Image.open(src).convert("RGB")
             paper, dot = looks[kind]
-            halftone(crop_to(original, size, focus_y), paper, dot).save(cached, optimize=True)
+            halftone(crop_to(original, size, focus_y), paper, dot, CELLS[kind]).save(cached, optimize=True)
         (out_dir / name).write_bytes(cached.read_bytes())
         names[kind] = name
     return names

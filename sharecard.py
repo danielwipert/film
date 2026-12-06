@@ -22,7 +22,7 @@ from pathlib import Path
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
-from halftone import RECIPE_VERSION, crop_to, halftone
+from halftone import CELLS, RECIPE_VERSION, crop_to, halftone
 
 FONTS = Path(__file__).parent / "fonts"
 W, H = 1200, 630
@@ -154,7 +154,7 @@ def make_film_card(film, site, still_path, out_path, cache_dir):
     def draw_it():
         if still_path:
             original = Image.open(still_path).convert("RGB")
-            card = halftone(crop_to(original, (W, H), film.get("still_focus_y", 0.4)), ink["ink"], ink["deep"])
+            card = halftone(crop_to(original, (W, H), film.get("still_focus_y", 0.4)), ink["ink"], ink["deep"], CELLS["share"])
         else:
             card = dot_paper(ink["ink"], ink["deep"])
         draw = ImageDraw.Draw(card)
