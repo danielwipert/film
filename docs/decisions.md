@@ -17,3 +17,8 @@
 | 2026-12-06 | Favicon: mini logo (striped "20" over the Sunset cascade, on black); thicker stripes on the tab-size versions | Matches the header; black stands out in light and dark tabs | static/img/icons/, base.html |
 | 2026-12-06 | 404 page: "Please stand by" with color bars in the ten inks | Uses every film ink; "stand by" fits a countdown | templates/404.html, site.css |
 | 2026-12-06 | Share images: one home card (the masthead) plus one card per film ("No. 20 / TITLE" in its ink, over its halftone still when there is one), drawn by Python at build time | Each film's release post gets its own picture | sharecard.py, fonts/ |
+| 2026-12-06 | Reviews come from Dan's Letterboxd data export via tools/pull_letterboxd.py (Letterboxd blocks automated access) | Every review word for word, in one go; re-runnable | tools/pull_letterboxd.py |
+| 2026-12-06 | Two reviews: the full first review, then the rewatch note under "Second viewing" | Keeps both; explains why a film ranks higher than its first review | tools/pull_letterboxd.py |
+| 2026-12-06 | Review section headings ("| The Script |") become big Anton subheads in the film's ink | Dan's pick after mockups | build.py, film.html, site.css |
+| 2026-12-06 | "Headline --" line becomes the standfirst; rating lines stay at the bottom of the essay as written | Dan liked the headline up top and the score at the end | tools/pull_letterboxd.py |
+| 2026-12-06 | Short or missing reviews: use what's there (one-liners become the standfirst) and mark the rest [placeholder]; the build blocks release while an essay has a placeholder line | Nothing written is lost; nothing half-done goes live | tools/pull_letterboxd.py, build.py |

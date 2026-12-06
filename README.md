@@ -18,6 +18,7 @@ Built the same way as Uncharted Tracks (the songs site).
 | `fonts/` | Font files `sharecard.py` draws with (free, SIL Open Font License). The website itself uses Google Fonts. |
 | `templates/` | The page layouts (HTML with blanks that `build.py` fills in), including the "Please stand by" 404 page. |
 | `static/` | The stylesheet, the favicon files (`static/img/icons/`) and the original film stills (`static/img/stills/`). |
+| `tools/pull_letterboxd.py` | Copies your Letterboxd reviews into `films.yaml` from your Letterboxd data export. |
 | `tests/films_test.yaml` | Stand-in data with the whole countdown live, for checking the design. |
 | `_site/` | The finished website. Made by `build.py`; not saved in git. |
 | `.github/workflows/site.yml` | Tells GitHub to build and publish the site on every push. |
@@ -69,3 +70,15 @@ python -m http.server 8000 --directory _test_site
 3. Under **Custom domain**, type `film.danielwipert.com` and save.
 4. In Cloudflare DNS for danielwipert.com, add a **CNAME** record: name `film`, target `danielwipert.github.io`, proxy **off** (gray cloud).
 5. Back in GitHub Pages, tick **Enforce HTTPS** once it lets you.
+
+## Pulling in your Letterboxd reviews
+
+1. On letterboxd.com: your name → **Settings** → **Import & Export** → **Export your data**. A zip downloads.
+2. In this folder, run:
+
+```powershell
+python tools/pull_letterboxd.py C:\path\to\letterboxd-export.zip
+```
+
+It fills every film whose essay is still a `[placeholder]` and lists which films still need writing.
+It never overwrites an essay you've already filled in, unless you add `--force`.

@@ -83,6 +83,9 @@ def check_films(films):
         for field in REQUIRED_FIELDS:
             if field != "rank" and is_placeholder(film.get(field)):
                 problems.append(f"'{name}' is missing '{field}'")
+        essay_paras = [p.strip() for p in (film.get("essay") or "").split("\n\n")]
+        if any(p.startswith("[") for p in essay_paras) and not is_placeholder(film.get("essay")):
+            problems.append(f"'{name}' essay still has a [placeholder] line")
         if film.get("rank") in seen:
             problems.append(f"Rank {film.get('rank')} is used more than once")
         seen.add(film.get("rank"))
@@ -105,6 +108,23 @@ def smart_quotes(text):
 TEXT_FIELDS = ["title", "essay", "standfirst", "pull_quote"]
 
 
+def essay_blocks(essay):
+    """Split an essay into blocks for the template. A paragraph starting with
+    '## ' is a section heading; everything else is a normal paragraph.
+    The first paragraph gets the drop cap; the pull quote goes after the second."""
+    blocks, text_count = [], 0
+    for para in (essay or "").split("\n\n"):
+        para = " ".join(para.split())
+        if not para:
+            continue
+        if para.startswith("## "):
+            blocks.append({"kind": "heading", "text": para[3:]})
+        else:
+            text_count += 1
+            blocks.append({"kind": "text", "text": para, "n": text_count})
+    return blocks
+
+
 def add_extras(site, films):
     """Add the things templates need that aren't typed in by hand."""
     size = site["list_size"]
@@ -113,7 +133,7 @@ def add_extras(site, films):
             film[field] = smart_quotes(film.get(field))
         film["ink"] = ink_for(film["rank"], size)
         film["url"] = f"film/{film['rank']}/"
-        film["paragraphs"] = [" ".join(p.split()) for p in (film["essay"] or "").split("\n\n") if p.strip()]
+        film["blocks"] = essay_blocks(film["essay"])
         # The Cinematheque-style fact line: "USA 2026 · Dir. Name · 112 min. · English"
         parts = []
         if not is_placeholder(film.get("country")):

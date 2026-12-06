@@ -11,8 +11,9 @@
 #   - Each film starts with "- rank:".
 #   - Facts (director, runtime, credits...) can be filled by tools/fill_tmdb.py.
 #   - For the essay, write normal paragraphs under "essay: |" with a blank
-#     line between them. Keep the indent. Where you already have a Letterboxd
-#     review, paste it in (or use tools/pull_letterboxd.py).
+#     line between them. Keep the indent. A paragraph starting with "## " is a
+#     section heading (shown as a big subhead in the film's ink).
+#     tools/pull_letterboxd.py copies your Letterboxd reviews in for you.
 #   - "still" is optional. Leave it out and the page shows a dot pattern in
 #     the film's ink. With a still, the site turns it into a halftone print.
 #   - Anything in [square brackets] is a placeholder; the build lists what's left.
@@ -68,7 +69,49 @@ films:
     standfirst: "[One sentence on why this film made the list.]"
     pull_quote: ""
     essay: |
-      [Your essay or Letterboxd review goes here.]
+      ## What Works
+
+      I mean vibes, right? Film is an expansive medium that provides ample free room to explore and play. This film feels free, which is rare.
+
+      ## What Doesn’t Work
+
+      I am a traditionalist when it comes to story. You can see that in any review I have written. I am all for exploration and experimentation, but you have to earn it. That is, if you are gonna swim out past the breakers, you better make sure you know how to swim.
+
+      That is to say, you need to earn the right to push past genre and push past story conventions. But you need to do that ground work in the script and shoot to hold our hand, so we are able to go to the place you want us to go with you, as the artist. I felt like I was just shoved in the deep end here.
+
+      ## Concept
+
+      Let's be honest, a bit niche. High end fashion is not really a large world. It also works on extreme exclusivity and 19th century social politics (see also Devil Wears Prada).
+
+      The pop world angle was an attempt. But Mother Mary is pretty high concept. This is not Sabrina Carpenter, Chappell Roan, or Taylor. This is more akin to like Lady Raven from Trap. That is, a totally fictional construct that seems pretty distant from reality.
+
+      This all being said, the set up is very unique, and it seems quite personal to the creator. Despite the obscure character origins, the two hander is structure done well and quite engaging. I felt like I was in the room with them, the whole time.
+
+      ## Writing and Narrative Structure
+
+      Some good, some great, some bad. The sustained and intense tête-à-tête is very good. Sadly, the rest of the film can not really match that intensity or really support it.
+
+      ## Direction
+
+      Maybe the highlight. Not a traditional story with lots of experimental flourishes. This is a very tough project. I have not seen Ghost Story or Green Knight, so I can't speak to the oeuvre, but this film is very promising.
+
+      ## Technical Craft
+
+      Very good, interesting, and rich. What the story lacks it makes up for in sound design, production design, and visuals.
+
+      ## Performances
+
+      Two handers require equal players. Michaela Coel is sensational and mesmerizing. Anne Hathaway is not.
+
+      It is not worth discussing Coel, because she is exceptional and carries the film. Hathaway is a much more difficult subject. My default line on bad performances is that I never blame the actor. In this case, I think it is more complicated.
+
+      In short, Hathaway is very miscasted in the role as Mother Mary. She is a great actor who has excelled in Rachel Getting Married and more mainstream fare like Prada, Intern, Idea of You. But she is a type. This role required something she could not give.
+
+      ## Final Take
+
+      A fascinating film. I didn't love it, but certainly didn't hate it. It gets extra points for trying something different. It doesn't entirely work, but that does not matter. The fact the film exists is a victory.
+
+      Current Rating: 68/100
 
   - rank: 18
     slug: the-housemaid-2025
@@ -85,7 +128,7 @@ films:
     distributor: "[Distributor]"
     trailer_url: ""
     where_to_watch: []
-    standfirst: "[One sentence on why this film made the list.]"
+    standfirst: "Erotic Thrillers are back baby."
     pull_quote: ""
     essay: |
       [Your essay or Letterboxd review goes here.]
@@ -105,10 +148,62 @@ films:
     distributor: "[Distributor]"
     trailer_url: ""
     where_to_watch: []
-    standfirst: "[One sentence on why this film made the list.]"
+    standfirst: "A rushed narrative tributary of the Resident Evil franchise is fun romp before it runs dry"
     pull_quote: ""
     essay: |
-      [Your essay or Letterboxd review goes here.]
+      ## The Concept
+
+      I was very skeptical when this was announced. I just didn’t get it. Cregger was coming off a high from Barbarian and Weapons. As I recall, there was a bidding war for Weapons. I thought that film was near a masterpiece. Resident Evil has such a terrible track record on film. I don’t think I like a single one. But at the same time, Zach seemed like he was in the zone, and he resolutely stated he was doing his own version, so I was onboard.
+
+      ## The Script
+
+      I think this is where the problems often start and end with a film. I have my MA in Literature, so I tend to be quite biased when it comes to the power and influence of the written word on a page. The script here is messy to say the least. I think the characterization is quite poor for the lead, Bryan. There is the girlfriend subplot, but that honestly felt very forced. There are no other characters. The rest, even with big-name actors, are bit parts.
+
+      The script clocks in at 95 pages. Sure, it is brisk, but it feels much too lite for this story and this narrative universe. We have 30 years of Resident Evil lore to pull from, and I think Cregger sliced much too close to bone.
+
+      ## The Direction
+
+      Absolutely fantastic. Zach Cregger is easily one of my favorite directors working today. He is so inventive and creates such wonderful setups and payoffs. I hope he makes a film every year until he no longer can. I particularly loved the opening 30 minutes of this one, lots of suspense and immaculate horror vibes.
+
+      Now the downside here is odd vibe shift at the end. The last 20 minutes feels almost as comedic as Re-Animator or even the recent Venom films. Honestly, I think that was a bizarre and wrong choice. Resident Evil is a horror game, not a comedy. Camp is fine, but it is a fine line.
+
+      ## The Performances
+
+      Baffling, I would say. I like Austin Adams a lot. He was a highlight in Weapons. I also really liked him in the now seemingly forgotten Paper Towns. Here he plays a complete dufus and dweeb, which I think was another wrong choice. We want to root for him, but we can’t because he is so fucking stupid throughout this movie. Why the fuck would he throw a ladder at a dog? One that is mean and cruel. He didn’t know the dog was possessed at the time, so don’t use that as an excuse. Also, the dog couldn’t hurt him while he was up in the barn. Two, you need a ladder to get down. Honestly some bizarre choices with his character.
+
+      That being said, I think Austin does a fantastic job with the role he was given. There is almost no one else in this film, which is a huge problem. Kail Reis is on screen for, like, 3 minutes and owns her bit part. Paul Walter Hauser hams it up really nice but is on screen for like 5 minutes. Why hire heavy hitters like Reis and Hauser and then dispose of them almost immediately?
+
+      ## The Technical
+
+      Wondrous. Cregger is the man for making things pop on screen. Great technical and practical effects. Really good framing and character awareness as well.
+
+      But honestly way too much CGI, especially at the end. I am not being a dick, but this did actually remind me a lot of Venom films. It was that sloppy and dumb.
+
+      The sound design was fantastic. The cinematography was also great. Some really gorgeous shots in this.
+
+      ## What Did Not Work
+
+      The entire concept. I have been reading a lot about this film over the last couple of weeks with the reviews and press circuit. The main complaints coming from Resident Evil nerds are mostly moot. Cregger said he was doing his own thing way back when this was announced, so no one should be surprised that the film doesn’t directly link to or call back to the games or other movie that often.
+
+      I have read some criticism of the film that states it feels like Resident Evil DLC or just a well-done strung together series of set pieces. In my opinion, the core problem with this film is a hollow story. This is not a full screenplay. It is missing so many components that are required to make a great film. The most important being an emotional arc. There is none. He tries with the pregnant girl subplot, but it is so loose and nebulous that we lose it in the blinding snow and showers of gore. Contrast this to Weapons, where the emotional arcs are myriad and woven together with such fine skill.
+
+      I am not even sure what the initial idea was here. I have heard Zach talk about how he came out with Weapons. It was just "a teacher arriving at a class where all her kids are gone except one.” He figured out everything else later. I think this style of “creative prompt” writing caught up with him with Resident Evil. There is just not an actual emotional narrative that takes us from point A to B and finally to Z. Yes, I can be a genre purist and all-around asshole that embodies an overly pompous art critic. I don’t fucking care. Creating a film without a basic emotional plot is like building a car without an engine, it is an inert hunk of metal that doesn’t do the only thing it was built to do.
+
+      In that sense, I think some of the DLC and set piece-only criticisms ring true. The film feels like playing a video game for 90 minutes. You get through a couple of areas or pass a few missions, but 80% of the game is left undone. It's fun as hell, but it felt absolutely incomplete. The most recent Resident Evil games took around 10 hours to complete the main story. I think Zach tried to cram all that into 90 minutes and failed.
+
+      ## What Did Work
+
+      The directing, technical aspects, and acting were all top-notch. Cregger is a true craftsman. It is just sad that the story wasn’t strong enough to be the fourth leg of the table. It could have been a horror classic, but instead we get a fun and rompy ride that ends much too quickly. He could have leaned much harder into the comedy elements. I heard somewhere one of the original screenplay drafts did just that. I would have loved to see that movie. Instead, what we got was a lot of half-measures.
+
+      ## My Final Take
+
+      I was very excited to see this one, which is why I saw it on the official opening day at a 12:30pm screening in IMAX. I loved the trailers. I loved Weapons so much I saw it three times in theaters and then probably three more times at home. I was pretty let down by Resident Evil.
+
+      My gut says this was rushed too quickly. The script needed a ton of work, maybe another year of work with a lot of script doctors involved. All film is storytelling. You must have a compelling story to tell. There simply was nothing very compelling here. You need a protagonist who we like or at least could be attracted to, and you need to put them through an emotional journey. That never happens in Resident Evil. It is really just a horror action comedy where we go from a starting point to a save point. The game is left unfinished.
+
+      I am reminded a lot of the often-quoted storytelling rules that Trey Parker and Matt Stone use while writing South Park. The "But / Therefore" Rule. When outlining an episode, they look at the sequence of story beats. If the words "and then" naturally fit between the beats, the story is considered dead and boring. Every scene must be connected by either "Therefore" (showing logical consequence) or "But" (introducing a conflict, roadblock, or reversal). This is where Resident Evil is DOA. The script is just not strong enough to support the wonderful direction, technical craft, and devoted acting.
+
+      Current Rating: 67/100
 
   - rank: 16
     slug: idiots-2026
@@ -148,7 +243,11 @@ films:
     standfirst: "[One sentence on why this film made the list.]"
     pull_quote: ""
     essay: |
-      [Your essay or Letterboxd review goes here.]
+      One of the most consistently solid horror series of the 21st century. This really has no right being as good as it is. The script is better than 90% of streaming original films.
+
+      [Keep writing: this review is short. Add more here, or delete this line.]
+
+      73/100
 
   - rank: 14
     slug: i-love-boosters
@@ -168,7 +267,13 @@ films:
     standfirst: "[One sentence on why this film made the list.]"
     pull_quote: ""
     essay: |
-      [Your essay or Letterboxd review goes here.]
+      This is definitely one of the more unique films I have ever seen. There is not really a good way to classify it. Boots creates his own poetic logic that works about half the time.
+
+      I will say that the editing and production design are incredible. The dialogue is also fantastic. The story is nearly impossible to follow. I am not even sure Boots knew what was happening in some scenes.
+
+      It is a wild fucking ride, and it is a lot of fun. The politics are surprisingly titillating. I rarely see a socialist enjoy themselves this much. But the story is truly nonsensical.
+
+      Current rating: 67/100
 
   - rank: 13
     slug: obsession-2025
@@ -188,7 +293,61 @@ films:
     standfirst: "[One sentence on why this film made the list.]"
     pull_quote: ""
     essay: |
-      [Your essay or Letterboxd review goes here.]
+      ## What Works
+
+      This one comes with a lot of buzz. I think that works a lot in its favor. I think the overall setup is solid. Inde Navarrette is fantastic, and this is a breakout role.
+
+      Curry Barker probably has a lot of talent, but he is quite young and inexperienced. Despite that, the film definitely pops visually, and it sounds fantastic.
+
+      ## What Doesn’t Work
+
+      Well, a lot. I think while the premise is solid, the script takes it nowhere. This is a one-note film. It is a Twilight Zone episode extended to a feature film. That just doesn't work. The lead role is very poorly written. The overall vibe works, but the film is so derivative.
+
+      I was told this was an exciting new voice in horror. Barker's directorial voice may be loud and confident, but exciting it is not. I am not seeing much here besides warmed-up leftovers from David Robert Mitchell, Ari Aster, and the Philippou Bros.
+
+      ## Concept
+
+      I suppose it's kind of clever? I mean, not really, but we have not seen such a meat-and-potatoes take on the Monkey's Paw in a while. I think the connection between infatuation, desire, and obsession is interesting at the very least.
+
+      But again, the concept here was not fleshed out enough to support a feature film. The script needed a dozen rewrites and other writers to help punch it up. There is no story here whatsoever besides the setup.
+
+      ## Writing and Narrative Structure
+
+      Not great. Very bad dialogue. The story drops off dramatically after the first act. It stops being interesting right when it should be taking off. Almost zero thrills.
+
+      ## Direction
+
+      You know, pretty fucking good for a debut film. I won't grade on a curve due to Barker's age. This is well directed. Nothing stood out to me as outstanding in that direction, but the opposite is also true.
+
+      ## Technical Craft
+
+      The film really rides on this. The sound design and soundtrack are great. The overall look is wonderful. The shots are a little flaccid. Production design is quite good but also pretty rote for this type of horror film; The Ring (2002) this is not.
+
+      ## Performances
+
+      Kinda all over the place. The lead is so poorly written that I don't think Michael Johnston could really do much with it. Inde Navarrette is insane and so good. True breakout role and moment for her. The side characters are mostly moot points.
+
+      ## Final Take
+
+      I found this film to be quite disappointing. I knew it within the first ten minutes. The dead cat was just in such poor taste and so manipulative that I could tell the film was not going to come even close to the hype.
+
+      The major problem is that the script is very poor. The concept is rote, but I think Barker has a good spin on it. The issue is that he takes the basic setup absolutely nowhere. The film has zero subtext. It is just "be careful what you wish for." That's it.
+
+      The film is also incredibly derivative of other recent horror films. Barker is heavily borrowing from the last decade of horror: Ari Aster, David R. Mitchell, and the Philippou Bros. There is nothing wrong with inspiration, but you need to take it somewhere; you need to evolve it into your own voice. That did not happen here.
+
+      Curry Barker may have talent, but this film does more to obscure it than illuminate it. It is a souped-up, trashy Blumhouse movie with zero irony and camp. Despite this, the film is hilarious. I laughed as much during this as Devil Wears Prada 2. Unintended Camp.
+
+      I made a bold claim in my Lee Cronin’s The Mummy review from this year. The horror genre is in a creative gully. I am standing by that. No horror film I have seen this year has been amazing. Most of them have been complete trash. Passenger ain't gonna break the losing streak, but I have high hopes for Backrooms.
+
+      That being said, I think we have officially reached the end of the Elevated Horror era. It is about time. The horror genre has been riding the coattails of the Elevated Horror movement for at least the last 5 years. Coasting. We need new voices in horror to make new types of horror films. This is not it. This is copypasta filmmaking.
+
+      Current Rating: 52/100
+
+      ## Second viewing
+
+      I liked this a lot more on 2nd watch. It still feels stilted in many places, and I think the script is very undercooked. But it is a very effective film.
+
+      Current Rating: 71/100
 
   - rank: 12
     slug: project-hail-mary
@@ -208,7 +367,57 @@ films:
     standfirst: "[One sentence on why this film made the list.]"
     pull_quote: ""
     essay: |
-      [Your essay or Letterboxd review goes here.]
+      ## What Works
+
+      Pretty much everything besides the characterization and writing depth. This film is a whizbang. It is a text book popcorn blockbuster. It looks immense, sounds spectacular, and hits the right notes at the right time.
+
+      ## What Doesn’t Work
+
+      Thin characters. The ironic and humorous tone becomes rote, almost as if the story and the characters are stuck on a pre-laid track. The sad moments are sad, but then become moot. It feels like the stakes are cosmic but totally frivolous at the same time.
+
+      ## Concept
+
+      I think this one of the better sci-fi set ups I have seen. The main hook is unique, and I think the plot revelations often feel novel. While the story has the staccato emotions beats of pop-lit, the schmaltz is not enough to deaden its emotional impact.
+
+      ## Writing and Narrative Structure
+
+      I always grade book adaptations on a curve. As someone who spent their formative years studying the structure of long form fiction, I can say confidently that it is a wholly unique medium that rarely translates outside of itself. The plot feels stretched too thin, which is an odd issue for a book translation as the problem often runs in the opposite direction.
+
+      I think this might have worked better as a limited series for HBO or AppleTV. There is more than enough story here for a 6-8 episode series. Ironically, the 2 hr 45 minute run time feels too long for the story we are told. They cleaved too much out and then added filler to sections that didn’t need it.
+
+      The cardinal sin here is the characterization of the two main characters. Grace is not fully drawn and Eva seems more like a one note punch line than an actual person. The emotional depth is there, but the breadth of their personalities is much too narrow. This is the core reason I am scoring in the high 70s vs 80s or higher
+
+      ## Direction
+
+      Fantastic and phenomenal. Lord and Miller are masters of this type of kaleidoscopic kinetic filmmaking. Near pitch perfect.
+
+      ## Technical Craft
+
+      Absolutely stunning. One of the best looking films I have seen in recent memory. The sound design is also next level. Maybe a few points are taken off for the peak-tv cinematography (Severance, Mindhunter, etc). But nothing is too jarring or out of place.
+
+      ## Performances
+
+      Home run. The casting was spot on. Gosling is a true leading man a la Tom Hanks and Tom Cruise. Eva doesn’t work without Sandra Hüller. Both leads carry the film.
+
+      ## Final Take
+
+      Project Holy Grail is a great blockbuster film. It looks and sounds fantastic. The performances from Gosling and Hüller are stellar. The movie may be pushing three hours, but it runs smoothly. There is always something happening that is engaging, exciting, or funny. Lord and Miller know how to make an old school four-quad popcorn movie.
+
+      Enough gushing. What actually interests me the most here is what is missing. Why is this not a 4.5 or 5 star movie? The movie that keeps popping up in my head as a foil is Top Gun Maverick, which is a 5 star blockbuster for me.
+
+      Where Top Gun Maverick felt riveting and euphoric, Project Hail Mary felt fun and exciting. The difference is emotional depth, which comes from intricate and precise characterization. Where Top Gun had layers of psychological depth, Project Hail Mary simply does not. Instead Hail Mary trades on irony, humor, and soft smarminess. Gosling is fantastic, but he is only allowed to be one mode: sardonic and self-deprecating. Yes, the film runs on hope, but that hope is never really tested.
+
+      I think where Project Hail Mary falls short is in its source material: an Andy Weir novel translated to screen by Drew Goddard. This is The Martian, but better. I could watch The Martian any time it is on. The same will be true for Project Hail Mary. This is popcorn maximalism at its finest. But it's minor league baseball in terms of storytelling. Nothing is really at risk here. The characters have just enough emotional depth to make us care, but not enough to make us question. And without questioning, there is no faith. The audience never has to take a leap with the characters.
+
+      While Project Hail Mary is a very good film, it is certainly not a great one, mostly because it never aspires to be one. It never flirts with pretentiousness, because the creative leads were just not willing to go there. Without those narrative risks, this film can only travel so far.
+
+      Current Rating: 77/100
+
+      ## Second viewing
+
+      Did a rewatch with friends last night. My viewpoint hasn't really shifted. I do think the film drags in the middle, I nearly fell asleep. But otherwise, a really good and fun popcorn blockbuster. The full crowd loved it.
+
+      75/100
 
   - rank: 11
     slug: gail-daughtry-and-the-celebrity-sex-pass
@@ -230,6 +439,8 @@ films:
     essay: |
       [Your essay or Letterboxd review goes here.]
 
+      Current Rating: 85/100
+
   - rank: 10
     slug: pillion-2025
     title: "Pillion"
@@ -248,7 +459,47 @@ films:
     standfirst: "[One sentence on why this film made the list.]"
     pull_quote: ""
     essay: |
-      [Your essay or Letterboxd review goes here.]
+      ## What Works
+
+      The acting and set up are just perfect. Harry Melling and Alexander Skarsgård are delightful, but perhaps that is not the right word. I think the narrative structure works very well. The story explores aspects of relationships that are rarely if ever shown in a wide release film. Truly remarkable.
+
+      ## What Doesn’t Work
+
+      This is one of the few movies I have seen that could have used an extra 20 minutes. The biggest flaw is making Ray into a fully dynamic character who just disappears. I get that is realistic or maybe just Colin's lens we are seeing. But the drop off is severe in the last 10 minutes. It feels like an atavistic narrative appendage from the novel.
+
+      ## Concept
+
+      This is based on a book, which makes it a tightrope walk. I think the interesting thing is that the author essentially said the movie has very little to do with the original novel Box Hill. So the film does its own thing, but I suspect that the novel still has an undertow, especially around the ending.
+
+      But at the end of the day, the whole concept is fascinating and very underrepresented in tv and especially film.
+
+      ## Writing and Narrative Structure
+
+      Really well done across the board. The opening hour is just splendid as the story turns us into Colin, navigating a whole new universe with fear, excitement, and ecstasy.
+
+      ## Direction
+
+      I did not see a lot of flourishes here. Harry Lighton is a first timer, and he plays it pretty conservatively as a director. I think this is a neutral point. He focuses on the actors and the words, rather than the camera.
+
+      ## Technical Craft
+
+      Not much to say here. This was tele-shot. We are not meant to feel the camera in this film. Neither good nor bad.
+
+      ## Performances
+
+      Immense. Harry Melling and Alexander Skarsgård are truly phenomenal. This is an actor's showcase film. The entire story, vibe, and film rest on their shoulders. They killed it.
+
+      ## Final Take
+
+      I was very excited for this one. So I had high expectations going into it. They were met and exceeded in many ways. I honestly can not say enough about the performances. Melling plays his part perfectly, but it it is Skarsgård who has the tougher role and elevates this film. He is so layered while doing so little, what a fucking actor. Just like his father.
+
+      I loved the story. I have zero experience with this world. But it felt fully drawn to me. I am extremely perplexed by the bizarre misreadings of this film. While I do not partake in the BDSM world, I know what it is and how it works. It takes about 2 minutes to find out. So if you do not know anything about BDSM relationships dynamics, I would implore you to do some casual research before forming an opinion on this film. I am hearing way too many ill-informed hot takes that clearly have no clue what goes on in normal BDSM relationships.
+
+      Now it's not all glaze here (always intended). I think the story ends much too soon. If you know the novel, you can understand why. In that sense, it holds true to the novel. But as the author noted, this movie has very little to do with the novel, so I do not understand why they keep a similar ending. We need to see what happens to Ray. The movie makes him too integral to the story to just drop him.
+
+      The Day Off is so fucking magical. Even if it had to end, we need to see Ray. It needed the gas station scene from Umbrellas of Cherbourg. We need to see that the characters have moved on, but the embers of their love still remain floating in the miasma of the universe.
+
+      Current Rating: 83/100
 
   - rank: 9
     slug: union-county-2026
@@ -348,7 +599,65 @@ films:
     standfirst: "[One sentence on why this film made the list.]"
     pull_quote: ""
     essay: |
-      [Your essay or Letterboxd review goes here.]
+      ## What Works
+
+      This shouldn't work. I remember seeing the trailer for this with a good friend, a friend with whom I had watched the original at least a few times; she leans over and says, "Unnecessary." And this film seems like it would be the second act of a one-act play.
+
+      In actual manifestation, we have gotten something entirely different. This film acts almost like an apology for the first film. The shift in tone and cultural conjuring is almost breathtaking. The film feels special in many different ways, which makes its very existence seem impossible. It is so far superior to the original that the first film feels like a cynical cash grab prequel.
+
+      ## What Doesn’t Work
+
+      For a film of this type, literally nothing. It is a nearly flawless execution of big-budget, adult-lite drama comedy. You know how I complain how they don't make them like they used to? THIS, this is making them like they used to.
+
+      ## Concept
+
+      Someone on here joked that this was the first romcom between all women. Not entirely off, there is little to no agro male energy in this. What is fascinating is that the frail Male Ego loomed large over the first film. Latent patriarchy submerged the first film in Aughts awfulness. Here it is nowhere to be seen.
+
+      This was a ballsy move (see what I did there). The film feels and acts as if MAGA doesn't exist and I think perhaps accurately sidelines it to where it currently stands, a nonentity in a world of actual possibilities.
+
+      The business machinations here are fine, but they are all a backdrop to the relationship dynamics, which are the core of the story.
+
+      ## Writing and Narrative Structure
+
+      Impeccable. Truly divine pacing, characterization, and plotting. So good, you never notice it. Aline Brosh McKenna should be doing a new movie every year.
+
+      ## Direction
+
+      Like the above, I couldn't tell this was directed. We forget how much of the craft of filmmaking goes into making it an illusion. Conjuring that illusion is so difficult. David Frankel nails it, and this more than makes up for any downturns in his career. Get him more work now.
+
+      ## Technical Craft
+
+      I can not say much here. Since this is not a cinephile's buffet of abstruse or obscure shots, production design, editing, or sound design. It looks and sounds amazing, that's it.
+
+      ## Performances
+
+      I recently wrote how Anne Hathaway was not the right fit for Mother Mary. She didn't have the right stuff for that role. Here, she is literally perfection on screen. She also The Intern. She plays the imposter syndrome girl boss so well. I think she is a cipher for a lot of millennials in the corporate world: goody two shoes, hyper ambitious, totally locked out of actual power, stuck between Gen X and Boomers mgmt who think abuse is a form a management and Gen Z who never cut their teeth in the old ways of the world.
+
+      Meryl Streep, what to say. The master is masterful. I think she is leagues better in this one than the first. She actually seems human and layered, and I think that is the writing.
+
+      Stanley Tucci, perhaps the heart of the film. Just holds the whole thing together. We could talk about gender what that means here, but that is truly boring and rote. Tucci is Tucci, and is the paradigm of why gender norms are pointless, reductive, and ultimately self-destructive.
+
+      Emily Blunt walks a delicate line here. She is written a bit like a shrew, but she is able to give the character more depth via her performance which stumbles here and there. She is certainly the weak link in the four, but not enough to even dent the pristiness of the film.
+
+      Shout outs to Justin Theroux for one of the best performances he has ever put in. Caleb Hearon is giving ICON.
+
+      ## Final Take
+
+      I went to go see this because I had A-list and I was tired. I thought I was going to take a nap during it. But I was totally locked in from the first scene.
+
+      It is very hard to state how different this film is from the original. While I enjoy the original as a fluff watch, it was a byproduct of two awful ideologies: high fashion and the extreme misogyny of the early to mid-Aughts. They are, of course, two sides of the same coin. High fashion masquerades as art when it is often just a slop bucket for hypercapitalist patriarchal degeneracy. When the first movie came out, our society had subsumed so much toxic masculinity that it could easily hide out in a mostly female world like luxury fashion.
+
+      Not much has changed in that world, sadly, but the rest of the world has. As fascism took root in America in the 2020s, one would assume the sequel would be more of the same simp stance on agro-masculinity and its capitalist enablers. But no, this film does something entirely different.
+
+      One, this film acts as an apology for the first. We didn't need that, but it is very nice to have and acknowledge how anti-women society had become in the early to mid Aughts. High fashion then was more a cultural production for the subjugation of women than any actual creative production.
+
+      Two, this film feels like one of the first where Gen Z and Millennials band together to kill off the cultural miasma left behind by Gen X and Boomers. I was surprised by how prominent younger millennial and Gen Z ideologies were present here. It was so refreshing and confident that this film feels like a moment. Where the two youngest generations of adults have envisioned a future without the shitty old ways of the world. That vision is beautiful.
+
+      Three, this is a film about loving other people who are not your partner or your family. We need to see more of this. I am so sick of people prioritizing other human beings based on relationship status. Shut the fuck up, treat everyone you meet with kindness, love, and respect. That is what a good person does; everything else is just moral performaxxing.
+
+      Three, I am a cynical prick most of the time who has many chips on his shoulder. This movie turned me into a pile of goo.
+
+      Current Rating: 87/100
 
   - rank: 4
     slug: evil-dead-burn
@@ -365,10 +674,50 @@ films:
     distributor: "[Distributor]"
     trailer_url: ""
     where_to_watch: []
-    standfirst: "[One sentence on why this film made the list.]"
+    standfirst: "A great entry into the Evil Dead series that wields extreme and cruel gore beyond mere sensationalism"
     pull_quote: ""
     essay: |
-      [Your essay or Letterboxd review goes here.]
+      ## The Concept
+
+      An Evil Dead movie speaks for itself. You either get it and like it. Or it is just not your thing. It is a genre in and of itself. I think Evil Dead (2013) reset the series. The comedy is different now. It is harsher and much more cruel. But life is a lot different than it was in 1981, and in many, many ways, life is much harder. The new trilogy reflects that harshness.
+
+      ## The Script
+
+      Stellar. Truly grounds pretty much every scene and set piece in an actual emotional narrative. This was mostly missing from Rise, so I am confused why the reception on this one has been more muted. The family and abuse angle propels the violence forward, never getting tired or rote.
+
+      ## The Direction
+
+      Not a compliant from me. The finale is a bit garish. Sébastien Vaniček understands the Evil Dead language and nails it.
+
+      ## The Performances
+
+      Fantastic. Souheila Yacoub is clearly the standout. Tandi Wright is also very good. Everyone else is wonderful.
+
+      ## The Technical
+
+      This really makes the film. The look, the feel, and execution are some of the best horror I have ever seen. This is not torture porn schlock. It is much too specific and detailed for that. Also, it is fucking gross, which is exactly what Evil Dead is all about.
+
+      ## What Did Not Work
+
+      I needed a bit more mythology. We get just a bit of the lore, but I wanted and needed more. I think the ending with the husband just didn't work super well. It felt like the end of a Terminator movie? But honestly the rest of the film makes up for it.
+
+      ## What Did Work
+
+      This is another great chapter in the Evil Dead series. I liked Rise, but this is much better. It is not as good as Evil Dead (2013) which is a 5/5 for me. The script and main story are just really well done. That strong foundation is then used to support extreme exploitation gore. You can't sell the gore without the story.
+
+      The film rides on Souheila Yacoub, and she owns the role. Just like Jane Levy in the 2013 movie.
+
+      ## My Final Take
+
+      I saw Bone Temple when it came out early this year. That movie featured a scene that I thought was one of the most awful and disgusting things I had ever seen. Then I saw the Mummy, and it felt like the trend was continuing. Gore and violence are a philosophy. They are a tool within filmmaking. Many writers, directors, and producers do not seem to understand this.
+
+      Sébastien Vaniček gets it. Extreme gore can be illuminating. It is not just about sensationalism. Gore is a very, very tough language to learn, understand, and yield. Romero got it. Raimi is a master of course. But I haven't seen extreme gore wielded this good since Evil Dead 2013. The finale drops the ball a bit, but it is just a bumpy landing. Overall, really fantastic.
+
+      Current Rating: 82/100
+
+      ## Second viewing
+
+      Even better on second viewing. Honestly just shy of the Neo Trilogy high mark of 2013. This is probably the best trilogy in horror in the 21st century.
 
   - rank: 3
     slug: the-drama
@@ -388,7 +737,51 @@ films:
     standfirst: "[One sentence on why this film made the list.]"
     pull_quote: ""
     essay: |
-      [Your essay or Letterboxd review goes here.]
+      ## What Works
+
+      Somehow everything. The vibes are immaculate, the narrative mechanisms tick like a clock. It builds and hits at the right moment and the finale is perfect.
+
+      ## What Doesn’t Work
+
+      Nothing comes to mind. A story like this is essentially walking a tightrope while juggling flaming swords. Somehow they pull it off.
+
+      ## Concept
+
+      Insane. Unfilmable. Who in their right mind thought this would be a good idea.
+
+      ## Writing and Narrative Structure
+
+      The pacing and dialogue are fantastic. The overall structure is impeccable. The ending accents the brilliance of the entire film.
+
+      ## Direction
+
+      Most the credit has to go here. To make this thing not only work, but be amazing. That is a directing feat. Should be Best Director nom.
+
+      ## Technical Craft
+
+      The weaving of the past and imagined into the normal flow of the story,  just wonderful. What stands out to me is how little hand holding is done. Everything is shown as is, we are not given any sign posts if something is real, imagined, or remembered. High Art.
+
+      ## Performances
+
+      None of this could have could have come together without Pattinson or Zendaya playing like Jordan in the 91 Finals. Pattinson is asked to do the most, and he answers the call with such confidence that it comes across as effortless. Zendaya was the most surprising. While I have liked her acting in the past, this is just something else, something out there, something primal and raw.
+
+      Also Alana Haim should be praised as well. Her counter to the main characters helps drive the story forward and grounds the audience reactions. Mamoudou Athie further glues the four core characters together as the reasonable one.
+
+      ## Final Take
+
+      I went into this one with very low expectations. I thought the trailers were terrible, and I think they still are. A24 needs to learn from the major studios on how to properly sell a film. They just don't get it. They are no longer just selling vibes like in the 2010s.
+
+      I knew the twist going in, and it is not a twist. It is the core idea of the film. To say it is off-putting, it is vast understatement, especially to American audiences. Only a European could make this movie, no American would touch this.
+
+      Not only does the indefensible premise work, but the film thrives on it, creating something entirely new. I would call it a black comedy but it is not. It is darker and more revealing than that, and it is also stringently humanist. This is what pushes the film to the stratosphere.
+
+      If the film was just able to make something coherent with the absurd premise, it would be a miracle. The film does that and so so much more. It implicates us all in the horrors we have created in this country. As much as we want to blame individuals or guns on our ills, we have no one to blame but our own collective narcissism and indifference to our brother and sisters.
+
+      Current Rating: 92/100
+
+      ## Second viewing
+
+      Even better on second viewing, inching towards 5 stars. This is the movie to beat this year. Could be runaway number 1 for me.
 
   - rank: 2
     slug: the-weight-2026
@@ -405,10 +798,46 @@ films:
     distributor: "[Distributor]"
     trailer_url: ""
     where_to_watch: []
-    standfirst: "[One sentence on why this film made the list.]"
+    standfirst: "One of the best debut films I have ever seen"
     pull_quote: ""
     essay: |
-      [Your essay or Letterboxd review goes here.]
+      ## The Concept
+
+      If you have seen Wages of Fear or Sorcerer, the story here will feel familiar. This is not nearly as cynical as Friedkin’s 1970s recently reclaimed classic, but it has a certain existential angst to it that feels in the same key. This is a throwback concept and narrative perspective, and I think it works exceptionally well.
+
+      ## The Script
+
+      I haven’t seen a better script on screen this year or maybe in the last few years. The script is incredible. If this script doesn’t win an Oscar, it will be a travesty. This is classic Hollywood writing. It is at that level. It was so clearly worked over and over and over. A great script is formed like a vase. It comes out best with constant low-grade pressure over a long period of time. Writing is one of the most difficult art forms, and a masterful script like this only comes along every so often.
+
+      Now I may be overreacting. Writing has become a lost art in the streaming era. The narrative slop that gets released every week on Netflix and Amazon has lowered the tide for all screenwriting. This script feels like Mount Everest compared to even the best stuff on Netflix these days. So I don’t know if the height is just one of relative relief or perhaps a new standard.
+
+      ## The Direction
+
+      Very good. I was not always sold on the shot composition and editing, but there are more than enough steller sequences to forget the subpar ones. The thunderstorm scene is a real standout. This is a debut feature, which is mind-blowing until you realize the director is 52 and has been an editor since he was a teenager.
+
+      ## The Performances
+
+      Fantastic across the board. Ethan Hawke is pretty much always good, but here, he is on another level. Russell Crowe is great. The standout to me was Austin Amelio who continues to be the highlight of any film he shows up in. All the smaller parts have strong performances as well, which is the key sign of a great film.
+
+      ## The Technical
+
+      Absolutely gorgeous. I had some small issues with how certain scenes were edited, like the big stone scene. But it just looks fantastic the rest of the time. The sound design is always a fascinating standout. You don’t think a period movie like this would be this loud. Some solid needle drops as well.
+
+      ## What Did Not Work
+
+      I think the only thing that didn’t work is that the ending felt just a bit saccharine. But I can’t tell if that is also the reason the whole film actually works. What I felt was a maybe tonal mismatch. The entire movie feels like The Revenant, but the ending feels like a throwback to 1980s filmmaking. A happy ending to that absolute trudge of a film. I still don’t know if it works, but right now I think it does.
+
+      ## What Did Work
+
+      The script, acting, and direction are all world-class. We have not seen this level of screenwriting in a long time. Not only that, but this is not a cynical or overly dark script. It is easy to be deep if you simply plumb the depths of human misery. But this is not misery porn. This is classic filmmaking at the highest level. The script and director understand the key element here, which is hope. You have not been able to show hope on screen without being ridiculed for 30 years. With a film this good, that era is finally over. Remember that feeling at the end of Shawshank?
+
+      ## My Final Take
+
+      The Weight is a fantastic film with an incredible script, wondrous acting, and inventive directing. This will absolutely be in my top 10 or even top 5 for the end of the year. It is that good.
+
+      One of the things I have been pondering is why we have not seen a lot of movies like that since 2000. We saw some in the 1990s, but this almost feels like a 1980s movie. At the same time, the vibe is so dark and oppressive, it does seem indebted to the depths of 1970s fatalism. It somehow has the narrative tightness and optimism of the 1980s with the cynical darkness of 1970s New Hollywood. I don’t know how he did it, and I am not sure I have ever seen it done before
+
+      Current Rating: 85/100
 
   - rank: 1
     slug: backrooms-2026
@@ -425,7 +854,65 @@ films:
     distributor: "[Distributor]"
     trailer_url: ""
     where_to_watch: []
-    standfirst: "[One sentence on why this film made the list.]"
+    standfirst: "A superb debut feature. Insane production design and wonderful lead performances carry the film despite a stubby script that fails to nail the landing."
     pull_quote: ""
     essay: |
-      [Your essay or Letterboxd review goes here.]
+      ## The Concept
+
+      This film sort of has a cheat code considering the memelore and shorts Kane Parsons already produced for Backrooms. That being said, the concept is exceptional. There is just something very alluring about this mixture of creepypasta and liminal spaces. It really captures something in our collective unconscious. For example, I had been working on a story about an abandoned office park for a good 3 years before I ever heard about liminal spaces and Backrooms. It is just something in the air right now.
+
+      ## The Script
+
+      I think the translation from the YouTube shorts to a feature-length mostly works. The only problem that pops up is when Will Soodik tries to make the vibez mean something deeper to Clark. It just doesn't land, and the attempt comes across as grade school Jungian slop. Outside of that big slip-up, the rest of the script is pretty tight and well drawn out.
+
+      ## The Direction
+
+      Very impressive for a person his age. Kane must have been directing this as a 19-year-old. That alone is pretty insane. If I am not grading on a curve, I think the directing is solid. Not really exceptional and noteworthy per se. I didn't notice and feel a lot of flourish or accent to the flow and editing for the film. The production design handles most of that.
+
+      ## The Performances
+
+      I don't know how the hell they pulled two of the best actors working today. This film rests on the shoulders of Chiwetel Ejiofor and Renate Reinsve, and they both are exquisite. They understood the concept and story so well that they fully inhabit the characters.
+
+      Love to see Lukita Maxwell in this as well. She slays in Shrinking. There were only a couple of rough spots here for Renate, but they were split seconds that felt off. That is a directing/editing problem, not an acting one.
+
+      ## The Technical
+
+      Massive shout out to the production design, which is as vital to this film as the script and performances. Truly phenomenal. So odd, bizarre, and unsettling.
+
+      I felt like the sound design could have used some work, especially after how amazing the sound was in Obsession.
+
+      I didn't notice a ton of super interesting cinematography. The concept and script call for a lot of abstruse shots, but those were more plot than style driven.
+
+      ## What Did Not Work
+
+      I think the script really drops off after a certain point. The moment we shift to Mary, the story seems to lose its way down in there in the labyrinth. I know it is hard to translate an abstract concept like Backrooms to an actual feature-length story. I think they were halfway successful.
+
+      By the end, the movie started to film like the first film in a trilogy. But that is not great for its longevity. We needed much more closure here at the end.
+
+      ## What Did Work
+
+      The journey from creepypasta to YouTube shorts to A24 film is not easy. The fact that this even exists and that it is a good film borders on miraculous.
+
+      The production design is so good, I think it distracts from the rest of the movie. With the amazing look of the sets, it is no surprise they left out the final 20% of the story.
+
+      The performances are also the real standout here. Two of the best, giving their best.
+
+      ## My Final Take
+
+      Damn, did Covid do a number on young people. This film feels like the first post-Covid movie that attempts to uncover the unimaginable damage the pandemic did to children. The kids are not alright, you all.
+
+      Backrooms is a fantastic debut and a good movie. There were a million ways this would not have worked. Parsons and the producing team somehow avoid almost certain disaster.
+
+      That being said, the film is not a great one. I am sure of that. But I think it puts Kane Parsons on the map for horror filmmaking. I am sure we will get a sequel. In many ways, I think Kane is let down by a script that felt about 80% of the way there but just drops out right when the story needed its denouement.
+
+      I am very glad this film is doing so well at the box office. This is Gen Z making its mark both on the creative side and the social side. There is no way a millennial could have made this. It is too intertwined with youth culture of the last decade. It is wonderful to see the next generation start to take off.
+
+      Current Rating: 72/100
+
+      ## Second viewing
+
+      Caught this again on VOD. Plays way better on second viewing, just like Obsession. I think this will be viewed as a milestone in horror filmmaking. This isn’t just the arrival of Gen Z. There is something much deeper and important here than just a coronation of new talent. It won’t make sense as to what this film is about until many years later. I still don’t know what It Follows is really about, and it’s still the best horror film of the 21st century.
+
+      I think generally speaking, Backrooms grounds its horror in psychoanalysis. That fallen form of therapy and philosophy has been hidden for many decades, especially in America. I don’t think Parsons is super aware of why his perspective feels so fresh. He is just following his gut. Ironically, the rise of the internet and social media drastically increased our production of selfhood, yet that rapid increase in action left little to no time for mental or emotional processing. For Gen Z, this built-in disassociation surged into hyperdrive during the COVID isolation. The kids are definitely not alright. Backrooms is their Crack-Up.
+
+      Current rating: 90/100

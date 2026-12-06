@@ -32,9 +32,13 @@
       <p class="byline">By <strong>{{ site.author }}</strong></p>
     </header>
     <div class="essay">
-      {% for p in film.paragraphs %}
-      <p{% if loop.first %} class="drop"{% endif %}>{{ p }}</p>
-      {% if loop.index == 2 and film.pull_quote %}<blockquote class="pull">“{{ film.pull_quote }}”</blockquote>{% endif %}
+      {% for b in film.blocks %}
+      {% if b.kind == "heading" %}
+      <h2 class="essay-head">{{ b.text }}</h2>
+      {% else %}
+      <p{% if b.n == 1 %} class="drop"{% endif %}>{{ b.text }}</p>
+      {% if b.n == 2 and film.pull_quote %}<blockquote class="pull">“{{ film.pull_quote }}”</blockquote>{% endif %}
+      {% endif %}
       {% endfor %}
     </div>
   </article>

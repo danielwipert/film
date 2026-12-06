@@ -166,6 +166,9 @@ img { display: block; max-width: 100%; }
 .byline { font-size: 15px; }
 .essay { font-family: var(--serif); font-size: 19px; line-height: 1.65; }
 .essay p { margin: 0 0 1em; }
+/* Section headings inside an essay ("## The Script" in films.yaml): big poster subheads in the film's ink */
+.essay-head { font-family: var(--anton); font-weight: 400; font-size: clamp(30px, 4vw, 40px); line-height: 1; text-transform: uppercase; color: var(--ink); margin: 1.6em 0 0.45em; }
+.essay-head:first-child { margin-top: 0; }
 .drop::first-letter { font-family: var(--anton); float: left; font-size: 80px; line-height: 0.85; padding: 6px 10px 0 0; color: var(--ink); }
 .pull { margin: 32px 0; padding: 18px 0; border-top: 4px solid var(--ink); border-bottom: 1px solid var(--text); font-family: var(--anton); text-transform: uppercase; font-size: clamp(30px, 4vw, 44px); line-height: 1.05; color: var(--ink); }
 
