@@ -1,0 +1,137 @@
+{% extends "base.html" %}
+{% macro inkstyle(f) %}--ink: {{ f.ink.ink }}; --tint: {{ f.ink.tint }}; --deep: {{ f.ink.deep }}{% endmacro %}
+{% macro tile(f) %}
+  {% if f.sealed %}
+  <div class="tile sealed" style="{{ inkstyle(f) }}">
+    <div class="tile-strip"><span>No. {{ f.rank }}</span><span>Not out yet</span></div>
+    <div class="tile-coming"><span class="stripe">COMING<br>SOON</span></div>
+  </div>
+  {% else %}
+  <a class="tile" href="{{ f.url }}" style="{{ inkstyle(f) }}">
+    <div class="tile-strip"><span class="tile-rank">No. {{ f.rank }}</span><span>Dir. {{ f.director }}</span></div>
+    <div class="tile-still ht">{% if f.tile_img %}<img src="{{ f.tile_img }}" alt="" width="900" height="600" loading="lazy">{% endif %}</div>
+    <div class="tile-text">
+      <span class="tile-title">{{ f.title }}</span>
+      <span class="mono small">{{ f.fact_line }}</span>
+    </div>
+  </a>
+  {% endif %}
+{% endmacro %}
+
+{% block head %}
+  <meta name="description" content="{{ site.author }}'s {{ total }} favorite films of {{ site.year }}, counting down one at a time.">
+  <meta property="og:title" content="{{ site.title }}">
+  <meta property="og:url" content="{{ site.url }}/">
+{% endblock %}
+
+{% block content %}
+<div class="page">
+
+  <header class="dots">
+    <div class="panel masthead">
+      <div class="masthead-top">
+        <p class="serif strong">The {{ site.year }} Program</p>
+        <p class="serif admission">General Admission: Free<br>Running Time: {{ total }} Features<br>Presented in order, No. {{ total }} to No. 1</p>
+      </div>
+      <h1 class="stripe logo">TOP {{ total }} FILMS</h1>
+      <div class="masthead-row bowlby">
+        <span class="masthead-year">OF {{ site.year }}</span>
+        <span class="masthead-url">FILM.DANIELWIPERT.COM</span>
+      </div>
+      <div class="masthead-row serif small-caps">
+        <span>SELECTED &amp; WRITTEN BY {{ site.author | upper }}</span>
+        <a href="#listings">FULL LISTINGS ON BACK ↓</a>
+      </div>
+      <div class="swatches" aria-hidden="true">
+        {% for k in inks %}<span style="background: {{ k.ink }}"></span>{% endfor %}
+        <span class="mono small">Printed in ten inks, one per film</span>
+      </div>
+    </div>
+  </header>
+
+  <section class="dots" aria-label="The program">
+    <div class="panel program">
+      <div class="booth-note">
+        <p class="label coral">FROM THE PROJECTION BOOTH</p>
+        <p class="serif">{{ site.editors_note }}</p>
+        <p class="serif italic">— {{ site.author }}</p>
+      </div>
+
+      {% for a, b in pairs %}
+      <div class="double">
+        <p class="label center">DOUBLE FEATURE · No. {{ a.rank }} &amp; No. {{ b.rank }}</p>
+        <div class="double-row">
+          {{ tile(a) }}
+          {{ tile(b) }}
+          <span class="plus" aria-hidden="true">PLUS</span>
+        </div>
+      </div>
+      {% endfor %}
+
+      <div class="top-ten-head">
+        <h2 class="stripe bowlby">THE TOP TEN</h2>
+        <p class="serif italic">Solo features, one per night</p>
+      </div>
+
+      {% for f in solos %}
+        {% if f.sealed %}
+        <div class="coming" style="{{ inkstyle(f) }}">
+          <span class="label">No. {{ f.rank }}</span>
+          <span class="stripe bowlby">COMING SOON</span>
+        </div>
+        {% else %}
+        <a class="solo" href="{{ f.url }}" style="{{ inkstyle(f) }}; --grow: {{ f.grow }}">
+          <div class="solo-still ht">{% if f.tile_img %}<img src="{{ f.tile_img }}" alt="" width="900" height="600" loading="lazy">{% endif %}</div>
+          <div class="solo-text">
+            <span class="solo-rank">No. {{ f.rank }}</span>
+            <span class="solo-title">{{ f.title }}</span>
+            <span class="mono small">{{ f.fact_line }}</span>
+          </div>
+        </a>
+        {% endif %}
+      {% endfor %}
+
+      {% if feature.sealed %}
+      <div class="feature">
+        <p class="label dark">THE FEATURE PRESENTATION</p>
+        <p class="feature-rank">No. 1</p>
+        <p class="serif italic">Under wraps until the end of the countdown.</p>
+      </div>
+      {% else %}
+      <a class="feature" href="{{ feature.url }}" style="{{ inkstyle(feature) }}">
+        <p class="label dark">THE FEATURE PRESENTATION</p>
+        <p class="feature-rank">No. 1</p>
+        <p class="feature-title">{{ feature.title }}</p>
+        <p class="mono small">{{ feature.fact_line }}</p>
+      </a>
+      {% endif %}
+    </div>
+  </section>
+
+  <section class="dots" id="listings" aria-label="Full listings">
+    <div class="panel listings">
+      <h2 class="stripe bowlby">THE FULL LISTINGS</h2>
+      <div class="listing-cols">
+        {% for col in listings %}
+        <ol class="listing">
+          {% for f in col %}
+          <li style="{{ inkstyle(f) }}">
+            {% if f.sealed %}
+            <span class="listing-rank">No. {{ f.rank }}</span><span>Coming soon</span><span class="leader"></span><span class="mono small">—</span>
+            {% else %}
+            <a href="{{ f.url }}"><span class="listing-rank">No. {{ f.rank }}</span><span>{{ f.title }} ({{ f.year }})</span><span class="leader"></span><span class="mono small">Dir. {{ f.director }}</span></a>
+            {% endif %}
+          </li>
+          {% endfor %}
+        </ol>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer serif strong">
+    <span>One ticket admits you to all {{ total }} features!</span>
+    <span>Schedule subject to change · <a href="https://danielwipert.com">danielwipert.com</a></span>
+  </footer>
+</div>
+{% endblock %}

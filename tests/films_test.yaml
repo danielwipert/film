@@ -1,0 +1,472 @@
+# Stand-in data for testing the full countdown. Not used by the real site.
+# Top 20 Films of 2026 — all the content for the site lives in this file.
+#
+# How the countdown works (same as the songs site):
+#   - "countdown_at" is the lowest rank that's live. Every film from No. 20
+#     down to that number gets its page. The rest show as "Coming soon"
+#     tiles, with no page and nothing hidden in the code.
+#   - To release the next film: fill it in below, then lower countdown_at by one.
+#     21 = nothing live yet. 1 = the whole list is out.
+#
+# How to edit a film:
+#   - Each film starts with "- rank:".
+#   - Facts (director, runtime, credits...) can be filled by tools/fill_tmdb.py.
+#   - For the essay, write normal paragraphs under "essay: |" with a blank
+#     line between them. Keep the indent. Where you already have a Letterboxd
+#     review, paste it in (or use tools/pull_letterboxd.py).
+#   - "still" is optional. Leave it out and the page shows a dot pattern in
+#     the film's ink. With a still, the site turns it into a halftone print.
+#   - Anything in [square brackets] is a placeholder; the build lists what's left.
+
+site:
+  hidden_preview: true          # true = keep search engines away. false on launch day.
+  countdown_at: 1
+  url: "https://film.danielwipert.com"
+  year: 2026
+  list_size: 20
+  title: "Top 20 Films of 2026"
+  author: "Daniel Wipert"
+  letterboxd_list: "https://letterboxd.com/daniel_wipert/list/films-of-2026/"
+  editors_note: "[Your short editor's note: what this year in film felt like, how you picked the twenty, and the one thread running through them.]"
+
+films:
+
+  - rank: 20
+    slug: clayface
+    title: "Clayface"
+    year: 2026
+    letterboxd_url: "https://letterboxd.com/daniel_wipert/film/clayface/"
+    director: "Test Director"
+    country: "USA"
+    runtime: 112
+    language: "[Language]"
+    writers: "[Writers]"
+    stars: "[Stars]"
+    cinematographer: "[Cinematographer]"
+    distributor: "[Distributor]"
+    trailer_url: ""
+    where_to_watch: []
+    standfirst: "[One sentence on why this film made the list.]"
+    pull_quote: "A test pull quote."
+    essay: |
+      Test essay paragraph one, standing in for a real review.
+
+      Second paragraph so the pull quote has somewhere to sit.
+
+  - rank: 19
+    slug: mother-mary-2026
+    title: "Mother Mary"
+    year: 2026
+    letterboxd_url: "https://letterboxd.com/daniel_wipert/film/mother-mary-2026/"
+    director: "Test Director"
+    country: "USA"
+    runtime: 112
+    language: "[Language]"
+    writers: "[Writers]"
+    stars: "[Stars]"
+    cinematographer: "[Cinematographer]"
+    distributor: "[Distributor]"
+    trailer_url: ""
+    where_to_watch: []
+    standfirst: "[One sentence on why this film made the list.]"
+    pull_quote: "A test pull quote."
+    essay: |
+      Test essay paragraph one, standing in for a real review.
+
+      Second paragraph so the pull quote has somewhere to sit.
+
+  - rank: 18
+    slug: the-housemaid-2025
+    title: "The Housemaid"
+    year: 2025
+    letterboxd_url: "https://letterboxd.com/daniel_wipert/film/the-housemaid-2025/"
+    director: "Test Director"
+    country: "USA"
+    runtime: 112
+    language: "[Language]"
+    writers: "[Writers]"
+    stars: "[Stars]"
+    cinematographer: "[Cinematographer]"
+    distributor: "[Distributor]"
+    trailer_url: ""
+    where_to_watch: []
+    standfirst: "[One sentence on why this film made the list.]"
+    pull_quote: "A test pull quote."
+    essay: |
+      Test essay paragraph one, standing in for a real review.
+
+      Second paragraph so the pull quote has somewhere to sit.
+
+  - rank: 17
+    slug: resident-evil-2026
+    title: "Resident Evil"
+    year: 2026
+    letterboxd_url: "https://letterboxd.com/daniel_wipert/film/resident-evil-2026/"
+    director: "Test Director"
+    country: "USA"
+    runtime: 112
+    language: "[Language]"
+    writers: "[Writers]"
+    stars: "[Stars]"
+    cinematographer: "[Cinematographer]"
+    distributor: "[Distributor]"
+    trailer_url: ""
+    where_to_watch: []
+    standfirst: "[One sentence on why this film made the list.]"
+    pull_quote: "A test pull quote."
+    essay: |
+      Test essay paragraph one, standing in for a real review.
+
+      Second paragraph so the pull quote has somewhere to sit.
+
+  - rank: 16
+    slug: idiots-2026
+    title: "Idiots"
+    year: 2026
+    letterboxd_url: "https://letterboxd.com/daniel_wipert/film/idiots-2026/"
+    director: "Test Director"
+    country: "USA"
+    runtime: 112
+    language: "[Language]"
+    writers: "[Writers]"
+    stars: "[Stars]"
+    cinematographer: "[Cinematographer]"
+    distributor: "[Distributor]"
+    trailer_url: ""
+    where_to_watch: []
+    standfirst: "[One sentence on why this film made the list.]"
+    pull_quote: "A test pull quote."
+    essay: |
+      Test essay paragraph one, standing in for a real review.
+
+      Second paragraph so the pull quote has somewhere to sit.
+
+  - rank: 15
+    slug: insidious-out-of-the-further
+    title: "Insidious: Out of the Further"
+    year: 2026
+    letterboxd_url: "https://letterboxd.com/daniel_wipert/film/insidious-out-of-the-further/"
+    director: "Test Director"
+    country: "USA"
+    runtime: 112
+    language: "[Language]"
+    writers: "[Writers]"
+    stars: "[Stars]"
+    cinematographer: "[Cinematographer]"
+    distributor: "[Distributor]"
+    trailer_url: ""
+    where_to_watch: []
+    standfirst: "[One sentence on why this film made the list.]"
+    pull_quote: "A test pull quote."
+    essay: |
+      Test essay paragraph one, standing in for a real review.
+
+      Second paragraph so the pull quote has somewhere to sit.
+
+  - rank: 14
+    slug: i-love-boosters
+    title: "I Love Boosters"
+    year: 2026
+    letterboxd_url: "https://letterboxd.com/daniel_wipert/film/i-love-boosters/"
+    director: "Test Director"
+    country: "USA"
+    runtime: 112
+    language: "[Language]"
+    writers: "[Writers]"
+    stars: "[Stars]"
+    cinematographer: "[Cinematographer]"
+    distributor: "[Distributor]"
+    trailer_url: ""
+    where_to_watch: []
+    standfirst: "[One sentence on why this film made the list.]"
+    pull_quote: "A test pull quote."
+    essay: |
+      Test essay paragraph one, standing in for a real review.
+
+      Second paragraph so the pull quote has somewhere to sit.
+
+  - rank: 13
+    slug: obsession-2025
+    title: "Obsession"
+    year: 2025
+    letterboxd_url: "https://letterboxd.com/daniel_wipert/film/obsession-2025/"
+    director: "Test Director"
+    country: "USA"
+    runtime: 112
+    language: "[Language]"
+    writers: "[Writers]"
+    stars: "[Stars]"
+    cinematographer: "[Cinematographer]"
+    distributor: "[Distributor]"
+    trailer_url: ""
+    where_to_watch: []
+    standfirst: "[One sentence on why this film made the list.]"
+    pull_quote: "A test pull quote."
+    essay: |
+      Test essay paragraph one, standing in for a real review.
+
+      Second paragraph so the pull quote has somewhere to sit.
+
+  - rank: 12
+    slug: project-hail-mary
+    title: "Project Hail Mary"
+    year: 2026
+    letterboxd_url: "https://letterboxd.com/daniel_wipert/film/project-hail-mary/"
+    director: "Test Director"
+    country: "USA"
+    runtime: 112
+    language: "[Language]"
+    writers: "[Writers]"
+    stars: "[Stars]"
+    cinematographer: "[Cinematographer]"
+    distributor: "[Distributor]"
+    trailer_url: ""
+    where_to_watch: []
+    standfirst: "[One sentence on why this film made the list.]"
+    pull_quote: "A test pull quote."
+    essay: |
+      Test essay paragraph one, standing in for a real review.
+
+      Second paragraph so the pull quote has somewhere to sit.
+
+  - rank: 11
+    slug: gail-daughtry-and-the-celebrity-sex-pass
+    title: "Gail Daughtry and the Celebrity Sex Pass"
+    year: 2026
+    letterboxd_url: "https://letterboxd.com/daniel_wipert/film/gail-daughtry-and-the-celebrity-sex-pass/"
+    director: "Test Director"
+    country: "USA"
+    runtime: 112
+    language: "[Language]"
+    writers: "[Writers]"
+    stars: "[Stars]"
+    cinematographer: "[Cinematographer]"
+    distributor: "[Distributor]"
+    trailer_url: ""
+    where_to_watch: []
+    standfirst: "[One sentence on why this film made the list.]"
+    pull_quote: "A test pull quote."
+    essay: |
+      Test essay paragraph one, standing in for a real review.
+
+      Second paragraph so the pull quote has somewhere to sit.
+
+  - rank: 10
+    slug: pillion-2025
+    title: "Pillion"
+    year: 2025
+    letterboxd_url: "https://letterboxd.com/daniel_wipert/film/pillion-2025/"
+    director: "Test Director"
+    country: "USA"
+    runtime: 112
+    language: "[Language]"
+    writers: "[Writers]"
+    stars: "[Stars]"
+    cinematographer: "[Cinematographer]"
+    distributor: "[Distributor]"
+    trailer_url: ""
+    where_to_watch: []
+    standfirst: "[One sentence on why this film made the list.]"
+    pull_quote: "A test pull quote."
+    essay: |
+      Test essay paragraph one, standing in for a real review.
+
+      Second paragraph so the pull quote has somewhere to sit.
+
+  - rank: 9
+    slug: union-county-2026
+    title: "Union County"
+    year: 2026
+    letterboxd_url: "https://letterboxd.com/daniel_wipert/film/union-county-2026/"
+    director: "Test Director"
+    country: "USA"
+    runtime: 112
+    language: "[Language]"
+    writers: "[Writers]"
+    stars: "[Stars]"
+    cinematographer: "[Cinematographer]"
+    distributor: "[Distributor]"
+    trailer_url: ""
+    where_to_watch: []
+    standfirst: "[One sentence on why this film made the list.]"
+    pull_quote: "A test pull quote."
+    essay: |
+      Test essay paragraph one, standing in for a real review.
+
+      Second paragraph so the pull quote has somewhere to sit.
+
+  - rank: 8
+    slug: you-can-see-everything
+    title: "You Can See Everything"
+    year: 2026
+    letterboxd_url: "https://letterboxd.com/daniel_wipert/film/you-can-see-everything/"
+    director: "Test Director"
+    country: "USA"
+    runtime: 112
+    language: "[Language]"
+    writers: "[Writers]"
+    stars: "[Stars]"
+    cinematographer: "[Cinematographer]"
+    distributor: "[Distributor]"
+    trailer_url: ""
+    where_to_watch: []
+    standfirst: "[One sentence on why this film made the list.]"
+    pull_quote: "A test pull quote."
+    essay: |
+      Test essay paragraph one, standing in for a real review.
+
+      Second paragraph so the pull quote has somewhere to sit.
+
+  - rank: 7
+    slug: carolina-caroline
+    title: "Carolina Caroline"
+    year: 2025
+    letterboxd_url: "https://letterboxd.com/daniel_wipert/film/carolina-caroline/"
+    director: "Test Director"
+    country: "USA"
+    runtime: 112
+    language: "[Language]"
+    writers: "[Writers]"
+    stars: "[Stars]"
+    cinematographer: "[Cinematographer]"
+    distributor: "[Distributor]"
+    trailer_url: ""
+    where_to_watch: []
+    standfirst: "[One sentence on why this film made the list.]"
+    pull_quote: "A test pull quote."
+    essay: |
+      Test essay paragraph one, standing in for a real review.
+
+      Second paragraph so the pull quote has somewhere to sit.
+
+  - rank: 6
+    slug: the-invite-2026
+    title: "The Invite"
+    year: 2026
+    letterboxd_url: "https://letterboxd.com/daniel_wipert/film/the-invite-2026/"
+    director: "Test Director"
+    country: "USA"
+    runtime: 112
+    language: "[Language]"
+    writers: "[Writers]"
+    stars: "[Stars]"
+    cinematographer: "[Cinematographer]"
+    distributor: "[Distributor]"
+    trailer_url: ""
+    where_to_watch: []
+    standfirst: "[One sentence on why this film made the list.]"
+    pull_quote: "A test pull quote."
+    essay: |
+      Test essay paragraph one, standing in for a real review.
+
+      Second paragraph so the pull quote has somewhere to sit.
+
+  - rank: 5
+    slug: the-devil-wears-prada-2
+    title: "The Devil Wears Prada 2"
+    year: 2026
+    letterboxd_url: "https://letterboxd.com/daniel_wipert/film/the-devil-wears-prada-2/"
+    director: "Test Director"
+    country: "USA"
+    runtime: 112
+    language: "[Language]"
+    writers: "[Writers]"
+    stars: "[Stars]"
+    cinematographer: "[Cinematographer]"
+    distributor: "[Distributor]"
+    trailer_url: ""
+    where_to_watch: []
+    standfirst: "[One sentence on why this film made the list.]"
+    pull_quote: "A test pull quote."
+    essay: |
+      Test essay paragraph one, standing in for a real review.
+
+      Second paragraph so the pull quote has somewhere to sit.
+
+  - rank: 4
+    slug: evil-dead-burn
+    title: "Evil Dead Burn"
+    year: 2026
+    letterboxd_url: "https://letterboxd.com/daniel_wipert/film/evil-dead-burn/"
+    director: "Test Director"
+    country: "USA"
+    runtime: 112
+    language: "[Language]"
+    writers: "[Writers]"
+    stars: "[Stars]"
+    cinematographer: "[Cinematographer]"
+    distributor: "[Distributor]"
+    trailer_url: ""
+    where_to_watch: []
+    standfirst: "[One sentence on why this film made the list.]"
+    pull_quote: "A test pull quote."
+    essay: |
+      Test essay paragraph one, standing in for a real review.
+
+      Second paragraph so the pull quote has somewhere to sit.
+
+  - rank: 3
+    slug: the-drama
+    title: "The Drama"
+    year: 2026
+    letterboxd_url: "https://letterboxd.com/daniel_wipert/film/the-drama/"
+    director: "Test Director"
+    country: "USA"
+    runtime: 112
+    language: "[Language]"
+    writers: "[Writers]"
+    stars: "[Stars]"
+    cinematographer: "[Cinematographer]"
+    distributor: "[Distributor]"
+    trailer_url: ""
+    where_to_watch: []
+    standfirst: "[One sentence on why this film made the list.]"
+    pull_quote: "A test pull quote."
+    essay: |
+      Test essay paragraph one, standing in for a real review.
+
+      Second paragraph so the pull quote has somewhere to sit.
+
+  - rank: 2
+    slug: the-weight-2026
+    title: "The Weight"
+    year: 2026
+    letterboxd_url: "https://letterboxd.com/daniel_wipert/film/the-weight-2026/"
+    director: "Test Director"
+    country: "USA"
+    runtime: 112
+    language: "[Language]"
+    writers: "[Writers]"
+    stars: "[Stars]"
+    cinematographer: "[Cinematographer]"
+    distributor: "[Distributor]"
+    trailer_url: ""
+    where_to_watch: []
+    standfirst: "[One sentence on why this film made the list.]"
+    pull_quote: "A test pull quote."
+    essay: |
+      Test essay paragraph one, standing in for a real review.
+
+      Second paragraph so the pull quote has somewhere to sit.
+
+  - rank: 1
+    slug: backrooms-2026
+    title: "Backrooms"
+    year: 2026
+    letterboxd_url: "https://letterboxd.com/daniel_wipert/film/backrooms-2026/"
+    director: "Test Director"
+    country: "USA"
+    runtime: 112
+    language: "[Language]"
+    writers: "[Writers]"
+    stars: "[Stars]"
+    cinematographer: "[Cinematographer]"
+    distributor: "[Distributor]"
+    trailer_url: ""
+    where_to_watch: []
+    standfirst: "[One sentence on why this film made the list.]"
+    pull_quote: "A test pull quote."
+    essay: |
+      Test essay paragraph one, standing in for a real review.
+
+      Second paragraph so the pull quote has somewhere to sit.

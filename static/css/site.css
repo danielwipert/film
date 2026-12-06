@@ -1,0 +1,174 @@
+/* Top 20 Films of 2026 — one stylesheet for the whole site.
+   Look: New Beverly calendar outside (home), Sight & Sound inside (film pages).
+   Headlines: Anton. Paragraphs: IBM Plex Serif. Facts: IBM Plex Mono.
+   Labels: IBM Plex Sans Condensed. Logo: striped Bowlby One.
+   Each film sets --ink, --tint and --deep (its print ink) on its own elements. */
+
+:root {
+  --paper: #F3EFE6;
+  --black: #000;
+  --text: #141414;
+  --coral: #FF8A7F;
+  --plus: #C8452F;
+  --anton: 'Anton', sans-serif;
+  --bowlby: 'Bowlby One', sans-serif;
+  --serif: 'IBM Plex Serif', serif;
+  --mono: 'IBM Plex Mono', monospace;
+  --cond: 'IBM Plex Sans Condensed', sans-serif;
+  --sans: 'IBM Plex Sans', sans-serif;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: #fff; color: #000; font-family: var(--cond); }
+body.film-page { background: var(--paper); color: var(--text); }
+a { color: inherit; text-decoration: none; }
+img { display: block; max-width: 100%; }
+
+/* ---------- Shared pieces ---------- */
+.serif { font-family: var(--serif); }
+.mono { font-family: var(--mono); }
+.bowlby { font-family: var(--bowlby); font-weight: 400; }
+.italic { font-style: italic; }
+.strong { font-weight: 600; }
+.small { font-size: 12px; }
+.center { text-align: center; }
+.label { font-family: var(--cond); font-weight: 700; font-size: 13px; letter-spacing: 2px; margin: 0; }
+.label.coral { color: var(--coral); }
+.label.tint { color: var(--tint); }
+.label.ink { color: var(--ink); }
+.label.dark { color: #000; letter-spacing: 3px; }
+
+/* The New Bev logo stripes */
+.stripe {
+  background: repeating-linear-gradient(180deg, #fff 0 7px, #000 7px 10px);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+/* The halftone frame around each black panel */
+.dots {
+  background: radial-gradient(circle, #111 1.7px, transparent 1.9px) 0 0 / 7px 7px;
+  padding: 12px; border-radius: 26px;
+}
+.panel { background: #000; color: #fff; border-radius: 14px; }
+
+/* Halftone placeholders in the film's ink (shown until a real still is added;
+   a real still sits on top as an <img>). */
+.ht { background: var(--tint) radial-gradient(circle, var(--ink) 1.4px, transparent 1.65px) 0 0 / 5px 5px; position: relative; overflow: hidden; }
+.ht-deep { background: var(--ink) radial-gradient(circle, var(--deep) 2.2px, transparent 2.6px) 0 0 / 7px 7px; }
+.ht img, .cover-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+
+/* ---------- Home ---------- */
+.page { max-width: 1240px; margin: 0 auto; padding: 16px 10px 32px; display: flex; flex-direction: column; gap: 22px; }
+
+.masthead { padding: 20px 18px; display: flex; flex-direction: column; gap: 12px; }
+.masthead p { margin: 0; }
+.masthead-top { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: 15px; }
+.admission { text-align: right; line-height: 1.35; }
+.logo { margin: 0; font-family: var(--bowlby); font-weight: 400; font-size: clamp(48px, 11vw, 150px); line-height: 0.95; }
+.masthead-row { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; align-items: baseline; }
+.masthead-year { font-size: clamp(20px, 3.4vw, 40px); }
+.masthead-url { font-size: clamp(14px, 2.6vw, 32px); }
+.small-caps { font-size: 14px; letter-spacing: 0.5px; }
+.swatches { display: flex; gap: 4px; align-items: center; flex-wrap: wrap; }
+.swatches span:not(.mono) { width: 28px; height: 14px; display: inline-block; }
+.swatches .mono { margin-left: 8px; }
+
+.program { padding: 8px; display: flex; flex-direction: column; gap: 10px; }
+.booth-note { border: 2px solid #fff; padding: 18px; display: flex; flex-direction: column; gap: 10px; }
+.booth-note p { margin: 0; }
+.booth-note .serif { font-size: 17px; line-height: 1.55; max-width: 760px; }
+
+/* Double features */
+.double { display: flex; flex-direction: column; gap: 6px; padding-top: 8px; }
+.double .label { letter-spacing: 3px; }
+.double-row { display: flex; gap: 8px; position: relative; }
+.plus {
+  position: absolute; left: 50%; top: clamp(70px, 10vw, 140px); transform: translateX(-50%);
+  background: var(--plus); color: #fff; font-family: var(--bowlby); font-size: clamp(11px, 1.4vw, 18px);
+  width: clamp(50px, 6vw, 78px); height: clamp(50px, 6vw, 78px); border-radius: 50%; border: 4px solid #000;
+  display: flex; align-items: center; justify-content: center;
+}
+.tile { flex: 1 1 0; min-width: 0; background: #fff; color: #000; display: flex; flex-direction: column; border-bottom: 8px solid var(--ink); }
+.tile-strip { background: #000; color: #fff; display: flex; justify-content: space-between; gap: 8px; padding: 3px 8px; font-weight: 700; font-size: 13px; }
+.tile-strip span:last-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.tile-rank { color: var(--tint); }
+.tile-still { height: clamp(140px, 22vw, 300px); }
+.tile-text { padding: 10px 12px 12px; display: flex; flex-direction: column; gap: 4px; }
+.tile-title { font-family: var(--anton); font-size: clamp(20px, 3vw, 38px); line-height: 1; text-transform: uppercase; }
+.tile:hover .tile-title, .solo:hover .solo-title { text-decoration: underline; text-decoration-thickness: 3px; }
+.tile.sealed { background: #000; border: 2px dashed #fff; border-bottom: 8px solid var(--ink); }
+.tile-coming { flex: 1; min-height: clamp(200px, 28vw, 380px); display: flex; align-items: center; justify-content: center; text-align: center; font-family: var(--bowlby); font-size: clamp(24px, 4vw, 48px); line-height: 1; }
+
+/* The top ten */
+.top-ten-head { text-align: center; padding: 26px 0 8px; }
+.top-ten-head h2 { margin: 0; font-size: clamp(40px, 7vw, 90px); line-height: 1; }
+.top-ten-head p { margin: 6px 0 0; font-size: 17px; }
+.solo { background: #fff; color: #000; display: flex; flex-wrap: wrap; border-bottom: 10px solid var(--ink); }
+.solo-still { flex: 3 1 480px; min-height: calc(220px + var(--grow) * 28px); }
+.solo-text { flex: 2 1 300px; padding: 20px 22px; display: flex; flex-direction: column; justify-content: flex-end; gap: 8px; }
+.solo-rank { font-family: var(--anton); font-size: calc(52px + var(--grow) * 8px); line-height: 0.85; color: var(--ink); }
+.solo-title { font-family: var(--anton); font-size: clamp(28px, 4vw, 54px); line-height: 0.95; text-transform: uppercase; }
+.coming { border: 2px dashed #fff; border-bottom: 10px solid var(--ink); min-height: 200px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; text-align: center; padding: 20px; }
+.coming .bowlby { font-size: clamp(32px, 5vw, 56px); line-height: 1; }
+.feature { background: #fff; color: #000; padding: 34px 20px; display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; }
+.feature p { margin: 0; }
+.feature-rank { font-family: var(--anton); font-size: clamp(80px, 14vw, 180px); line-height: 0.9; }
+.feature-title { font-family: var(--anton); font-size: clamp(36px, 6vw, 80px); line-height: 1; text-transform: uppercase; color: var(--ink); }
+.feature .serif { font-size: 19px; }
+
+/* Full listings */
+.listings { padding: 24px 22px; display: flex; flex-direction: column; gap: 16px; }
+.listings h2 { margin: 0; font-size: clamp(30px, 5vw, 56px); }
+.listing-cols { display: flex; flex-wrap: wrap; gap: 8px 48px; }
+.listing { flex: 1 1 420px; list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.listing li, .listing a { display: flex; align-items: flex-end; font-size: 16px; }
+.listing a { flex: 1; }
+.listing-rank { font-weight: 700; width: 64px; flex: none; color: var(--tint); }
+.leader { flex: 1; min-width: 12px; border-bottom: 2px dotted currentColor; margin: 0 8px 5px; }
+.footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; font-size: 15px; padding: 0 8px; }
+.footer a { text-decoration: underline; }
+
+/* ---------- Film page ---------- */
+.cover { position: relative; height: clamp(560px, 62vw, 820px); color: #fff; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden; }
+.topbar { position: relative; z-index: 1; background: #000; display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 14px 20px; }
+.topbar .bowlby { font-size: 24px; line-height: 1; }
+.cover-text { position: relative; z-index: 1; padding: 0 clamp(16px, 3vw, 40px) clamp(20px, 3vw, 40px); font-family: var(--anton); text-transform: uppercase; line-height: 0.92; letter-spacing: 0.01em; }
+.cover-text p, .cover-text h1 { margin: 0; }
+.cover-rank { font-size: clamp(56px, 10vw, 150px); }
+.cover-title { font-weight: 400; font-size: clamp(64px, 12vw, 170px); line-height: 0.92; }
+.cover-sub { font-family: var(--sans); font-weight: 500; text-transform: none; letter-spacing: 0; font-size: clamp(18px, 2.6vw, 30px); line-height: 1.3; margin-top: 16px !important; }
+
+.note { max-width: 720px; margin: 0 auto; padding: 48px 20px 0; display: flex; flex-direction: column; gap: 28px; }
+.note-head { display: flex; flex-direction: column; gap: 14px; }
+.note-head p { margin: 0; }
+.standfirst { font-family: var(--serif); font-style: italic; font-size: clamp(22px, 3vw, 30px); line-height: 1.3; }
+.fact { font-size: 14px; padding: 10px 0; border-top: 1px solid var(--text); border-bottom: 1px solid var(--text); }
+.byline { font-size: 15px; }
+.essay { font-family: var(--serif); font-size: 19px; line-height: 1.65; }
+.essay p { margin: 0 0 1em; }
+.drop::first-letter { font-family: var(--anton); float: left; font-size: 80px; line-height: 0.85; padding: 6px 10px 0 0; color: var(--ink); }
+.pull { margin: 32px 0; padding: 18px 0; border-top: 4px solid var(--ink); border-bottom: 1px solid var(--text); font-family: var(--anton); text-transform: uppercase; font-size: clamp(30px, 4vw, 44px); line-height: 1.05; color: var(--ink); }
+
+.closing { max-width: 1000px; margin: 0 auto; padding: 40px 20px 0; display: flex; flex-direction: column; gap: 24px; }
+.closing-row { display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start; }
+.ticket-wrap { flex: 1 1 300px; padding: 10px; border-radius: 18px; }
+.ticket { background: #000; color: #fff; border-radius: 10px; padding: 20px; display: flex; flex-direction: column; gap: 10px; }
+.ticket p { margin: 0; }
+.ticket .bowlby { font-size: 30px; line-height: 1; }
+.ticket a { font-size: 17px; border-bottom: 1px dotted #fff; padding: 8px 0; }
+.credits { flex: 1 1 300px; display: flex; flex-direction: column; font-size: 15px; }
+.credits .label { padding-bottom: 8px; }
+.credit { display: flex; align-items: flex-end; padding: 7px 0; border-top: 1px solid var(--text); }
+.credit:last-child { border-bottom: 1px solid var(--text); }
+.credit span:last-child { text-align: right; }
+.next-feature { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; color: #fff; padding: 22px; background: var(--ink) radial-gradient(circle, var(--deep) 1.6px, transparent 1.9px) 0 0 / 6px 6px; }
+.boxed { background: #000; padding: 3px 8px; font-size: 15px; }
+.next-title { font-family: var(--anton); font-size: clamp(30px, 4vw, 44px); line-height: 1; text-transform: uppercase; }
+.next-feature .boxed:last-child { margin-left: auto; }
+.bottombar { position: sticky; bottom: 0; margin-top: 40px; background: #000; color: #fff; display: flex; justify-content: space-between; align-items: center; height: 56px; padding: 0 12px; font-weight: 700; font-size: 15px; letter-spacing: 1px; }
+.bottombar a { padding: 14px 10px; }
+
+a:focus-visible { outline: 3px solid var(--coral); outline-offset: 3px; }
+@media (max-width: 560px) {
+  .admission { text-align: left; }
+  .tile-strip span:last-child { display: none; }
+}

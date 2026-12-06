@@ -1,0 +1,82 @@
+{% extends "base.html" %}
+{% block title %}No. {{ film.rank }} {{ film.title }} · {{ site.title }}{% endblock %}
+{% block head %}
+  <meta name="description" content="No. {{ film.rank }} of {{ site.author }}'s top {{ total }} films of {{ site.year }}: {{ film.title }}.">
+  <meta property="og:title" content="No. {{ film.rank }}: {{ film.title }} · {{ site.title }}">
+  <meta property="og:url" content="{{ site.url }}/{{ film.url }}">
+  {% if film.cover_img %}<meta property="og:image" content="{{ site.url }}/{{ film.cover_img }}">{% endif %}
+{% endblock %}
+{% block body_class %}film-page{% endblock %}
+{% block content %}
+<div style="--ink: {{ film.ink.ink }}; --tint: {{ film.ink.tint }}; --deep: {{ film.ink.deep }}">
+
+  <section class="cover ht-deep">
+    {% if film.cover_img %}<img class="cover-img" src="{{ root }}{{ film.cover_img }}" alt="" width="1600" height="1000">{% endif %}
+    <nav class="topbar">
+      <a href="{{ root }}" class="stripe bowlby">TOP {{ total }} FILMS</a>
+      <span class="label tint">No. {{ film.rank }} OF {{ total }}</span>
+    </nav>
+    <div class="cover-text">
+      <p class="cover-rank">No. {{ film.rank }}</p>
+      <h1 class="cover-title">{{ film.title }}</h1>
+      <p class="cover-sub">{{ film.fact_line }}</p>
+    </div>
+  </section>
+
+  <article class="note">
+    <header class="note-head">
+      <p class="label ink">PROGRAM NOTE · {{ film.ink.name | upper }} INK</p>
+      {% if film.standfirst and not film.standfirst.startswith('[') %}<p class="standfirst">{{ film.standfirst }}</p>{% endif %}
+      <p class="fact mono">{{ film.fact_line }}</p>
+      <p class="byline">By <strong>{{ site.author }}</strong></p>
+    </header>
+    <div class="essay">
+      {% for p in film.paragraphs %}
+      <p{% if loop.first %} class="drop"{% endif %}>{{ p }}</p>
+      {% if loop.index == 2 and film.pull_quote %}<blockquote class="pull">“{{ film.pull_quote }}”</blockquote>{% endif %}
+      {% endfor %}
+    </div>
+  </article>
+
+  <div class="closing">
+    <div class="closing-row">
+      <div class="dots ticket-wrap">
+        <div class="ticket">
+          <p class="stripe bowlby">ADMIT ONE</p>
+          <p class="label tint">WHERE TO WATCH</p>
+          {% for w in film.where_to_watch %}<a href="{{ w.url }}">{{ w.label }} →</a>{% endfor %}
+          {% if film.trailer_url %}<a href="{{ film.trailer_url }}">Trailer →</a>{% endif %}
+          {% if film.letterboxd_url %}<a href="{{ film.letterboxd_url }}">My Letterboxd entry →</a>{% endif %}
+        </div>
+      </div>
+      {% if film.credits %}
+      <div class="credits">
+        <p class="label ink">CREDITS</p>
+        {% for label, value in film.credits %}
+        <div class="credit"><span>{{ label }}</span><span class="leader"></span><span>{{ value }}</span></div>
+        {% endfor %}
+      </div>
+      {% endif %}
+    </div>
+
+    {% if film.next %}
+    <a class="next-feature" href="{{ root }}{{ film.next.url }}" style="--ink: {{ film.next.ink.ink }}; --deep: {{ film.next.ink.deep }}">
+      <span class="label boxed">NEXT FEATURE</span>
+      <span class="next-title">No. {{ film.next.rank }} {{ film.next.title }}</span>
+      <span class="boxed">Read the program note →</span>
+    </a>
+    {% elif film.coming_next %}
+    <div class="next-feature" style="--ink: #141414; --deep: #000">
+      <span class="label boxed">NEXT FEATURE</span>
+      <span class="next-title">No. {{ film.coming_next }} · Coming soon</span>
+    </div>
+    {% endif %}
+  </div>
+
+  <nav class="bottombar" aria-label="Program">
+    {% if film.prev %}<a href="{{ root }}{{ film.prev.url }}">← No. {{ film.prev.rank }}</a>{% else %}<span></span>{% endif %}
+    <a href="{{ root }}">THE PROGRAM</a>
+    {% if film.next %}<a href="{{ root }}{{ film.next.url }}">No. {{ film.next.rank }} →</a>{% else %}<span></span>{% endif %}
+  </nav>
+</div>
+{% endblock %}

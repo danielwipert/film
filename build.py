@@ -1,0 +1,243 @@
+"""Build the Top 20 Films site.
+
+What this script does, step by step:
+  1. Reads every film from films.yaml.
+  2. Keeps only the films that are live in the countdown.
+  3. Checks each live film has the fields its page needs.
+  4. Turns each film's still into a halftone print in its ink (see halftone.py).
+  5. Fills in the HTML templates (in the templates/ folder) with that data.
+  6. Writes the finished website into the _site/ folder.
+
+Run it from this folder with:
+    python build.py
+"""
+
+import hashlib
+import re
+import shutil
+from pathlib import Path
+
+import yaml
+from jinja2 import Environment, FileSystemLoader, select_autoescape
+
+from halftone import make_halftones
+
+ROOT = Path(__file__).parent
+DATA_FILE = ROOT / "films.yaml"
+TEMPLATES = ROOT / "templates"
+STATIC = ROOT / "static"
+OUTPUT = ROOT / "_site"
+STILL_CACHE = ROOT / ".cache" / "stills"
+
+# Every live film must have these filled in (not left as a [placeholder]).
+REQUIRED_FIELDS = ["rank", "slug", "title", "year", "director", "essay"]
+
+# The ten print inks. Films take them in turn: No. 20 = Tomato, 19 = Mustard, ...
+# ink = the main color, tint = pale paper, deep = dark dots on the cover.
+INKS = [
+    {"name": "Tomato",  "ink": "#C8452F", "tint": "#F2C9BE", "deep": "#4A1810"},
+    {"name": "Mustard", "ink": "#B8861F", "tint": "#F1DFAE", "deep": "#4A3508"},
+    {"name": "Teal",    "ink": "#2F7F7A", "tint": "#BFDCD8", "deep": "#0F3532"},
+    {"name": "Cobalt",  "ink": "#2F4E9C", "tint": "#C3CDE8", "deep": "#101F44"},
+    {"name": "Plum",    "ink": "#7A3B6B", "tint": "#DEC3D6", "deep": "#321628"},
+    {"name": "Olive",   "ink": "#6F7A2F", "tint": "#DCDFB8", "deep": "#2C3110"},
+    {"name": "Rust",    "ink": "#A8572B", "tint": "#EBCBB4", "deep": "#3A1A0A"},
+    {"name": "Harbor",  "ink": "#1F5F8B", "tint": "#BBD3E4", "deep": "#0E2E44"},
+    {"name": "Rose",    "ink": "#B84A62", "tint": "#EFC6CF", "deep": "#461821"},
+    {"name": "Forest",  "ink": "#3E6B48", "tint": "#C5D9C9", "deep": "#16291A"},
+]
+
+
+def ink_for(rank, list_size=20):
+    return INKS[(list_size - rank) % len(INKS)]
+
+
+def is_placeholder(value):
+    """True if a field is empty or still a [placeholder]."""
+    return not value or (isinstance(value, str) and value.strip().startswith("["))
+
+
+def load_data():
+    """Read films.yaml and return the site settings and the films (sorted 20 -> 1)."""
+    with open(DATA_FILE, encoding="utf-8") as f:
+        data = yaml.safe_load(f)
+    films = sorted(data.get("films") or [], key=lambda f: f["rank"], reverse=True)
+    return data["site"], films
+
+
+def live_films(site, films):
+    """Only films ranked at or above countdown_at are live. The rest are left
+    out of the build completely, so nothing leaks."""
+    live_from = site.get("countdown_at", 1)
+    return [f for f in films if f["rank"] >= live_from]
+
+
+def check_films(films):
+    """Stop with a clear message if a live film is missing something."""
+    problems = []
+    seen = set()
+    for film in films:
+        name = film.get("title", "(untitled film)")
+        for field in REQUIRED_FIELDS:
+            if field != "rank" and is_placeholder(film.get(field)):
+                problems.append(f"'{name}' is missing '{field}'")
+        if film.get("rank") in seen:
+            problems.append(f"Rank {film.get('rank')} is used more than once")
+        seen.add(film.get("rank"))
+        if film.get("still") and not (STATIC / film["still"]).exists():
+            problems.append(f"'{name}' still not found: static/{film['still']}")
+    if problems:
+        raise SystemExit("films.yaml needs fixing:\n  - " + "\n  - ".join(problems))
+
+
+def smart_quotes(text):
+    """Turn typewriter quotes into curly ones: "x" -> “x”, it's -> it’s."""
+    if not isinstance(text, str):
+        return text
+    text = re.sub(r'(^|[\s(\[{—–-])"', r'\1“', text)
+    text = text.replace('"', '”')
+    text = re.sub(r"(^|[\s(\[{—–-])'", r"\1‘", text)
+    return text.replace("'", "’")
+
+
+TEXT_FIELDS = ["title", "essay", "standfirst", "pull_quote"]
+
+
+def add_extras(site, films):
+    """Add the things templates need that aren't typed in by hand."""
+    size = site["list_size"]
+    for film in films:
+        for field in TEXT_FIELDS:
+            film[field] = smart_quotes(film.get(field))
+        film["ink"] = ink_for(film["rank"], size)
+        film["url"] = f"film/{film['rank']}/"
+        film["paragraphs"] = [" ".join(p.split()) for p in (film["essay"] or "").split("\n\n") if p.strip()]
+        # The Cinematheque-style fact line: "USA 2026 · Dir. Name · 112 min. · English"
+        parts = []
+        if not is_placeholder(film.get("country")):
+            parts.append(f"{film['country']} {film['year']}")
+        else:
+            parts.append(str(film["year"]))
+        parts.append(f"Dir. {film['director']}")
+        if film.get("runtime"):
+            parts.append(f"{film['runtime']} min.")
+        if not is_placeholder(film.get("language")):
+            parts.append(film["language"])
+        film["fact_line"] = " · ".join(parts)
+        film["credits"] = [
+            (label, film.get(key)) for label, key in [
+                ("Director", "director"), ("Writer", "writers"), ("Starring", "stars"),
+                ("Cinematography", "cinematographer"), ("Distributor", "distributor"),
+            ] if not is_placeholder(film.get(key))
+        ]
+    for i, film in enumerate(films):
+        film["prev"] = films[i - 1] if i > 0 else None          # higher rank number
+        film["next"] = films[i + 1] if i < len(films) - 1 else None  # closer to No. 1
+        film["coming_next"] = film["rank"] - 1 if film["next"] is None and film["rank"] > 1 else None
+
+
+def make_slots(site, live):
+    """One slot per rank, No. 20 down to No. 1: the live film, or a sealed
+    'coming soon' placeholder that carries only its number and ink."""
+    by_rank = {f["rank"]: f for f in live}
+    size = site["list_size"]
+    return [by_rank.get(r) or {"rank": r, "sealed": True, "ink": ink_for(r, size)}
+            for r in range(size, 0, -1)]
+
+
+def layout_home(slots):
+    """Double features for No. 20-11 (in pairs), solo features for No. 10-2,
+    and No. 1 on its own as the feature presentation."""
+    by_rank = {s["rank"]: s for s in slots}
+    pairs = [(by_rank[r], by_rank[r - 1]) for r in range(20, 10, -2)]
+    solos = [by_rank[r] for r in range(10, 1, -1)]
+    for i, s in enumerate(solos):
+        s["grow"] = i          # 0 for No. 10 ... 8 for No. 2: banners grow toward No. 1
+    return pairs, solos, by_rank[1]
+
+
+def make_stills(films):
+    """Bake the halftone copies of every film still."""
+    out_dir = OUTPUT / "static" / "img" / "halftone"
+    for film in films:
+        film["cover_img"] = film["tile_img"] = None
+        if not film.get("still"):
+            continue
+        names = make_halftones(STATIC / film["still"], out_dir, film["slug"], film["ink"],
+                               STILL_CACHE, focus_y=film.get("still_focus_y", 0.4))
+        film["cover_img"] = f"static/img/halftone/{names['cover']}"
+        film["tile_img"] = f"static/img/halftone/{names['tile']}"
+
+
+def report_missing(films):
+    """Print (but don't stop for) things still to fill in on live films."""
+    for film in films:
+        todo = [k for k in ["standfirst", "country", "writers", "stars", "cinematographer", "distributor"]
+                if is_placeholder(film.get(k))]
+        if not film.get("still"):
+            todo.append("still")
+        if not film.get("runtime"):
+            todo.append("runtime")
+        if "[" in (film.get("essay") or ""):
+            todo.append("essay")
+        if todo:
+            print(f"  No. {film['rank']} {film['title']}: still needs {', '.join(todo)}")
+
+
+def build():
+    site, all_films = load_data()
+    films = live_films(site, all_films)
+    check_films(films)
+    add_extras(site, films)
+
+    env = Environment(loader=FileSystemLoader(TEMPLATES), autoescape=select_autoescape(["html"]))
+    env.globals["css_version"] = hashlib.md5((STATIC / "css" / "site.css").read_bytes()).hexdigest()[:8]
+    env.globals["inks"] = INKS
+
+    if OUTPUT.exists():
+        shutil.rmtree(OUTPUT)
+    OUTPUT.mkdir()
+    shutil.copytree(STATIC, OUTPUT / "static")
+    make_stills(films)
+
+    # Home page.
+    slots = make_slots(site, films)
+    pairs, solos, feature = layout_home(slots)
+    listings = [slots[:10], slots[10:]]
+    html = env.get_template("home.html").render(
+        site=site, films=films, pairs=pairs, solos=solos, feature=feature,
+        listings=listings, total=site["list_size"], root="")
+    (OUTPUT / "index.html").write_text(html, encoding="utf-8")
+
+    # One page per film, at _site/film/<rank>/index.html
+    template = env.get_template("film.html")
+    for film in films:
+        page_dir = OUTPUT / "film" / str(film["rank"])
+        page_dir.mkdir(parents=True)
+        html = template.render(site=site, film=film, total=site["list_size"], root="../../")
+        (page_dir / "index.html").write_text(html, encoding="utf-8")
+
+    (OUTPUT / ".nojekyll").write_text("", encoding="utf-8")
+    robots = "User-agent: *\nDisallow: /\n" if site.get("hidden_preview") else "User-agent: *\nAllow: /\n"
+    (OUTPUT / "robots.txt").write_text(robots, encoding="utf-8")
+
+    print(f"Built {len(films)} film pages + home page into {OUTPUT.name}/")
+    if films:
+        print(f"  Live: No. {films[0]['rank']} down to No. {films[-1]['rank']}. The rest show as Coming soon.")
+    else:
+        print("  Nothing live yet: every film shows as Coming soon.")
+    report_missing(films)
+
+
+if __name__ == "__main__":
+    import argparse
+
+    parser = argparse.ArgumentParser(description="Build the Top 20 Films site.")
+    parser.add_argument("--data", help="use a different films file (for testing)")
+    parser.add_argument("--out", help="write the site to a different folder (for testing)")
+    args = parser.parse_args()
+    if args.data:
+        DATA_FILE = Path(args.data)
+    if args.out:
+        OUTPUT = Path(args.out)
+    build()

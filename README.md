@@ -1,0 +1,69 @@
+# Top 20 Films of 2026
+
+Daniel Wipert's top 20 films of the year, at **film.danielwipert.com**.
+Home page = a New Beverly-style cinema calendar. Each film page = a Sight & Sound-style program note.
+Built the same way as Uncharted Tracks (the songs site).
+
+- **Decisions so far:** [docs/decisions.md](docs/decisions.md)
+- **Design canvas:** https://claude.ai/artifact/L38qx3ahpCkxmBcnXFhr6y
+
+## How it works
+
+| File / folder | What it is |
+| --- | --- |
+| `films.yaml` | All the content: every film, its facts and your essay. This is the file you edit most. |
+| `build.py` | The Python script that turns `films.yaml` into web pages. |
+| `halftone.py` | Turns each film still into a dot pattern in that film's ink. Tweak the look in `RECIPE` at the top. |
+| `templates/` | The page layouts (HTML with blanks that `build.py` fills in). |
+| `static/` | The stylesheet and the original film stills (`static/img/stills/`). |
+| `tests/films_test.yaml` | Stand-in data with the whole countdown live, for checking the design. |
+| `_site/` | The finished website. Made by `build.py`; not saved in git. |
+| `.github/workflows/site.yml` | Tells GitHub to build and publish the site on every push. |
+
+## Run it on your computer (Windows, PowerShell)
+
+One-time setup, inside this folder:
+
+```powershell
+python -m venv .venv
+.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+```
+
+Every time you want to see your changes:
+
+```powershell
+.venv\Scripts\Activate.ps1
+python build.py
+python -m http.server 8000 --directory _site
+```
+
+Open http://localhost:8000. Press `Ctrl+C` to stop.
+
+To see the full countdown with stand-in data:
+
+```powershell
+python build.py --data tests/films_test.yaml --out _test_site
+python -m http.server 8000 --directory _test_site
+```
+
+## Releasing the next film
+
+1. In `films.yaml`, fill in the film: director, essay, standfirst, credits.
+2. Lower `countdown_at` by one (21 = nothing live, 20 = No. 20 is live, ... 1 = all out).
+3. Save, commit and push. GitHub builds and publishes the site in about a minute.
+
+## Adding a film still
+
+1. Save the still into `static/img/stills/` with a simple name, like `clayface.jpg`.
+2. In `films.yaml`, add to that film: `still: "img/stills/clayface.jpg"`
+3. The site turns it into a halftone print in the film's ink automatically.
+   If the faces get cropped, add `still_focus_y: 0.2` (0 = keep the top, 1 = keep the bottom).
+
+## One-time GitHub setup
+
+1. On GitHub, open the repo → **Settings** → **Pages**.
+2. Under **Source**, choose **GitHub Actions**.
+3. Under **Custom domain**, type `film.danielwipert.com` and save.
+4. In Cloudflare DNS for danielwipert.com, add a **CNAME** record: name `film`, target `danielwipert.github.io`, proxy **off** (gray cloud).
+5. Back in GitHub Pages, tick **Enforce HTTPS** once it lets you.
