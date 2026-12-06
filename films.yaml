@@ -61,7 +61,7 @@ films:
     title: "Mother Mary"
     year: 2026
     letterboxd_url: "https://letterboxd.com/daniel_wipert/film/mother-mary-2026/"
-    backdrop: 4
+    backdrop: 16
     still: "img/stills/mother-mary-2026.jpg"
     tmdb_id: 1102883
     director: "David Lowery"
