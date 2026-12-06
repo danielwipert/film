@@ -36,7 +36,7 @@ films:
     title: "Clayface"
     year: 2026
     letterboxd_url: "https://letterboxd.com/daniel_wipert/film/clayface/"
-    backdrop: 3
+    backdrop: 2
     still: "img/stills/clayface.jpg"
     tmdb_id: 1400940
     director: "James Watkins"
@@ -278,7 +278,7 @@ films:
     title: "I Love Boosters"
     year: 2026
     letterboxd_url: "https://letterboxd.com/daniel_wipert/film/i-love-boosters/"
-    backdrop: 4
+    backdrop: 3
     still: "img/stills/i-love-boosters.jpg"
     tmdb_id: 1227877
     director: "Boots Riley"
@@ -622,7 +622,7 @@ films:
     title: "The Invite"
     year: 2026
     letterboxd_url: "https://letterboxd.com/daniel_wipert/film/the-invite-2026/"
-    backdrop: 4
+    backdrop: 1
     still: "img/stills/the-invite-2026.jpg"
     tmdb_id: 950028
     director: "Olivia Wilde"
@@ -646,7 +646,7 @@ films:
     title: "The Devil Wears Prada 2"
     year: 2026
     letterboxd_url: "https://letterboxd.com/daniel_wipert/film/the-devil-wears-prada-2/"
-    backdrop: 4
+    backdrop: 1
     still: "img/stills/the-devil-wears-prada-2.jpg"
     tmdb_id: 1314481
     director: "David Frankel"
@@ -728,7 +728,7 @@ films:
     title: "Evil Dead Burn"
     year: 2026
     letterboxd_url: "https://letterboxd.com/daniel_wipert/film/evil-dead-burn/"
-    backdrop: 4
+    backdrop: 14
     still: "img/stills/evil-dead-burn.jpg"
     tmdb_id: 1212763
     director: "Sébastien Vaniček"
@@ -860,7 +860,7 @@ films:
     title: "The Weight"
     year: 2026
     letterboxd_url: "https://letterboxd.com/daniel_wipert/film/the-weight-2026/"
-    backdrop: 1
+    backdrop: 13
     still: "img/stills/the-weight-2026.jpg"
     tmdb_id: 1433583
     director: "Padraic McKinley"
