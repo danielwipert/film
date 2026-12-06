@@ -286,16 +286,43 @@ def run(tmdb, films_path, force, download=True, stills_only=False):
         print(f"  No. {rank:>2}  {title}: {note}")
 
 
+def candidates(tmdb, films_path, slugs, out_dir, count=16):
+    """Download the top few stills for some films, to choose from by eye.
+    Saves out_dir/<slug>/<n>.jpg, where n is the number to use as "backdrop: n".
+    Doesn't change films.yaml."""
+    lines = films_path.read_text(encoding="utf-8").split("\n")
+    wanted = {s.strip() for s in slugs.split(",") if s.strip()}
+    for start, end in film_blocks(lines):
+        _, slug = find_field(lines, start, end, "slug")
+        _, tmdb_id = find_field(lines, start, end, "tmdb_id")
+        slug = slug.strip('"')
+        if slug not in wanted or not tmdb_id:
+            continue
+        shots = backdrops(tmdb.details(int(tmdb_id)))
+        folder = out_dir / slug
+        folder.mkdir(parents=True, exist_ok=True)
+        for n, path in enumerate(shots[:count], start=1):
+            r = tmdb.session.get("https://image.tmdb.org/t/p/w780" + path, timeout=60)
+            if r.ok:
+                (folder / f"{n}.jpg").write_bytes(r.content)
+        print(f"  {slug}: saved {min(count, len(shots))} of {len(shots)} stills")
+
+
 def main():
     parser = argparse.ArgumentParser(description="Fill film facts and stills from TMDB.")
     parser.add_argument("--force", action="store_true", help="refresh facts and stills that are already filled in")
     parser.add_argument("--stills", action="store_true",
                         help="only re-pick and re-download stills (films with a backdrop number keep theirs)")
+    parser.add_argument("--candidates", default="",
+                        help="comma-separated slugs: download their top 16 stills into candidates/ to choose from")
     parser.add_argument("--films", default=str(FILMS_FILE), help="films file to update (default: films.yaml)")
     args = parser.parse_args()
     key = os.environ.get("TMDB_API_KEY", "").strip()
     if not key:
         sys.exit("No TMDB key found. Set TMDB_API_KEY (see the top of this file).")
+    if args.candidates:
+        candidates(TMDB(key), Path(args.films), args.candidates, REPO / "candidates")
+        return
     run(TMDB(key), Path(args.films), args.force, stills_only=args.stills)
 
 

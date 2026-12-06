@@ -96,3 +96,4 @@ Tick **force** to refresh everything it fills (your essays and standfirsts are n
 
 - **Wrong film matched?** Change that film's `tmdb_id` to the right one (the number in its themoviedb.org address) and run again with force.
 - **Want a different still?** The script picks the clearest of each film's top 8 stills and notes it as `backdrop: N`. Change N (1 = TMDB's most popular) and run again with **stills only** ticked.
+- **Want to see options first?** Type film slugs in the **Show me options** box (e.g. `clayface,the-invite-2026`). It saves each film's top 16 stills, numbered, to the `still-candidates` branch, and changes nothing else.

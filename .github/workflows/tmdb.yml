@@ -17,6 +17,10 @@ on:
         description: "Stills only: re-pick and re-download stills (films with a backdrop number keep theirs)"
         type: boolean
         default: false
+      candidates:
+        description: "Show me options: film slugs, comma-separated (e.g. clayface,the-invite-2026). Saves their top 16 stills to the still-candidates branch; changes nothing else."
+        type: string
+        default: ""
 
 permissions:
   contents: write
@@ -36,12 +40,27 @@ jobs:
       - name: Install packages
         run: pip install -r requirements.txt
 
+      - name: Download still options to choose from
+        if: inputs.candidates != ''
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+        run: |
+          python tools/fill_tmdb.py --candidates "${{ inputs.candidates }}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B still-candidates
+          git add -f candidates
+          git commit -m "Still options: ${{ inputs.candidates }}"
+          git push -f origin still-candidates
+
       - name: Fill facts and stills from TMDB
+        if: inputs.candidates == ''
         env:
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
         run: python tools/fill_tmdb.py ${{ inputs.force && '--force' || '' }} ${{ inputs.stills && '--stills' || '' }}
 
       - name: Save the changes to the repo
+        if: inputs.candidates == ''
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -56,4 +75,5 @@ jobs:
   # A push made by this workflow doesn't start the normal build, so build here.
   publish:
     needs: fill
+    if: inputs.candidates == ''
     uses: ./.github/workflows/site.yml
