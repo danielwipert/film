@@ -63,7 +63,12 @@ img { display: block; max-width: 100%; }
 .masthead p { margin: 0; }
 .masthead-top { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: 15px; }
 .admission { text-align: right; line-height: 1.35; }
-.logo { margin: 0; font-family: var(--bowlby); font-weight: 400; font-size: clamp(48px, 11vw, 150px); line-height: 0.95; }
+.logo { margin: 0; font-family: var(--bowlby); font-weight: 400; font-size: min(142px, calc((100vw - 80px) / 8.2)); line-height: 0.95; }
+/* The misprint cascade: five ink copies stepping down-right behind the white stripes
+   (Sunset: Mustard, Tomato, Rose, Plum, Cobalt). Offsets are in em so they scale with the logo. */
+.cascade { position: relative; display: inline-block; white-space: nowrap; }
+.cascade-layer { position: absolute; left: 0; top: 0; transform: translate(calc(var(--step) * 0.034em), calc(var(--step) * 0.034em)); }
+.cascade-top { position: relative; }
 .masthead-row { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; align-items: baseline; }
 .masthead-year { font-size: clamp(20px, 3.4vw, 40px); }
 .masthead-url { font-size: clamp(14px, 2.6vw, 32px); }
