@@ -71,7 +71,7 @@ films:
     production: "A24, Augenschein Filmproduktion"
     distributor: "[Distributor]"
     trailer_url: "https://www.youtube.com/watch?v=aqYHOsuje1E"
-    where_to_watch: [{"label": "HBO Max Amazon Channel", "url": "https://www.themoviedb.org/movie/1102883-mother-mary/watch?locale=US"}, {"label": "HBO Max", "url": "https://www.themoviedb.org/movie/1102883-mother-mary/watch?locale=US"}]
+    where_to_watch: [{"label": "HBO Max", "url": "https://www.themoviedb.org/movie/1102883-mother-mary/watch?locale=US"}]
     standfirst: "[One sentence on why this film made the list.]"
     pull_quote: ""
     essay: |
@@ -136,7 +136,7 @@ films:
     production: "Lionsgate, Media Capital Technologies"
     distributor: "[Distributor]"
     trailer_url: "https://www.youtube.com/watch?v=BqWH0KDqm3U"
-    where_to_watch: [{"label": "HBO Max Amazon Channel", "url": "https://www.themoviedb.org/movie/1368166-the-housemaid/watch?locale=US"}, {"label": "Starz Amazon Channel", "url": "https://www.themoviedb.org/movie/1368166-the-housemaid/watch?locale=US"}, {"label": "HBO Max", "url": "https://www.themoviedb.org/movie/1368166-the-housemaid/watch?locale=US"}]
+    where_to_watch: [{"label": "HBO Max", "url": "https://www.themoviedb.org/movie/1368166-the-housemaid/watch?locale=US"}]
     standfirst: "Erotic Thrillers are back baby."
     pull_quote: ""
     essay: |
@@ -234,7 +234,7 @@ films:
     production: "Gramercy Park Media, Peachtree Media Partners"
     distributor: "[Distributor]"
     trailer_url: "https://www.youtube.com/watch?v=UoAf0LNAn30"
-    where_to_watch: [{"label": "Philo", "url": "https://www.themoviedb.org/movie/445466-idiots/watch?locale=US"}, {"label": "AMC Plus Apple TV channel", "url": "https://www.themoviedb.org/movie/445466-idiots/watch?locale=US"}, {"label": "AMC+ Amazon Channel", "url": "https://www.themoviedb.org/movie/445466-idiots/watch?locale=US"}]
+    where_to_watch: [{"label": "Philo", "url": "https://www.themoviedb.org/movie/445466-idiots/watch?locale=US"}]
     standfirst: "[One sentence on why this film made the list.]"
     pull_quote: ""
     essay: |
@@ -257,7 +257,7 @@ films:
     production: "Screen Gems, Stage 6 Films"
     distributor: "[Distributor]"
     trailer_url: "https://www.youtube.com/watch?v=gXjurDkYnEM"
-    where_to_watch: [{"label": "Netflix", "url": "https://www.themoviedb.org/movie/1291595-insidious-out-of-the-further/watch?locale=US"}, {"label": "Netflix Standard with Ads", "url": "https://www.themoviedb.org/movie/1291595-insidious-out-of-the-further/watch?locale=US"}]
+    where_to_watch: [{"label": "Netflix", "url": "https://www.themoviedb.org/movie/1291595-insidious-out-of-the-further/watch?locale=US"}]
     standfirst: "[One sentence on why this film made the list.]"
     pull_quote: ""
     essay: |
@@ -301,14 +301,13 @@ films:
     title: "Obsession"
     year: 2025
     letterboxd_url: "https://letterboxd.com/daniel_wipert/film/obsession-2025/"
-    tmdb_id: 1436161
-    director: "Audrey Collins"
+    director: "[Director]"
     country: "[Country]"
-    runtime: 18
-    language: "English"
-    writers: "Audrey Collins"
-    stars: "Piper Colyar, Angus Chlebecek, Shoshana Gunasekera, Izzy Tiska"
-    cinematographer: "Athena Stamatopoulos"
+    runtime: 0
+    language: "[Language]"
+    writers: "[Writers]"
+    stars: "[Stars]"
+    cinematographer: "[Cinematographer]"
     distributor: "[Distributor]"
     trailer_url: ""
     where_to_watch: []
@@ -388,7 +387,7 @@ films:
     production: "Lord Miller, Amazon MGM Studios"
     distributor: "[Distributor]"
     trailer_url: "https://www.youtube.com/watch?v=Q2UjkMU_ZWQ"
-    where_to_watch: [{"label": "Amazon Prime Video", "url": "https://www.themoviedb.org/movie/687163-project-hail-mary/watch?locale=US"}, {"label": "fuboTV", "url": "https://www.themoviedb.org/movie/687163-project-hail-mary/watch?locale=US"}, {"label": "MGM+ Amazon Channel", "url": "https://www.themoviedb.org/movie/687163-project-hail-mary/watch?locale=US"}]
+    where_to_watch: [{"label": "Amazon Prime Video", "url": "https://www.themoviedb.org/movie/687163-project-hail-mary/watch?locale=US"}, {"label": "fuboTV", "url": "https://www.themoviedb.org/movie/687163-project-hail-mary/watch?locale=US"}]
     standfirst: "[One sentence on why this film made the list.]"
     pull_quote: ""
     essay: |
@@ -461,7 +460,7 @@ films:
     production: "Likely Story, Oval-5"
     distributor: "[Distributor]"
     trailer_url: "https://www.youtube.com/watch?v=GEbaLieo_Kw"
-    where_to_watch: [{"label": "Netflix", "url": "https://www.themoviedb.org/movie/1476682-gail-daughtry-and-the-celebrity-sex-pass/watch?locale=US"}, {"label": "Netflix Standard with Ads", "url": "https://www.themoviedb.org/movie/1476682-gail-daughtry-and-the-celebrity-sex-pass/watch?locale=US"}]
+    where_to_watch: [{"label": "Netflix", "url": "https://www.themoviedb.org/movie/1476682-gail-daughtry-and-the-celebrity-sex-pass/watch?locale=US"}]
     standfirst: "[One sentence on why this film made the list.]"
     pull_quote: ""
     essay: |
@@ -486,7 +485,7 @@ films:
     production: "BBC Film, BFI"
     distributor: "[Distributor]"
     trailer_url: "https://www.youtube.com/watch?v=Gl8n5I-IIHU"
-    where_to_watch: [{"label": "HBO Max Amazon Channel", "url": "https://www.themoviedb.org/movie/1287141-pillion/watch?locale=US"}, {"label": "HBO Max", "url": "https://www.themoviedb.org/movie/1287141-pillion/watch?locale=US"}]
+    where_to_watch: [{"label": "HBO Max", "url": "https://www.themoviedb.org/movie/1287141-pillion/watch?locale=US"}]
     standfirst: "[One sentence on why this film made the list.]"
     pull_quote: ""
     essay: |
@@ -595,7 +594,7 @@ films:
     production: "Bee-Hive Productions, Star Thrower Entertainment"
     distributor: "[Distributor]"
     trailer_url: "https://www.youtube.com/watch?v=fNdC6SJ-TxY"
-    where_to_watch: [{"label": "Netflix", "url": "https://www.themoviedb.org/movie/1329471-carolina-caroline/watch?locale=US"}, {"label": "Netflix Standard with Ads", "url": "https://www.themoviedb.org/movie/1329471-carolina-caroline/watch?locale=US"}]
+    where_to_watch: [{"label": "Netflix", "url": "https://www.themoviedb.org/movie/1329471-carolina-caroline/watch?locale=US"}]
     standfirst: "[One sentence on why this film made the list.]"
     pull_quote: ""
     essay: |
@@ -618,7 +617,7 @@ films:
     production: "Annapurna Pictures, FilmNation Entertainment"
     distributor: "[Distributor]"
     trailer_url: "https://www.youtube.com/watch?v=nelkiuezJxg"
-    where_to_watch: [{"label": "HBO Max Amazon Channel", "url": "https://www.themoviedb.org/movie/950028-the-invite/watch?locale=US"}, {"label": "HBO Max", "url": "https://www.themoviedb.org/movie/950028-the-invite/watch?locale=US"}]
+    where_to_watch: [{"label": "HBO Max", "url": "https://www.themoviedb.org/movie/950028-the-invite/watch?locale=US"}]
     standfirst: "[One sentence on why this film made the list.]"
     pull_quote: ""
     essay: |
@@ -722,7 +721,7 @@ films:
     production: "New Line Cinema, Screen Gems"
     distributor: "[Distributor]"
     trailer_url: "https://www.youtube.com/watch?v=RddZObTlmA8"
-    where_to_watch: [{"label": "HBO Max Amazon Channel", "url": "https://www.themoviedb.org/movie/1212763-evil-dead-burn/watch?locale=US"}, {"label": "HBO Max", "url": "https://www.themoviedb.org/movie/1212763-evil-dead-burn/watch?locale=US"}]
+    where_to_watch: [{"label": "HBO Max", "url": "https://www.themoviedb.org/movie/1212763-evil-dead-burn/watch?locale=US"}]
     standfirst: "A great entry into the Evil Dead series that wields extreme and cruel gore beyond mere sensationalism"
     pull_quote: ""
     essay: |
@@ -785,7 +784,7 @@ films:
     production: "A24, Square Peg"
     distributor: "[Distributor]"
     trailer_url: "https://www.youtube.com/watch?v=0ZDzsH3XGFA"
-    where_to_watch: [{"label": "HBO Max Amazon Channel", "url": "https://www.themoviedb.org/movie/1325734-the-drama/watch?locale=US"}, {"label": "HBO Max", "url": "https://www.themoviedb.org/movie/1325734-the-drama/watch?locale=US"}]
+    where_to_watch: [{"label": "HBO Max", "url": "https://www.themoviedb.org/movie/1325734-the-drama/watch?locale=US"}]
     standfirst: "[One sentence on why this film made the list.]"
     pull_quote: ""
     essay: |
@@ -911,7 +910,7 @@ films:
     production: "Atomic Monster, 21 Laps Entertainment"
     distributor: "[Distributor]"
     trailer_url: "https://www.youtube.com/watch?v=0HjdiohVOik"
-    where_to_watch: [{"label": "HBO Max Amazon Channel", "url": "https://www.themoviedb.org/movie/1083381-backrooms/watch?locale=US"}, {"label": "HBO Max", "url": "https://www.themoviedb.org/movie/1083381-backrooms/watch?locale=US"}]
+    where_to_watch: [{"label": "HBO Max", "url": "https://www.themoviedb.org/movie/1083381-backrooms/watch?locale=US"}]
     standfirst: "A superb debut feature. Insane production design and wonderful lead performances carry the film despite a stubby script that fails to nail the landing."
     pull_quote: ""
     essay: |

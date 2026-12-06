@@ -68,17 +68,21 @@ class TMDB:
         r.raise_for_status()
 
     def find(self, title, year):
-        """Search by title, preferring the right year. Returns a TMDB id or None."""
+        """Search by title. Among films with the same title released within a year
+        of ours, pick the most popular (so a festival short with the same name
+        doesn't beat the real thing). Returns a TMDB id or None."""
+        pool = {}
         for params in ({"primary_release_year": year}, {"year": year}, {}):
-            results = self.get("/search/movie", query=title, include_adult="false", **params)["results"]
-            if not results:
-                continue
-            def score(m):
-                y = (m.get("release_date") or "0000")[:4]
-                same_title = m.get("title", "").lower() == title.lower()
-                return (same_title, y == str(year), abs(int(y or 0) - int(year)) <= 1, m.get("popularity", 0))
-            return max(results, key=score)["id"]
-        return None
+            for m in self.get("/search/movie", query=title, include_adult="false", **params)["results"]:
+                pool[m["id"]] = m
+        if not pool:
+            return None
+
+        def score(m):
+            y = int((m.get("release_date") or "0")[:4] or 0)
+            same_title = m.get("title", "").lower() == title.lower()
+            return (same_title, abs(y - int(year)) <= 1, m.get("popularity", 0))
+        return max(pool.values(), key=score)["id"]
 
     def details(self, tmdb_id):
         return self.get(f"/movie/{tmdb_id}", append_to_response="credits,videos,images,watch/providers",
@@ -107,7 +111,16 @@ def facts_from(d):
     trailer = f"https://www.youtube.com/watch?v={videos[0]['key']}" if videos else ""
 
     us = d.get("watch/providers", {}).get("results", {}).get("US", {})
-    watch = [{"label": p["provider_name"], "url": us.get("link", "")} for p in us.get("flatrate", [])[:3]]
+    watch, seen = [], set()
+    for p in us.get("flatrate", []):
+        name = p["provider_name"]
+        # Skip add-on versions of the same service ("HBO Max Amazon Channel", "Netflix Standard with Ads").
+        if re.search(r"channel|with ads", name, re.IGNORECASE):
+            continue
+        if name not in seen:
+            seen.add(name)
+            watch.append({"label": name, "url": us.get("link", "")})
+    watch = watch[:3]
 
     return {
         "tmdb_id": d["id"],
