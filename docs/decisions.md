@@ -28,3 +28,5 @@
 | 2026-12-06 | No countdown this year: all 20 films live at once (countdown_at: 1); Dan finishes the site in place, then shares it | Rankings may still shift; simpler to build out on the live site | films.yaml |
 | 2026-12-06 | Unfinished essays show "Program note coming soon"; [placeholder] lines never appear on the page; the editor's note box hides until written; countdown wording removed | Site can be live while writing continues | build.py, templates, sharecard.py |
 | 2026-12-06 | Search engines still kept away (hidden_preview: true) until Dan is ready to share | One-line switch at launch | films.yaml |
+| 2026-12-06 | Softer halftone: finer dots (cell 7 → 4) and gentler contrast (1.25 → 1.1), same print look | The original felt too intense; faces and details now read | halftone.py `RECIPE` |
+| 2026-12-06 | Link back to danielwipert.com from every film page, the home footer and the 404; Mother Mary still → 16 | Two-way links with the homepage; old still was unreadable | templates, films.yaml |

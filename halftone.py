@@ -28,8 +28,8 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageOps
 
 RECIPE = {
-    "cell": 7,            # size of one grid square, in final pixels (bigger = chunkier dots)
-    "contrast": 1.25,     # above 1 = punchier dots
+    "cell": 4,            # size of one grid square, in final pixels (bigger = chunkier dots; was 7 until Dec 6)
+    "contrast": 1.1,      # above 1 = punchier dots (was 1.25 until Dec 6)
     "max_dot": 0.62,      # biggest dot radius, as a share of the cell (0.71 = dots touch)
     "supersample": 3,     # draw this many times bigger, then shrink (smoother dots)
 }
