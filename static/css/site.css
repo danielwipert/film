@@ -69,6 +69,22 @@ img { display: block; max-width: 100%; }
 .cascade { position: relative; display: inline-block; white-space: nowrap; }
 .cascade-layer { position: absolute; left: 0; top: 0; transform: translate(calc(var(--step) * 0.034em), calc(var(--step) * 0.034em)); }
 .cascade-top { position: relative; }
+/* Logo stripes scale with the logo, so every screen gets the same fine stripes as desktop */
+.logo .cascade-top { background-image: repeating-linear-gradient(180deg, #fff 0 0.05em, transparent 0.05em 0.071em); }
+.logo-break { display: none; }
+@media (max-width: 640px) {
+  .dots { padding: 9px; border-radius: 20px; }
+  .masthead { padding: 18px 14px 16px; gap: 10px; }
+  .masthead-top { order: 3; flex-direction: row; justify-content: space-between; font-size: 12px; }
+  .admission { text-align: right; }
+  .logo { order: 1; font-size: calc((100vw - 64px) / 4.45); line-height: 0.9; }
+  .logo-break { display: inline; }
+  .masthead-row.bowlby { order: 2; }
+  .masthead-row.small-caps { order: 4; font-size: 12px; }
+  .swatches { order: 5; gap: 3px; }
+  .swatches span:not(.mono) { width: 22px; height: 12px; }
+  .swatches .mono { margin: 6px 0 0; flex-basis: 100%; }
+}
 .masthead-row { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; align-items: baseline; }
 .masthead-year { font-size: clamp(20px, 3.4vw, 40px); }
 .masthead-url { font-size: clamp(14px, 2.6vw, 32px); }
