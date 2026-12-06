@@ -217,3 +217,10 @@ a:focus-visible { outline: 3px solid var(--coral); outline-offset: 3px; }
 
 /* Shown on a film page until its essay is written */
 .coming-note { font-size: 22px; color: var(--ink); margin: 0; }
+
+/* Link back to the main site */
+.home-link { text-align: center; margin: 40px auto 0; padding: 0 20px; font-family: var(--cond); font-weight: 700; font-size: 15px; letter-spacing: 1px; }
+.home-link a { color: var(--ink); border-bottom: 2px solid var(--ink); padding-bottom: 2px; }
+.home-link a:hover { color: var(--text); }
+.standby-home { margin: 18px 0 0; font-family: var(--cond); font-size: 14px; letter-spacing: 1px; }
+.standby-home a { color: #ccc; text-decoration: underline; }
