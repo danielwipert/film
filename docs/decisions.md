@@ -22,3 +22,6 @@
 | 2026-12-06 | Review section headings ("| The Script |") become big Anton subheads in the film's ink | Dan's pick after mockups | build.py, film.html, site.css |
 | 2026-12-06 | "Headline --" line becomes the standfirst; rating lines stay at the bottom of the essay as written | Dan liked the headline up top and the score at the end | tools/pull_letterboxd.py |
 | 2026-12-06 | Short or missing reviews: use what's there (one-liners become the standfirst) and mark the rest [placeholder]; the build blocks release while an essay has a placeholder line | Nothing written is lost; nothing half-done goes live | tools/pull_letterboxd.py, build.py |
+| 2026-12-06 | Film facts and stills from TMDB via a "Fill film facts from TMDB" button in GitHub Actions (key in repo secret TMDB_API_KEY) | Nothing to install; key stays in GitHub; same pattern as the songs site | tools/fill_tmdb.py, .github/workflows/tmdb.yml |
+| 2026-12-06 | Credits add "Production" (TMDB has no US distributor data); TMDB and JustWatch credit lines added | Required by TMDB's terms; distributor stays optional | film.html, home.html |
+| 2026-12-06 | Stills: the script picks the clearest of each film's top 8 TMDB stills (contrast, not too dark), recorded as backdrop: N | Dark stills printed as solid ink | tools/fill_tmdb.py |
