@@ -14,3 +14,6 @@
 | 2026-12-05 | Logo: white stripes over a five-ink misprint cascade, Sunset scheme (Mustard, Tomato, Rose, Plum, Cobalt), Mustard glowing through the gaps | Picked after three mockup rounds | home.html, site.css |
 | 2026-12-05 | Phones: logo on two lines and first in the header; stripes scale with the logo | One-line logo was too small on phones | site.css |
 | 2026-12-05 | Header is logo only (logo, OF 2026, web address, swatches) | Too much small text | home.html |
+| 2026-12-06 | Favicon: mini logo (striped "20" over the Sunset cascade, on black); thicker stripes on the tab-size versions | Matches the header; black stands out in light and dark tabs | static/img/icons/, base.html |
+| 2026-12-06 | 404 page: "Please stand by" with color bars in the ten inks | Uses every film ink; "stand by" fits a countdown | templates/404.html, site.css |
+| 2026-12-06 | Share images: one home card (the masthead) plus one card per film ("No. 20 / TITLE" in its ink, over its halftone still when there is one), drawn by Python at build time | Each film's release post gets its own picture | sharecard.py, fonts/ |

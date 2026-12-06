@@ -193,3 +193,16 @@ a:focus-visible { outline: 3px solid var(--coral); outline-offset: 3px; }
   .admission { text-align: left; }
   .tile-strip span:last-child { display: none; }
 }
+
+/* ---------- 404: "Please stand by" color bars in the ten inks ---------- */
+.standby-frame { max-width: 784px; width: 100%; margin: 0 auto; }
+.standby { padding: 0; overflow: hidden; }
+.standby-bars { display: flex; height: clamp(180px, 34vw, 300px); }
+.standby-bars span, .standby-blocks span { flex: 1; }
+.standby-blocks { display: flex; height: 22px; }
+.standby-blocks span:nth-child(even) { background: #fff; }
+.standby-text { padding: 26px 22px 32px; }
+.standby-text h1 { font-size: clamp(52px, 10vw, 96px); line-height: 0.95; margin: 14px 0 6px; }
+.standby-text .serif { font-size: 17px; line-height: 1.5; margin: 14px 0 0; max-width: 34em; }
+.standby-btn { display: inline-block; margin-top: 22px; background: #fff; color: #000; font-family: var(--cond); font-weight: 700; letter-spacing: 2px; font-size: 14px; padding: 12px 18px; border-radius: 6px; }
+.standby-btn:hover { background: var(--coral); }

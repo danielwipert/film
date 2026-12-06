@@ -14,8 +14,10 @@ Built the same way as Uncharted Tracks (the songs site).
 | `films.yaml` | All the content: every film, its facts and your essay. This is the file you edit most. |
 | `build.py` | The Python script that turns `films.yaml` into web pages. |
 | `halftone.py` | Turns each film still into a dot pattern in that film's ink. Tweak the look in `RECIPE` at the top. |
-| `templates/` | The page layouts (HTML with blanks that `build.py` fills in). |
-| `static/` | The stylesheet and the original film stills (`static/img/stills/`). |
+| `sharecard.py` | Draws the link-preview pictures (1200 × 630): one for the home page, one per live film. |
+| `fonts/` | Font files `sharecard.py` draws with (free, SIL Open Font License). The website itself uses Google Fonts. |
+| `templates/` | The page layouts (HTML with blanks that `build.py` fills in), including the "Please stand by" 404 page. |
+| `static/` | The stylesheet, the favicon files (`static/img/icons/`) and the original film stills (`static/img/stills/`). |
 | `tests/films_test.yaml` | Stand-in data with the whole countdown live, for checking the design. |
 | `_site/` | The finished website. Made by `build.py`; not saved in git. |
 | `.github/workflows/site.yml` | Tells GitHub to build and publish the site on every push. |

@@ -21,6 +21,7 @@ import yaml
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 from halftone import make_halftones
+from sharecard import make_film_card, make_home_card
 
 ROOT = Path(__file__).parent
 DATA_FILE = ROOT / "films.yaml"
@@ -28,6 +29,7 @@ TEMPLATES = ROOT / "templates"
 STATIC = ROOT / "static"
 OUTPUT = ROOT / "_site"
 STILL_CACHE = ROOT / ".cache" / "stills"
+SHARE_CACHE = ROOT / ".cache" / "share"
 
 # Every live film must have these filled in (not left as a [placeholder]).
 REQUIRED_FIELDS = ["rank", "slug", "title", "year", "director", "essay"]
@@ -169,6 +171,17 @@ def make_stills(films):
         film["tile_img"] = f"static/img/halftone/{names['tile']}"
 
 
+def make_share_cards(site, films):
+    """Draw the link-preview pictures: one for the home page, one per live film."""
+    out_dir = OUTPUT / "static" / "img" / "share"
+    make_home_card(site, INKS, out_dir / "home.png", SHARE_CACHE)
+    for film in films:
+        still = STATIC / film["still"] if film.get("still") else None
+        name = f"film-{film['rank']}-{film['slug']}.png"
+        make_film_card(film, site, still, out_dir / name, SHARE_CACHE)
+        film["share_img"] = f"static/img/share/{name}"
+
+
 def report_missing(films):
     """Print (but don't stop for) things still to fill in on live films."""
     for film in films:
@@ -199,6 +212,7 @@ def build():
     OUTPUT.mkdir()
     shutil.copytree(STATIC, OUTPUT / "static")
     make_stills(films)
+    make_share_cards(site, films)
 
     # Home page.
     slots = make_slots(site, films)
@@ -217,6 +231,13 @@ def build():
         html = template.render(site=site, film=film, total=site["list_size"], root="../../")
         (page_dir / "index.html").write_text(html, encoding="utf-8")
 
+    # "Page not found" page. GitHub Pages shows it for any missing address,
+    # so its links start from the top of the site.
+    html = env.get_template("404.html").render(site=site, root="/")
+    (OUTPUT / "404.html").write_text(html, encoding="utf-8")
+
+    # Browsers ask for /favicon.ico at the top of the site, so put a copy there too.
+    shutil.copy(STATIC / "img" / "icons" / "favicon.ico", OUTPUT / "favicon.ico")
     (OUTPUT / ".nojekyll").write_text("", encoding="utf-8")
     robots = "User-agent: *\nDisallow: /\n" if site.get("hidden_preview") else "User-agent: *\nAllow: /\n"
     (OUTPUT / "robots.txt").write_text(robots, encoding="utf-8")

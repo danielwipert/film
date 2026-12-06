@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{# Shown by GitHub Pages for any address that doesn't exist, at any depth,
+   so every link here starts from the top of the site (root = "/"). #}
+{% block title %}Please stand by · {{ site.title }}{% endblock %}
+{% block head %}  <meta name="robots" content="noindex">
+{% endblock %}
+{% block content %}
+<div class="page">
+  <section class="dots standby-frame">
+    <div class="panel standby">
+      <div class="standby-bars" aria-hidden="true">{% for k in inks %}<span style="background: {{ k.ink }}"></span>{% endfor %}</div>
+      <div class="standby-blocks" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+      <div class="standby-text">
+        <p class="label coral">ERROR 404</p>
+        <h1 class="stripe bowlby">PLEASE<br>STAND BY</h1>
+        <p class="serif">Nothing’s showing on this channel. If you were after a film, it may not be out yet: the countdown releases one at a time.</p>
+        <a class="standby-btn" href="{{ root }}">← BACK TO THE PROGRAM</a>
+      </div>
+    </div>
+  </section>
+</div>
+{% endblock %}

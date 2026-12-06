@@ -4,7 +4,8 @@
   <meta name="description" content="No. {{ film.rank }} of {{ site.author }}'s top {{ total }} films of {{ site.year }}: {{ film.title }}.">
   <meta property="og:title" content="No. {{ film.rank }}: {{ film.title }} · {{ site.title }}">
   <meta property="og:url" content="{{ site.url }}/{{ film.url }}">
-  {% if film.cover_img %}<meta property="og:image" content="{{ site.url }}/{{ film.cover_img }}">{% endif %}
+  <meta property="og:image" content="{{ site.url }}/{{ film.share_img }}">
+  <meta name="twitter:image" content="{{ site.url }}/{{ film.share_img }}">
 {% endblock %}
 {% block body_class %}film-page{% endblock %}
 {% block content %}
