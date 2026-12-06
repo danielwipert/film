@@ -29,22 +29,13 @@
 
   <header class="dots">
     <div class="panel masthead">
-      <div class="masthead-top">
-        <p class="serif strong">The {{ site.year }} Program</p>
-        <p class="serif admission">General Admission: Free<br>Running Time: {{ total }} Features<br>Presented in order, No. {{ total }} to No. 1</p>
-      </div>
       <h1 class="logo"><span class="cascade">{% for c in ["#2F4E9C", "#7A3B6B", "#B84A62", "#C8452F", "#B8861F"] %}<span class="cascade-layer" aria-hidden="true" style="color: {{ c }}; --step: {{ 5 - loop.index0 }}">TOP {{ total }}<br class="logo-break"> FILMS</span>{% endfor %}<span class="cascade-top stripe">TOP {{ total }}<br class="logo-break"> FILMS</span></span></h1>
       <div class="masthead-row bowlby">
         <span class="masthead-year">OF {{ site.year }}</span>
         <span class="masthead-url">FILM.DANIELWIPERT.COM</span>
       </div>
-      <div class="masthead-row serif small-caps">
-        <span>SELECTED &amp; WRITTEN BY {{ site.author | upper }}</span>
-        <a href="#listings">FULL LISTINGS ON BACK ↓</a>
-      </div>
       <div class="swatches" aria-hidden="true">
         {% for k in inks %}<span style="background: {{ k.ink }}"></span>{% endfor %}
-        <span class="mono small">Printed in ten inks, one per film</span>
       </div>
     </div>
   </header>
