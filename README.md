@@ -95,4 +95,4 @@ It fills only the blanks and placeholders, saves the changes, and republishes th
 Tick **force** to refresh everything it fills (your essays and standfirsts are never touched).
 
 - **Wrong film matched?** Change that film's `tmdb_id` to the right one (the number in its themoviedb.org address) and run again with force.
-- **Want a different still?** Add `backdrop: 2` (or 3, 4...) to the film, delete its `still:` line, and run again.
+- **Want a different still?** The script picks the clearest of each film's top 8 stills and notes it as `backdrop: N`. Change N (1 = TMDB's most popular) and run again with **stills only** ticked.

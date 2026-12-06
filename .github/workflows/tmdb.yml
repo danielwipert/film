@@ -13,6 +13,10 @@ on:
         description: "Refresh facts and stills that are already filled in (your essays are never touched)"
         type: boolean
         default: false
+      stills:
+        description: "Stills only: re-pick and re-download stills (films with a backdrop number keep theirs)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -35,7 +39,7 @@ jobs:
       - name: Fill facts and stills from TMDB
         env:
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
-        run: python tools/fill_tmdb.py ${{ inputs.force && '--force' || '' }}
+        run: python tools/fill_tmdb.py ${{ inputs.force && '--force' || '' }} ${{ inputs.stills && '--stills' || '' }}
 
       - name: Save the changes to the repo
         run: |

@@ -18,8 +18,10 @@ It never overwrites something you've filled in by hand. Only [placeholders],
 empty values and runtime 0 get filled. Add --force to refresh everything it
 fills (your essays and standfirsts are never touched).
 
-To pick a different still: set "backdrop: 2" (or 3, 4...) on the film, delete
-its "still:" line, and run again. 1 = TMDB's most popular still.
+Stills: it compares each film's top 8 TMDB stills and picks the one that will
+print best as a halftone (most contrast, not too dark), then writes its number
+as "backdrop: N". To choose a different one, change N and run with --stills
+(the "stills only" box on the button). 1 = TMDB's most popular still.
 """
 
 import argparse
@@ -30,13 +32,22 @@ import sys
 import time
 from pathlib import Path
 
+import io
+
+import numpy as np
 import requests
+from PIL import Image
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from halftone import crop_to   # noqa: E402  (same crop the site uses)
 
 REPO = Path(__file__).resolve().parent.parent
 FILMS_FILE = REPO / "films.yaml"
 STILLS = REPO / "static" / "img" / "stills"
 API = "https://api.themoviedb.org/3"
 IMAGES = "https://image.tmdb.org/t/p/w1280"
+PREVIEW = "https://image.tmdb.org/t/p/w300"
+CANDIDATES = 8      # how many of TMDB's top stills to compare when picking automatically
 
 # Short country names for the Cinematheque-style fact line.
 COUNTRY_NAMES = {"US": "USA", "GB": "UK", "KR": "South Korea", "AE": "UAE"}
@@ -145,6 +156,30 @@ def backdrops(d):
     return [b["file_path"] for b in shots]
 
 
+def halftone_score(img):
+    """How good a still will look as a halftone: higher = better.
+    Rewards contrast (a spread of lights and darks) and penalises frames that
+    are mostly very dark (they print as solid ink) or washed out."""
+    gray = np.asarray(crop_to(img.convert("L"), (300, 200), 0.4), dtype=np.float32) / 255
+    mean, spread = gray.mean(), gray.std()
+    return spread - 0.8 * max(0.0, 0.32 - mean) - 0.4 * max(0.0, mean - 0.75)
+
+
+def auto_pick(tmdb, shots):
+    """Look at the top few stills and return the number (1 = first) of the clearest."""
+    best_n, best_score = 1, -1.0
+    for n, path in enumerate(shots[:CANDIDATES], start=1):
+        try:
+            r = tmdb.session.get(PREVIEW + path, timeout=30)
+            r.raise_for_status()
+            score = halftone_score(Image.open(io.BytesIO(r.content)))
+        except Exception:
+            continue
+        if score > best_score:
+            best_n, best_score = n, score
+    return best_n
+
+
 # ---------- Editing films.yaml without disturbing anything else ----------
 
 def film_blocks(lines):
@@ -193,7 +228,7 @@ def set_field(lines, start, end, name, value, force):
 
 # ---------- Main ----------
 
-def run(tmdb, films_path, force, download=True):
+def run(tmdb, films_path, force, download=True, stills_only=False):
     lines = films_path.read_text(encoding="utf-8").split("\n")
     report = []
     # Bottom-up, so inserting lines doesn't shift blocks still to do.
@@ -216,7 +251,7 @@ def run(tmdb, films_path, force, download=True):
         facts = facts_from(d)
         found_year = (d.get("release_date") or "????")[:4]
 
-        for name in FILLED:
+        for name in ([] if stills_only else FILLED):
             if facts.get(name) in ("", 0, []) and name != "tmdb_id":
                 continue                      # TMDB doesn't know it yet: leave the placeholder
             end += set_field(lines, start, end, name, facts[name], force)
@@ -226,8 +261,12 @@ def run(tmdb, films_path, force, download=True):
             note += f"  ← CHECK: year in films.yaml is {year}"
 
         shots = backdrops(d)
-        if (not still or force) and shots:
-            n = int(pick) if pick and pick.isdigit() else 1
+        if (not still or force or stills_only) and shots:
+            if pick and pick.isdigit():
+                n = int(pick)                 # you chose this one: keep it
+            else:
+                n = auto_pick(tmdb, shots) if download else 1
+                end += set_field(lines, start, end, "backdrop", n, True)
             path = shots[min(n, len(shots)) - 1]
             rel = f"img/stills/{slug}.jpg"
             if download:
@@ -250,12 +289,14 @@ def run(tmdb, films_path, force, download=True):
 def main():
     parser = argparse.ArgumentParser(description="Fill film facts and stills from TMDB.")
     parser.add_argument("--force", action="store_true", help="refresh facts and stills that are already filled in")
+    parser.add_argument("--stills", action="store_true",
+                        help="only re-pick and re-download stills (films with a backdrop number keep theirs)")
     parser.add_argument("--films", default=str(FILMS_FILE), help="films file to update (default: films.yaml)")
     args = parser.parse_args()
     key = os.environ.get("TMDB_API_KEY", "").strip()
     if not key:
         sys.exit("No TMDB key found. Set TMDB_API_KEY (see the top of this file).")
-    run(TMDB(key), Path(args.films), args.force)
+    run(TMDB(key), Path(args.films), args.force, stills_only=args.stills)
 
 
 if __name__ == "__main__":
