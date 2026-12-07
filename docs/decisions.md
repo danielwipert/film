@@ -31,3 +31,4 @@
 | 2026-12-06 | Softer halftone: finer dots (cell 7 → 4) and gentler contrast (1.25 → 1.1), same print look | The original felt too intense; faces and details now read | halftone.py `RECIPE` |
 | 2026-12-06 | Link back to danielwipert.com from every film page, the home footer and the 404; Mother Mary still → 16 | Two-way links with the homepage; old still was unreadable | templates, films.yaml |
 | 2026-12-06 | Dot size set per use (covers 5, tiles 6, share cards 6) instead of 4 everywhere | At cell 4 the browser's shrinking made blotchy moire on normal desktop screens; dots must stay about 3+ screen pixels | halftone.py `CELLS` |
+| 2026-12-07 | Stills "pop": local contrast (clarity 0.012), brighter midtones (gamma 0.85) and light sharpening before the dots | Stills were still hard to see; Dan picked the middle of three levels | halftone.py `RECIPE` |

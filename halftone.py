@@ -25,12 +25,18 @@ import json
 from pathlib import Path
 
 import numpy as np
-from PIL import Image, ImageDraw, ImageOps
+from PIL import Image, ImageDraw, ImageFilter, ImageOps
+from skimage import exposure
 
 RECIPE = {
     "cell": 6,            # default grid square, in final pixels (bigger = chunkier dots). See CELLS below.
     "contrast": 1.1,      # above 1 = punchier dots (was 1.25 until Dec 6)
     "max_dot": 0.62,      # biggest dot radius, as a share of the cell (0.71 = dots touch)
+    # "Pop" (added Dec 7): local contrast pulls faces out of dark stills,
+    # like a photo editor's clarity slider. Set clarity to 0 to turn it off.
+    "clarity": 0.012,     # local contrast strength (0.03 = strong and gritty)
+    "gamma": 0.85,        # below 1 = brighter midtones
+    "sharpen": 90,        # edge sharpening, in percent (0 = off)
     "supersample": 3,     # draw this many times bigger, then shrink (smoother dots)
 }
 
@@ -67,9 +73,16 @@ def halftone(img, paper, dot, cell=None):
     ss = R["supersample"]
     cell = cell or R["cell"]
 
-    # Gray, a little more contrast. 0 = black, 1 = white.
+    # Gray, with the "pop" steps, then a little more contrast. 0 = black, 1 = white.
     gray = ImageOps.autocontrast(img.convert("L"), cutoff=1)
     g = np.asarray(gray, dtype=np.float32) / 255
+    if R["clarity"]:
+        g = exposure.equalize_adapthist(g, clip_limit=R["clarity"], kernel_size=max(g.shape) // 8)
+    g = g ** R["gamma"]
+    if R["sharpen"]:
+        sharp = Image.fromarray((g * 255).clip(0, 255).astype("uint8"))
+        sharp = sharp.filter(ImageFilter.UnsharpMask(radius=3, percent=R["sharpen"], threshold=2))
+        g = np.asarray(sharp, dtype=np.float32) / 255
     g = np.clip((g - 0.5) * R["contrast"] + 0.5, 0, 1)
 
     big = Image.new("RGB", (w * ss, h * ss), paper)
