@@ -36,7 +36,7 @@ RECIPE = {
     # like a photo editor's clarity slider. Set clarity to 0 to turn it off.
     "clarity": 0.012,     # local contrast strength (0.03 = strong and gritty)
     "gamma": 0.85,        # below 1 = brighter midtones
-    "sharpen": 90,        # edge sharpening, in percent (0 = off)
+    "sharpen": 0,         # edge sharpening, in percent (0 = off; was 90 for a day, felt too intense)
     "supersample": 3,     # draw this many times bigger, then shrink (smoother dots)
 }
 
