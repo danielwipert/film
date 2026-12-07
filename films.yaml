@@ -127,7 +127,7 @@ films:
     title: "The Housemaid"
     year: 2025
     letterboxd_url: "https://letterboxd.com/daniel_wipert/film/the-housemaid-2025/"
-    backdrop: 6
+    backdrop: 12
     still: "img/stills/the-housemaid-2025.jpg"
     tmdb_id: 1368166
     director: "Paul Feig"
