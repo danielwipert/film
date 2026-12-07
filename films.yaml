@@ -151,7 +151,7 @@ films:
     title: "Resident Evil"
     year: 2026
     letterboxd_url: "https://letterboxd.com/daniel_wipert/film/resident-evil-2026/"
-    backdrop: 5
+    backdrop: 13
     still: "img/stills/resident-evil-2026.jpg"
     tmdb_id: 1423191
     director: "Zach Cregger"
