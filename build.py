@@ -98,6 +98,7 @@ def smart_quotes(text):
         return text
     text = re.sub(r'(^|[\s(\[{—–-])"', r'\1“', text)
     text = text.replace('"', '”')
+    text = re.sub(r"(^|[\s(\[{—–-])'(?=\d0s\b)", r"\1’", text)   # '80s, '90s: an apostrophe, not a quote
     text = re.sub(r"(^|[\s(\[{—–-])'", r"\1‘", text)
     return text.replace("'", "’")
 
