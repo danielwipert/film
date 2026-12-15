@@ -193,6 +193,15 @@ def make_stills(films):
         film["tile_img"] = f"static/img/halftone/{names['tile']}"
 
 
+def remove_hidden_stills(films):
+    """Publish only the live films' stills: the file names alone would give
+    away the films that haven't been revealed yet."""
+    live = {(OUTPUT / "static" / f["still"]) for f in films if f.get("still")}
+    for path in (OUTPUT / "static" / "img" / "stills").glob("*"):
+        if path.is_file() and path not in live:
+            path.unlink()
+
+
 def make_share_cards(site, films):
     """Draw the link-preview pictures: one for the home page, one per live film."""
     out_dir = OUTPUT / "static" / "img" / "share"
@@ -237,6 +246,7 @@ def build():
         shutil.rmtree(OUTPUT)
     OUTPUT.mkdir()
     shutil.copytree(STATIC, OUTPUT / "static")
+    remove_hidden_stills(films)
     make_stills(films)
     make_share_cards(site, films)
 
@@ -276,8 +286,8 @@ def build():
             print(f"  Live: No. {films[0]['rank']} down to No. {films[-1]['rank']}. The rest show as Coming soon.")
     else:
         print("  Nothing live yet: every film shows as Coming soon.")
-    print("  Still to write (shown as 'Program note coming soon' on the site):")
-    report_missing(films)
+    print("  Still to write:")
+    report_missing(all_films)
 
 
 if __name__ == "__main__":

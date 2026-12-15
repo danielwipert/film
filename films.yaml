@@ -1,7 +1,7 @@
 # Top 20 Films of 2026 — all the content for the site lives in this file.
 #
-# 2026: no countdown. All 20 films are live at once (countdown_at: 1).
-# The countdown machinery still works if you ever want it again:
+# 2026: films are revealed as their full reviews are finished, like the songs site.
+# How the reveal works:
 #   - "countdown_at" is the lowest rank that's live. Every film from No. 20
 #     down to that number gets its page. The rest show as "Coming soon"
 #     tiles, with no page and nothing hidden in the code.
@@ -21,7 +21,7 @@
 
 site:
   hidden_preview: true          # true = keep search engines away. false on launch day.
-  countdown_at: 1               # 1 = all films live (no countdown this year). 21 = nothing live.
+  countdown_at: 19              # lowest live rank. 19 = only No. 20 and No. 19 show. 1 = all films live.
   url: "https://film.danielwipert.com"
   year: 2026
   list_size: 20
@@ -148,7 +148,7 @@ films:
 
       A two-hander requires equal players. Michaela Coel is sensational and mesmerizing, and she carries the film. When the two of them are locked in that room, I felt like I was in there with them, and that is largely her doing.
 
-      Anne Hathaway is a more difficult subject. I'm a huge fan. She was phenomenal in Rachel Getting Married, she makes even a throwaway like The Intern better, and she is literally perfection in The Devil Wears Prada 2, which sits at No. 5 on this list. I also don't think of performances as simply good or bad, and I almost never blame the actor. The writing, the directing, and the casting usually deserve it more. But this role required something she just could not give.
+      Anne Hathaway is a more difficult subject. I'm a huge fan. She was phenomenal in Rachel Getting Married, she makes even a throwaway like The Intern better, and she is literally perfection in The Devil Wears Prada 2. I also don't think of performances as simply good or bad, and I almost never blame the actor. The writing, the directing, and the casting usually deserve it more. But this role required something she just could not give.
 
       She's too stately. Pop stars at that level are not stately. The kind word is dynamic; the unkind word is crazy. You have to believe in yourself on a scale nobody else can conceive of, with a strong undercurrent of self-deception, maybe even narcissism. Lowery has said he imagined Taylor Swift 10 or 15 years from now, but none of that voltage comes through. Mother Mary feels closer to Lady Raven, the made-up pop star in Trap, than to anyone who could fill a stadium.
 
