@@ -21,7 +21,7 @@
 
 site:
   hidden_preview: true          # true = keep search engines away. false on launch day.
-  countdown_at: 19              # lowest live rank. 19 = only No. 20 and No. 19 show. 1 = all films live.
+  countdown_at: 18              # lowest live rank. 18 = No. 20 down to No. 18 show. 1 = all films live.
   url: "https://film.danielwipert.com"
   year: 2026
   list_size: 20
@@ -193,10 +193,52 @@ films:
     distributor: "[Distributor]"
     trailer_url: "https://www.youtube.com/watch?v=BqWH0KDqm3U"
     where_to_watch: [{"label": "HBO Max", "url": "https://www.themoviedb.org/movie/1368166-the-housemaid/watch?locale=US"}]
-    standfirst: "Erotic Thrillers are back baby."
+    standfirst: "Erotic thrillers are back, baby."
     pull_quote: ""
     essay: |
-      [Your essay or Letterboxd review goes here.]
+      ## Where Did All the Sweat Go?
+
+      If you were born in the '80s and came of age in the '90s, erotic thrillers were just a thing. You assumed they would always be there, like video stores. Fatal Attraction was the biggest film of 1987 worldwide. Basic Instinct made more than $350 million in 1992. Below them sat a whole basement of knockoffs: more than 700 direct-to-video erotic thrillers were made between 1985 and 2005.
+
+      Then came Unfaithful in 2002, a very good movie from Fatal Attraction's own director, Adrian Lyne, and after that they really dropped off. Some of it was self-inflicted. Showgirls and Jade had already flopped in 1995, and the market was choking on cheap copies. Some of it was money. Studios gave up on mid-budget movies for adults and bet on franchises that could sell to teenagers everywhere.
+
+      And some of it, let's be honest, was the internet. For a lot of young people, the erotic thriller was a gateway, the one place you could see that sort of thing on a screen. Once that sort of thing was available to everyone, at all hours, for free, the genre lost its exclusive.
+
+      ## Pop Maximalism
+
+      The Housemaid doesn't play exactly like the old ones. The originals were noir-adjacent, and even the hits were genre work underneath. Fatal Attraction got a Best Picture nomination, but it's also the movie with the boiled bunny, and its ending was reshot to turn Glenn Close into a slasher villain. Go back and watch Brian De Palma's Body Double. It has polish, but you can practically see the sweat. The money could be big, but the bones were lurid.
+
+      The Housemaid swaps the sweat for gloss. It's over the top, but in its presentation: grand, polished, and very well put together. The closest comparison I have is musical, the pop maximalism of the 2010s, where everything is big, bright, and turned all the way up.
+
+      That's Paul Feig's doing. The director of Bridesmaids and A Simple Favor has said he doesn't consider this movie campy at all. I respectfully disagree. When Millie (Sydney Sweeney), the live-in maid, goes into the city with her boss's husband for a Broadway show, dinner, and the hotel room you know is coming, it is gloriously excessive. Comedy directors understand how to make a scene pop with color, motion, and kinetic energy, and I remember thinking: oh, they're having fun with this.
+
+      That's the key to a good erotic thriller. It should be titillating and salacious, never dour, and everyone has to buy in to the ridiculousness.
+
+      ## The Lady of the House
+
+      Both leads are perfect. There's a lot of noise around Sydney Sweeney, and there's no need to bring any of it in here. On the work alone, I've been both impressed and unimpressed. She was phenomenal in Reality, as the NSA leaker Reality Winner, and I thought she was terrible in Anyone But You. Here she plays it quiet, even a little mousy, a long way from the loud, volatile Cassie of Euphoria, and it works.
+
+      But it's Amanda Seyfried who holds this film together. As Nina, the wealthy wife who hires Millie and then seems determined to break her, she has to turn on a dime, and she nails every turn. She belongs in the line that runs through Glenn Close in Fatal Attraction: the woman you can't look away from and can't quite trust.
+
+      It helps that the story keeps moving under her. The film is based on Freida McFadden's 2022 bestseller, which I hadn't read. I was expecting some of the twists, and they still landed. The big one at the end got me.
+
+      ## Mostly Surface
+
+      The camp and the sensationalism are a double-edged sword. They make the movie, and they also set its ceiling. The Housemaid doesn't have much of real weight to say. That's not a crime. I enjoyed it, and it's a great, fun movie. But it rarely rises above pure entertainment.
+
+      There is a hint of something more (spoilers ahead). We're set up to see Nina as the psycho woman out to destroy the housemaid's life, an old movie type that runs from the psycho-biddy films of the '60s to the bunny boiler. Then the twist reveals what is really driving her: an abusive husband. The two women team up to take him out, and the ending implies this could become a regular thing.
+
+      That's a reversal of the trope, maybe even a deconstruction of it, and it takes a swipe at patriarchal abuse. But it's extremely light, and it comes late. The movie raises the idea and then moves right along.
+
+      It isn't impossible to make a schlocky genre movie with depth. Think of the noirs that came long before the erotic thriller. Leave Her to Heaven, from 1945, is as lurid as they come, with Gene Tierney's jealous wife burning through the Technicolor, and it still cuts deep. In a Lonely Place, from 1950, is less erotic, but it's all about the emotional turmoil of a relationship and whether you can ever trust the person across from you. Those were genre movies too, with a lot more going on underneath.
+
+      ## Spill the Tea
+
+      I'd recommend The Housemaid to two groups. The first is anybody with even a little fondness for erotic thrillers. The second is anybody who loves tea: relationship drama, messy people, secrets coming out. It's almost heightened reality TV.
+
+      That turns out to be a lot of people. On a $35 million budget, it made about $400 million worldwide, and a sequel is set for December 2027. So the audience never really went away. It was just waiting for somebody to have fun with this again.
+
+      Current Rating: 72/100
 
   - rank: 17
     slug: resident-evil-2026
