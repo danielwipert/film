@@ -38,6 +38,10 @@ Read it out loud. If you need a breath in the middle, split it there.
 
 ## 4. Small conventions
 
+- **Film titles:** always in italics. Type `*Anchorman*` in `films.yaml`. TV shows and series names get italics too.
+- **Years:** put the year in parentheses the first time a film is mentioned, and never again: "*Anchorman* (2004)", then "*Anchorman*". Don't also give the year in the sentence. No years for TV shows.
+- **Which year:** the first premiere, festivals included. That matches Letterboxd and the film pages (*Obsession* is 2025).
+- **No italics in section headings or the standfirst.** The site styles those already.
 - Use last names after the first mention (Abrams, not Austin).
 - Put a spoiler warning before the spoiler.
 - Write times as 12:30 p.m.
@@ -49,5 +53,6 @@ Read it out loud. If you need a breath in the middle, split it there.
 1. Split every run-on.
 2. Fix spelling and grammar.
 3. Cut repetition.
-4. Check the facts.
-5. List every change for Dan, and publish only after his OK.
+4. Italicize every film title, with the year at first mention only.
+5. Check the facts.
+6. List every change for Dan, and publish only after his OK.

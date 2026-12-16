@@ -29,6 +29,7 @@
 | 2026-12-06 | Unfinished essays show "Program note coming soon"; [placeholder] lines never appear on the page; the editor's note box hides until written; countdown wording removed | Site can be live while writing continues | build.py, templates, sharecard.py |
 | 2026-12-06 | Search engines still kept away (hidden_preview: true) until Dan is ready to share | One-line switch at launch | films.yaml |
 | 2026-12-16 | Site opened to search engines and social sites (hidden_preview: false) | Share cards need to load when Dan posts finished reviews | films.yaml |
+| 2026-12-16 | Film titles in italics everywhere; year in parentheses at first mention only, using the premiere year | Dan's house style for all reviews | STYLE_GUIDE.md, build.py `add_italics` |
 | 2026-12-06 | Softer halftone: finer dots (cell 7 → 4) and gentler contrast (1.25 → 1.1), same print look | The original felt too intense; faces and details now read | halftone.py `RECIPE` |
 | 2026-12-06 | Link back to danielwipert.com from every film page, the home footer and the 404; Mother Mary still → 16 | Two-way links with the homepage; old still was unreadable | templates, films.yaml |
 | 2026-12-06 | Dot size set per use (covers 5, tiles 6, share cards 6) instead of 4 everywhere | At cell 4 the browser's shrinking made blotchy moire on normal desktop screens; dots must stay about 3+ screen pixels | halftone.py `CELLS` |

@@ -150,9 +150,16 @@ def make_film_card(film, site, still_path, out_path, cache_dir):
     still_bytes = hashlib.md5(still_path.read_bytes()).hexdigest() if still_path else None
     key = ["film", CARD_VERSION, RECIPE_VERSION, film["rank"], film["title"], film["fact_line"],
            ink, still_bytes, film.get("still_focus_y", 0.4), site["year"], site["list_size"]]
+    if film.get("still_top"):
+        key.append("still_top")
 
     def draw_it():
-        if still_path:
+        if still_path and film.get("still_top"):
+            # still_top: start the picture below the black bar and keep its top edge, so faces show.
+            original = Image.open(still_path).convert("RGB")
+            card = Image.new("RGB", (W, H), "#000")
+            card.paste(halftone(crop_to(original, (W, H - 96), 0), ink["ink"], ink["deep"], CELLS["share"]), (0, 96))
+        elif still_path:
             original = Image.open(still_path).convert("RGB")
             card = halftone(crop_to(original, (W, H), film.get("still_focus_y", 0.4)), ink["ink"], ink["deep"], CELLS["share"])
         else:

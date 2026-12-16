@@ -104,15 +104,20 @@ def smart_quotes(text):
     return text.replace("'", "’")
 
 
+def add_italics(text):
+    """Escape the text, then turn *words* into italics (used for film titles)."""
+    return Markup(re.sub(r"\*([^*\n]+)\*", r"<em>\1</em>", str(escape(text))))
+
+
 def add_links(text):
-    """Turn [words](https://address) into a link. Everything else is escaped,
-    so nothing typed in a review can break the page."""
+    """Turn [words](https://address) into a link and *words* into italics.
+    Everything else is escaped, so nothing typed in a review can break the page."""
     out, last = [], 0
     for m in re.finditer(r"\[([^\]]+)\]\((https?://[^\s)]+)\)", text):
-        out.append(escape(text[last:m.start()]))
-        out.append(Markup('<a href="{}">{}</a>').format(m.group(2), m.group(1)))
+        out.append(add_italics(text[last:m.start()]))
+        out.append(Markup('<a href="{}">{}</a>').format(m.group(2), add_italics(m.group(1))))
         last = m.end()
-    out.append(escape(text[last:]))
+    out.append(add_italics(text[last:]))
     return Markup("").join(out)
 
 
