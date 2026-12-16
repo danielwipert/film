@@ -20,7 +20,7 @@
 #   - Anything in [square brackets] is a placeholder; the build lists what's left.
 
 site:
-  hidden_preview: true          # true = keep search engines away. false on launch day.
+  hidden_preview: false         # true = keep search engines away. false = open to everyone (since Dec 16).
   countdown_at: 15              # lowest live rank. 15 = No. 20 down to No. 15 show. 1 = all films live.
   url: "https://film.danielwipert.com"
   year: 2026
