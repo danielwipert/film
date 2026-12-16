@@ -21,7 +21,7 @@
 
 site:
   hidden_preview: true          # true = keep search engines away. false on launch day.
-  countdown_at: 17              # lowest live rank. 17 = No. 20 down to No. 17 show. 1 = all films live.
+  countdown_at: 16              # lowest live rank. 16 = No. 20 down to No. 16 show. 1 = all films live.
   url: "https://film.danielwipert.com"
   year: 2026
   list_size: 20
@@ -353,10 +353,60 @@ films:
     distributor: "[Distributor]"
     trailer_url: "https://www.youtube.com/watch?v=UoAf0LNAn30"
     where_to_watch: [{"label": "Philo", "url": "https://www.themoviedb.org/movie/445466-idiots/watch?locale=US"}]
-    standfirst: "[One sentence on why this film made the list.]"
+    standfirst: "For about an hour, the golden age of improv comedy is back."
     pull_quote: ""
     essay: |
-      [Your essay or Letterboxd review goes here.]
+      ## The Comedy Desert
+
+      I've been interested for a long time in how comedies have changed since the early aughts. From 2003 to about 2009, we had what I think of as the improv golden age. Todd Phillips opened it with Old School and was still going with The Hangover. In between came the Judd Apatow run: Anchorman, The 40-Year-Old Virgin, Knocked Up, Superbad, Step Brothers. Those movies captured the creative comedic energy in Hollywood.
+
+      Then it faded, and we've been left in a desert for comedies of that level ever since. Idiots reminded me a little bit of that golden age. It even has a blood tie to it: two of its executive producers are Danny McBride and David Gordon Green, who made Pineapple Express in 2008.
+
+      ## A Long Drive Through a Sour Country
+
+      Idiots premiered at Sundance in January under a blunter title, The Shitheads. Writer-director Macon Blair had been trying to make it since at least 2017, when Luke Wilson and Tracy Morgan were set to star. By the time it got made, the leads were Dave Franco and O'Shea Jackson Jr., as two guys at rock bottom hired to drive a rich, troubled teenager (Mason Thames) to rehab.
+
+      I know Blair best as an actor, from Jeremy Saulnier's Blue Ruin and Green Room. But his first film as a director, I Don't Feel at Home in This World Anymore, won the Grand Jury Prize at Sundance in 2017, and he followed it with a remake of The Toxic Avenger starring Peter Dinklage, who turns up here too.
+
+      There's a cynical layer under all the stupidity, especially in the opening half hour. It's not fatalistic, but it does show how sour everything has become in this country. Two guys who can't hold down a job end up working for a shady transport company, and their cargo is a rich kid who set a homeless person on fire. He gets a ride to rehab.
+
+      That grounding pays off. Idiots is way over the top and the plot is obviously ridiculous, but because it starts in a world we recognize, the emotional stakes are almost believable. Franco's Mark and Jackson's Davis feel more lived-in than the characters in your typical goofy, raunchy comedy.
+
+      ## Neither One Will Shut Up
+
+      What brings that era back is the energy. Franco and Jackson go back and forth and talk right over each other, and it's quite clear that a lot of it wasn't scripted. Or if it was, they were given plenty of leeway in how they got to the words on the page.
+
+      It's strongest in the first hour or so, and especially in the hotel scene, their first big blowup. That's where the film really captures the kinetic energy of those improv comedies. Blair has said he mostly stuck to his script but left the actors room to add to it, and in that room he let the two of them keep going, each trying to one-up the other. By his count, the audience only catches a little over half of what they say.
+
+      It doesn't matter. The joke is that neither one will let the other have the last word. It helps that they were already friends. Franco is the one who suggested Jackson for the part, and you can tell.
+
+      ## The Kid and Sally Draper
+
+      The interplay between the two of them and Mason Thames is fantastic, and Thames has one of the most difficult parts in the film. I picked him out from The Black Phone and Black Phone 2, and he's fantastic in both, especially the second, which I think is pretty underrated. He also played Hiccup in last year's live-action How to Train Your Dragon.
+
+      Sheridan is about as far from those sweet kids as you can get. He's kind of a dirtbag, and yet we don't necessarily hate him. There's an allure to him. Thames is walking a very, very fine line between being charming and being, basically, a nihilistic sociopath, and he carries it incredibly well.
+
+      I also want to call out Kiernan Shipka, who grew up on screen as Sally Draper, the young daughter on Mad Men. Here she plays Irina, a stripper who shows up at the hotel, and she reminded me a ton of those mid-aughts comedies. She is so over the top, so eccentric and zany, that it feels novel. Nothing about it is rote. It doesn't even feel like she's playing a character. It feels like she's just having a lot of fun. It doesn't last. Sheridan turns violent, and the night goes dark fast.
+
+      ## All Setup, No Punch
+
+      After that first hour, it does start to drag a little. The story just isn't strong enough to carry it. There's a great setup here, but the film never lands the punch. If it had, Idiots would be a lot higher on this list.
+
+      I can point to where it goes off the rails: the kidnapping (spoilers ahead). Sheridan, who has an online following, posts that he's been abducted and offers $5 million to anyone who rescues him. Three armed crackpots led by Dinklage's Koko answer the call. When they find out he was lying, they kidnap him for real. That's when the movie starts to lose me.
+
+      One critic said the movie "takes a massive nosedive" when Koko's crew shows up, and I mostly agree. It doesn't tank the whole film, but it really takes the wind out of its sails. The chemistry with the crime crew just isn't good. They're dumb and sophomoric, but so are Mark and Davis. The difference is that Franco and Jackson make dumb funny, and this crew doesn't.
+
+      It also undoes the film's best trick. The opening gets you to believe in these two guys. Then a crew of cartoons takes over the movie, and there's nobody left to care about.
+
+      ## Water in the Desert
+
+      I'd recommend Idiots to anybody who was really into Old School, Wedding Crashers, or Knocked Up. The closest analog is probably Role Models, from 2008: two screw-ups get stuck looking after kids they have no business being in charge of. Idiots is the same idea, only much more cynical.
+
+      There have been a few oases in the desert lately. Bottoms and No Hard Feelings both came out in 2023, and Friendship, in 2025, paired Tim Robinson with Paul Rudd, one of the stars of Role Models. Idiots belongs in that company.
+
+      It drags, and it never lands the punch. But for about an hour, it has the energy of those movies, and in a desert, that counts for a lot.
+
+      Current Rating: 73/100
 
   - rank: 15
     slug: insidious-out-of-the-further
