@@ -34,3 +34,4 @@
 | 2026-12-07 | Stills "pop": local contrast (clarity 0.012), brighter midtones (gamma 0.85) and light sharpening before the dots | Stills were still hard to see; Dan picked the middle of three levels | halftone.py `RECIPE` |
 | 2026-12-07 | Sharpening turned off (90 → 0); clarity and midtone lift kept | Stills felt too intense; sharpening caused the crunchy edges | halftone.py `RECIPE` |
 | 2026-12-16 | Review style guide added; main rule is no run-on sentences | Dan noticed a lot of run-ons while copy editing | STYLE_GUIDE.md, CLAUDE.md |
+| 2026-12-16 | Reviews can include links, written as [words](https://address); underlined in the film's ink | Dan wants quoted critics named and linked | build.py `add_links`, site.css |

@@ -19,6 +19,7 @@ from pathlib import Path
 
 import yaml
 from jinja2 import Environment, FileSystemLoader, select_autoescape
+from markupsafe import Markup, escape
 
 from halftone import make_halftones
 from sharecard import make_film_card, make_home_card
@@ -103,6 +104,18 @@ def smart_quotes(text):
     return text.replace("'", "’")
 
 
+def add_links(text):
+    """Turn [words](https://address) into a link. Everything else is escaped,
+    so nothing typed in a review can break the page."""
+    out, last = [], 0
+    for m in re.finditer(r"\[([^\]]+)\]\((https?://[^\s)]+)\)", text):
+        out.append(escape(text[last:m.start()]))
+        out.append(Markup('<a href="{}">{}</a>').format(m.group(2), m.group(1)))
+        last = m.end()
+    out.append(escape(text[last:]))
+    return Markup("").join(out)
+
+
 TEXT_FIELDS = ["title", "essay", "standfirst", "pull_quote"]
 
 
@@ -121,7 +134,7 @@ def essay_blocks(essay):
             blocks.append({"kind": "heading", "text": para[3:]})
         else:
             text_count += 1
-            blocks.append({"kind": "text", "text": para, "n": text_count})
+            blocks.append({"kind": "text", "text": add_links(para), "n": text_count})
     return blocks
 
 

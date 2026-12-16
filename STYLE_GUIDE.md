@@ -41,6 +41,7 @@ Read it out loud. If you need a breath in the middle, split it there.
 - Use last names after the first mention (Abrams, not Austin).
 - Put a spoiler warning before the spoiler.
 - Write times as 12:30 p.m.
+- Name and link any critic you quote: `[The Cosmic Circus](https://...)`.
 - Check directors, stars, years, and box office before publishing.
 
 ## Copy edit checklist
