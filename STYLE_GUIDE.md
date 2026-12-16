@@ -1,0 +1,52 @@
+# Review style guide
+
+For every review on this site, whether Dan writes it or Claude drafts it.
+
+## 1. No run-on sentences
+
+This is the main rule. Keep one idea to a sentence.
+
+- **Length:** aim for 25 words or fewer. Over 30, split it.
+- **"And", "but", "so":** if a full sentence sits on each side, use a period. Short pairs are fine ("It drags, and it never lands the punch.").
+- **Asides:** one per sentence. Move the second one into its own sentence, or cut it.
+- **Colons and semicolons:** one per sentence, and not followed by another long clause.
+- **Credits:** two films at most in one sentence. Don't stack director, stars, and year for each.
+- **Mix it up:** follow a long sentence with a short one. Don't chop everything to the same length.
+
+### Examples (from Dan's own edits)
+
+| Run-on | Better |
+| --- | --- |
+| ...it set off a bidding war before a single frame was shot, and the Academy at least partly agreed with me... | ...it set off a bidding war before a single frame was shot. The Academy at least partly agreed with me... |
+| ...it's also the movie with the boiled bunny, and its ending was reshot to turn Glenn Close into a slasher villain. | ...it's also the movie with a boiled bunny. Its ending was reshot to turn Glenn Close into a slasher villain. |
+| ...our protagonist just ends up turning into one of the monsters, and by then he has come across as such an idiot... | ...our protagonist just ends up turning into one of the monsters. By then, he has come across as such an idiot... |
+
+### Quick test
+
+Read it out loud. If you need a breath in the middle, split it there.
+
+## 2. Keep Dan's voice
+
+- Splitting a sentence should not change the words more than it has to.
+- Keep his opinions, jokes, and swearing as written.
+- Don't make it sound formal.
+
+## 3. Cut repetition
+
+- Make each point once.
+- Watch for repeated phrases close together ("a lot", "really", "reminded me of").
+
+## 4. Small conventions
+
+- Use last names after the first mention (Abrams, not Austin).
+- Put a spoiler warning before the spoiler.
+- Write times as 12:30 p.m.
+- Check directors, stars, years, and box office before publishing.
+
+## Copy edit checklist
+
+1. Split every run-on.
+2. Fix spelling and grammar.
+3. Cut repetition.
+4. Check the facts.
+5. List every change for Dan, and publish only after his OK.

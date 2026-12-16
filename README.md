@@ -73,6 +73,10 @@ python -m http.server 8000 --directory _test_site
 4. In Cloudflare DNS for danielwipert.com, add a **CNAME** record: name `film`, target `danielwipert.github.io`, proxy **off** (gray cloud).
 5. Back in GitHub Pages, tick **Enforce HTTPS** once it lets you.
 
+## Writing reviews
+
+Follow [STYLE_GUIDE.md](STYLE_GUIDE.md). The main rule: no run-on sentences.
+
 ## Pulling in your Letterboxd reviews
 
 1. On letterboxd.com: your name → **Settings** → **Import & Export** → **Export your data**. A zip downloads.
