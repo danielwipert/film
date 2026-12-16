@@ -12,7 +12,7 @@
 <div style="--ink: {{ film.ink.ink }}; --tint: {{ film.ink.tint }}; --deep: {{ film.ink.deep }}">
 
   <section class="cover ht-deep">
-    {% if film.cover_img %}<img class="cover-img" src="{{ root }}{{ film.cover_img }}" alt="" width="1600" height="1000">{% endif %}
+    {% if film.cover_img %}<img class="cover-img{% if film.still_top %} cover-top{% endif %}" src="{{ root }}{{ film.cover_img }}" alt="" width="1600" height="1000">{% endif %}
     <nav class="topbar">
       <a href="{{ root }}" class="stripe bowlby">TOP {{ total }} FILMS</a>
       <span class="label tint">No. {{ film.rank }} OF {{ total }}</span>

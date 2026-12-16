@@ -341,6 +341,7 @@ films:
     letterboxd_url: "https://letterboxd.com/daniel_wipert/film/idiots-2026/"
     backdrop: 1
     still: "img/stills/idiots-2026.jpg"
+    still_top: true
     tmdb_id: 445466
     director: "Macon Blair"
     country: "USA"

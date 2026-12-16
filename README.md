@@ -64,6 +64,7 @@ python -m http.server 8000 --directory _test_site
 2. In `films.yaml`, add to that film: `still: "img/stills/clayface.jpg"`
 3. The site turns it into a halftone print in the film's ink automatically.
    If the faces get cropped, add `still_focus_y: 0.2` (0 = keep the top, 1 = keep the bottom).
+   If faces near the top are still cut off or hidden by the black bar, add `still_top: true`.
 
 ## One-time GitHub setup
 

@@ -150,6 +150,9 @@ img { display: block; max-width: 100%; }
 
 /* ---------- Film page ---------- */
 .cover { position: relative; height: clamp(560px, 62vw, 820px); color: #fff; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden; }
+.ht img.keep-top { object-position: center top; }
+/* still_top: true in films.yaml: start the picture below the black bar and keep its top edge, so faces near the top show */
+.cover-img.cover-top { top: 52px; height: calc(100% - 52px); object-position: center top; }
 .topbar { position: relative; z-index: 1; background: #000; display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 14px 20px; }
 .topbar .bowlby { font-size: 24px; line-height: 1; }
 .cover-text { position: relative; z-index: 1; padding: 0 clamp(16px, 3vw, 40px) clamp(20px, 3vw, 40px); font-family: var(--anton); text-transform: uppercase; line-height: 0.92; letter-spacing: 0.01em; }

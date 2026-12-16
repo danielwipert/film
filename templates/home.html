@@ -9,7 +9,7 @@
   {% else %}
   <a class="tile" href="{{ f.url }}" style="{{ inkstyle(f) }}">
     <div class="tile-strip"><span class="tile-rank">No. {{ f.rank }}</span><span>{% if not is_placeholder(f.director) %}Dir. {{ f.director }}{% endif %}</span></div>
-    <div class="tile-still ht">{% if f.tile_img %}<img src="{{ f.tile_img }}" alt="" width="900" height="600" loading="lazy">{% endif %}</div>
+    <div class="tile-still ht">{% if f.tile_img %}<img{% if f.still_top %} class="keep-top"{% endif %} src="{{ f.tile_img }}" alt="" width="900" height="600" loading="lazy">{% endif %}</div>
     <div class="tile-text">
       <span class="tile-title">{{ f.title }}</span>
       <span class="mono small">{{ f.fact_line }}</span>
@@ -75,7 +75,7 @@
         </div>
         {% else %}
         <a class="solo" href="{{ f.url }}" style="{{ inkstyle(f) }}; --grow: {{ f.grow }}">
-          <div class="solo-still ht">{% if f.tile_img %}<img src="{{ f.tile_img }}" alt="" width="900" height="600" loading="lazy">{% endif %}</div>
+          <div class="solo-still ht">{% if f.tile_img %}<img{% if f.still_top %} class="keep-top"{% endif %} src="{{ f.tile_img }}" alt="" width="900" height="600" loading="lazy">{% endif %}</div>
           <div class="solo-text">
             <span class="solo-rank">No. {{ f.rank }}</span>
             <span class="solo-title">{{ f.title }}</span>

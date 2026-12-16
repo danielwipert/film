@@ -35,3 +35,4 @@
 | 2026-12-07 | Sharpening turned off (90 → 0); clarity and midtone lift kept | Stills felt too intense; sharpening caused the crunchy edges | halftone.py `RECIPE` |
 | 2026-12-16 | Review style guide added; main rule is no run-on sentences | Dan noticed a lot of run-ons while copy editing | STYLE_GUIDE.md, CLAUDE.md |
 | 2026-12-16 | Reviews can include links, written as [words](https://address); underlined in the film's ink | Dan wants quoted critics named and linked | build.py `add_links`, site.css |
+| 2026-12-16 | `still_top: true` per film: the cover starts below the black bar and both crops keep the top edge; used for Idiots | The bar and the crop were hiding the faces | films.yaml, film.html, home.html, site.css |
