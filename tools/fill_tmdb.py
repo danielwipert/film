@@ -261,7 +261,10 @@ def run(tmdb, films_path, force, download=True, stills_only=False):
             note += f"  ← CHECK: year in films.yaml is {year}"
 
         shots = backdrops(d)
-        if (not still or force or stills_only) and shots:
+        own_still = still and f"img/stills/{slug}.jpg" not in still   # a still you made yourself: never replace it
+        if own_still:
+            note += ", keeping your own still"
+        elif (not still or force or stills_only) and shots:
             if pick and pick.isdigit():
                 n = int(pick)                 # you chose this one: keep it
             else:

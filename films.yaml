@@ -416,8 +416,8 @@ films:
     title: "Insidious: Out of the Further"
     year: 2026
     letterboxd_url: "https://letterboxd.com/daniel_wipert/film/insidious-out-of-the-further/"
-    backdrop: 3
-    still: "img/stills/insidious-out-of-the-further.jpg"
+    backdrop: 7
+    still: "img/stills/insidious-pillow-fort.jpg"   # TMDB still 7, cropped so the face clears the title
     tmdb_id: 1291595
     director: "Jacob Chase"
     country: "USA"
