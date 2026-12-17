@@ -430,7 +430,7 @@ films:
     distributor: "[Distributor]"
     trailer_url: "https://www.youtube.com/watch?v=gXjurDkYnEM"
     where_to_watch: [{"label": "Netflix", "url": "https://www.themoviedb.org/movie/1291595-insidious-out-of-the-further/watch?locale=US"}]
-    standfirst: "The punk rock is gone, but the nightmares still burn."
+    standfirst: "The punk rock is gone, but the nightmare still lingers."
     pull_quote: ""
     essay: |
       ## Shot for Next to Nothing
