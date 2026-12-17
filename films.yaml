@@ -21,7 +21,7 @@
 
 site:
   hidden_preview: false         # true = keep search engines away. false = open to everyone (since Dec 16).
-  countdown_at: 14              # lowest live rank. 14 = No. 20 down to No. 14 show. 1 = all films live.
+  countdown_at: 13              # lowest live rank. 13 = No. 20 down to No. 13 show. 1 = all films live.
   url: "https://film.danielwipert.com"
   year: 2026
   list_size: 20
@@ -596,64 +596,74 @@ films:
     distributor: "[Distributor]"
     trailer_url: "https://www.youtube.com/watch?v=gMC8kkwbIQQ"
     where_to_watch: [{"label": "Netflix", "url": "https://www.themoviedb.org/movie/1339713-obsession/watch?locale=US"}]
-    standfirst: "[One sentence on why this film made the list.]"
+    standfirst: "It cost $750,000 and looks like $40 million. My wish would have been more script revisions."
     pull_quote: ""
     essay: |
-      ## What Works
+      ## Half a Halloween
 
-      This one comes with a lot of buzz. I think that works a lot in its favor. I think the overall setup is solid. Inde Navarrette is fantastic, and this is a breakout role.
+      John Carpenter made *Halloween* (1978) for about $325,000. It grossed $70 million. It became the model for what an independent horror film could do. In today's money, that budget comes to roughly $1.6 million. Curry Barker made *Obsession* (2025) for about half of that.
 
-      Curry Barker probably has a lot of talent, but he is quite young and inexperienced. Despite that, the film definitely pops visually, and it sounds fantastic.
+      His $750,000 movie went on to gross about $525 million worldwide. That's $700 in ticket sales for every dollar of the budget. *Halloween*, one of the great success stories in the business, made a little over $200. Before inflation, no film made for under $1 million has ever grossed more than *Obsession*. The old record belonged to *Enter the Dragon* (1973).
 
-      ## What Doesn’t Work
+      Gross isn't profit, of course. Theaters keep their share, and Focus Features paid around $15 million just to buy the film out of the Toronto festival. It's still staggering. We've heard plenty this year about Gen Z and the new wave of horror. The money has been left out of that conversation, and to me it's the headline.
 
-      Well, a lot. I think while the premise is solid, the script takes it nowhere. This is a one-note film. It is a Twilight Zone episode extended to a feature film. That just doesn't work. The lead role is very poorly written. The overall vibe works, but the film is so derivative.
+      ## It Doesn't Look Cheap
 
-      I was told this was an exciting new voice in horror. Barker's directorial voice may be loud and confident, but exciting it is not. I am not seeing much here besides warmed-up leftovers from David Robert Mitchell, Ari Aster, and the Philippou Bros.
+      Shooting a feature for $750,000 today is literally insane. Most horror films at that price don't try to hide it. *The Blair Witch Project* (1999) and *Paranormal Activity* (2007) looked cheap on purpose, because the home-video look was part of the scare.
 
-      ## Concept
+      *Obsession* goes the other way. This thing looks like a $20 to $40 million major studio horror film. The images pop, and the sound design is fantastic.
 
-      I suppose it's kind of clever? I mean, not really, but we have not seen such a meat-and-potatoes take on the Monkey's Paw in a while. I think the connection between infatuation, desire, and obsession is interesting at the very least.
+      The trick was planning. Barker had 20 days to shoot, the same as Carpenter had on *Halloween*, plus a few days of reshoots. So he mapped out every shot in advance on Cinetracer, a cinematography simulator sold on Steam. "It's the only way this movie got made, period," he [told TheWrap](https://www.thewrap.com/industry-news/awards/obsession-curry-barker-cover-story-interview-2026/).
 
-      But again, the concept here was not fleshed out enough to support a feature film. The script needed a dozen rewrites and other writers to help punch it up. There is no story here whatsoever besides the setup.
+      The nighttime porch scene shows what that planning bought. The street was a ["black void,"](https://theasc.com/article/obsession-cinematography-clemons/) in the words of cinematographer Taylor Clemons. He had to bring in the light himself, including one big lamp tucked between the trees. Low-budget horror often uses the dark to hide what it can't afford. This movie lights the dark, and you can't stop searching it. Barker also keeps the camera very still. At one point, it stays on one actor's face for [an entire minute](https://novastreamnetwork.com/interviews/curry-barker-talks-his-insane-new-horror-flick-obsession/). That takes nerve, which doesn't cost a dime.
 
-      ## Writing and Narrative Structure
+      Barker wrote it, directed it, and edited it. He was 26 when it opened. That's an unbelievable, amazing achievement.
 
-      Not great. Very bad dialogue. The story drops off dramatically after the first act. It stops being interesting right when it should be taking off. Almost zero thrills.
+      ## The Farm System
 
-      ## Direction
+      As monumental as that is, it's the system that excites me more than the player. Barker came up making sketch comedy on YouTube, and he isn't alone. YouTube has become Hollywood's farm system. It works like minor league baseball, where you have to perform before you get called up to The Show.
 
-      You know, pretty fucking good for a debut film. I won't grade on a curve due to Barker's age. This is well directed. Nothing stood out to me as outstanding in that direction, but the opposite is also true.
+      Hollywood has had farm systems before. In the 1960s and '70s, it was Roger Corman, who gave Francis Ford Coppola and Martin Scorsese early work on his low-budget films. Later, it was music videos, which gave us David Fincher and Michael Bay. But somebody in an office still had to pick those guys. On YouTube, the audience does the scouting. By the time the studio calls, the fans are already there.
 
-      ## Technical Craft
+      Just look at who has come through it. Danny and Michael Philippou made some of the most ridiculous, raunchy videos on the internet. When they moved into film, the [Rolling Stone](https://www.rollingstone.com/music/music-news/talk-to-me-danny-michael-philippou-horror-movie-a24-youtube-rackaracka-1234793936/) headline was about selling porn star bathwater. Then they made *Talk to Me* (2022) and *Bring Her Back* (2025), two of my favorite horror films of the last decade. They have completely blown me away.
 
-      The film really rides on this. The sound design and soundtrack are great. The overall look is wonderful. The shots are a little flaccid. Production design is quite good but also pretty rote for this type of horror film; The Ring (2002) this is not.
+      Kane Parsons started posting his *Backrooms* videos in 2022. This year he turned them into a $400 million movie, the biggest A24 has ever had. It was a huge moment in filmmaking, and it does not exist without YouTube.
 
-      ## Performances
+      ## Be Careful What You Wish For
 
-      Kinda all over the place. The lead is so poorly written that I don't think Michael Johnston could really do much with it. Inde Navarrette is insane and so good. True breakout role and moment for her. The side characters are mostly moot points.
+      So the story around *Obsession* is incredible. The story inside it is a bit thinner.
 
-      ## Final Take
+      Bear (Michael Johnston) works at a music store and can't tell his friend Nikki (Inde Navarrette) how he feels. He buys a novelty toy called the One Wish Willow and wishes she would love him more than anyone in the world. He gets exactly what he asked for.
 
-      I found this film to be quite disappointing. I knew it within the first ten minutes. The dead cat was just in such poor taste and so manipulative that I could tell the film was not going to come even close to the hype.
+      It's "The Monkey's Paw," and the movie doesn't do much beyond the conceit. Everything is set up in the first 10 minutes, and then the game never changes. My first reaction was that it's a *Twilight Zone* episode stretched to feature length. Odie Henderson of [The Boston Globe](https://www.bostonglobe.com/2026/05/14/arts/obsession-curry-barker/) had a similar one. He said it "plays like an overlong, 108-minute riff."
 
-      The major problem is that the script is very poor. The concept is rote, but I think Barker has a good spin on it. The issue is that he takes the basic setup absolutely nowhere. The film has zero subtext. It is just "be careful what you wish for." That's it.
+      What holds it together is Navarrette, who is off the charts fucking good. She has to play a woman and the spell that has taken her over, sometimes in the same scene. It's a true breakout role.
 
-      The film is also incredibly derivative of other recent horror films. Barker is heavily borrowing from the last decade of horror: Ari Aster, David R. Mitchell, and the Philippou Bros. There is nothing wrong with inspiration, but you need to take it somewhere; you need to evolve it into your own voice. That did not happen here.
+      ## Cardboard and Pixie Dust
 
-      Curry Barker may have talent, but this film does more to obscure it than illuminate it. It is a souped-up, trashy Blumhouse movie with zero irony and camp. Despite this, the film is hilarious. I laughed as much during this as Devil Wears Prada 2. Unintended Camp.
+      She's that good in spite of the writing (spoilers ahead). Back in 2007, the critic Nathan Rabin [coined the term](https://www.salon.com/2014/07/15/im_sorry_for_coining_the_phrase_manic_pixie_dream_girl/) "manic pixie dream girl" for the quirky heroine who exists only to fix a sad young man. *Obsession* makes that trope literal. Nikki is under a spell, so she has no agency at all. We barely meet her before she's gone.
 
-      I made a bold claim in my Lee Cronin’s The Mummy review from this year. The horror genre is in a creative gully. I am standing by that. No horror film I have seen this year has been amazing. Most of them have been complete trash. Passenger ain't gonna break the losing streak, but I have high hopes for Backrooms.
+      Bear is worse. He's a cardboard cutout: nerdy, passive, and incelly. I can't tell if he's supposed to be an anti-hero or somebody we root for. I was on the shy side growing up, and I certainly pined after girls that way. This is a gross simplification of that kid. Human beings are not that simple. I don't put it on Johnston, because there isn't much on the page for him to play.
 
-      That being said, I think we have officially reached the end of the Elevated Horror era. It is about time. The horror genre has been riding the coattails of the Elevated Horror movement for at least the last 5 years. Coasting. We need new voices in horror to make new types of horror films. This is not it. This is copypasta filmmaking.
+      The most real person in the movie is their co-worker Sarah (Megan Lawless). Her emotions are dynamic and layered. Naturally, she's the one who gets her head smashed in with a brick.
 
-      Current Rating: 52/100
+      ## A Villain Who Doesn't Exist
 
-      ## Second viewing
+      *Obsession* has been praised as a sharp film about consent. Virginie Sélavy of [Sight and Sound](https://www.bfi.org.uk/sight-and-sound/reviews/obsession-curry-barker-plays-twisted-ideas-manosphere-violent-make-wish-horror) wrote that it "muddies the boundaries between victim and wrongdoer." I saw the opposite. To me, it's less an exploration of consent than a polemic.
 
-      I liked this a lot more on 2nd watch. It still feels stilted in many places, and I think the script is very undercooked. But it is a very effective film.
+      To be fair, a wish that erases somebody's will is about as black and white as it gets. There's no gray area in what Bear does to Nikki. But that's my problem with the setup. Real desire is messy. People send mixed signals, and they're mysteries to themselves as much as to each other. The movie skips all of that and turns a crush into a demand for total control. Unless you're a malignant narcissist, that's almost never how it goes.
 
-      Current Rating: 71/100
+      *Get Out* (2017) makes a fear literal too, but Jordan Peele builds his out of ordinary behavior. The people at that garden party sound like people you've met. Bear is a straw man. No guy in the audience is going to look at him and see himself, so everyday sexism avoids interrogation here. The caricature ends up blunting the critique.
+
+      ## Somebody Else's Movie
+
+      The first time I saw *Obsession*, I gave it a 52. I have no problem going against the group. But people in their 20s loved this film, and they loved it with real passion. Viewers from 18 to 34 bought 75% of the tickets in the first two weekends. So I went back with a more empathetic lens, to see what they were seeing.
+
+      Literary critics call this reception theory. A work doesn't carry one fixed meaning. Each audience brings its own "horizon of expectations," shaped by its age, its era, and everything it has already seen. I came of age in the 1990s. Some of this film's power may be lost on me, and that's okay.
+
+      I still think the script is undercooked. But on a second watch, the movie worked on me far more than it had before. It's a very effective film. And somewhere out there, a kid with a camera and a YouTube channel just watched $750,000 turn into half a billion. I can't wait to see what that kid makes.
+
+      Current Rating: 74/100
 
   - rank: 12
     slug: project-hail-mary
