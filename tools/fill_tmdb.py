@@ -302,7 +302,7 @@ def candidates(tmdb, films_path, slugs, out_dir, count=16):
         folder = out_dir / slug
         folder.mkdir(parents=True, exist_ok=True)
         for n, path in enumerate(shots[:count], start=1):
-            r = tmdb.session.get("https://image.tmdb.org/t/p/w780" + path, timeout=60)
+            r = tmdb.session.get("https://image.tmdb.org/t/p/original" + path, timeout=60)
             if r.ok:
                 (folder / f"{n}.jpg").write_bytes(r.content)
         print(f"  {slug}: saved {min(count, len(shots))} of {len(shots)} stills")
