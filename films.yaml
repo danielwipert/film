@@ -21,7 +21,7 @@
 
 site:
   hidden_preview: false         # true = keep search engines away. false = open to everyone (since Dec 16).
-  countdown_at: 15              # lowest live rank. 15 = No. 20 down to No. 15 show. 1 = all films live.
+  countdown_at: 14              # lowest live rank. 14 = No. 20 down to No. 14 show. 1 = all films live.
   url: "https://film.danielwipert.com"
   year: 2026
   list_size: 20
@@ -504,16 +504,78 @@ films:
     distributor: "[Distributor]"
     trailer_url: "https://www.youtube.com/watch?v=I1xZegSgN8w"
     where_to_watch: []
-    standfirst: "[One sentence on why this film made the list.]"
+    standfirst: "Boots Riley builds the wildest world of the year, then loses us in it."
     pull_quote: ""
     essay: |
-      This is definitely one of the more unique films I have ever seen. There is not really a good way to classify it. Boots creates his own poetic logic that works about half the time.
+      ## Where Do You Shelve This?
 
-      I will say that the editing and production design are incredible. The dialogue is also fantastic. The story is nearly impossible to follow. I am not even sure Boots knew what was happening in some scenes.
+      *I Love Boosters* (2026) is one of the more unique films I have ever seen. There's no easy or correct way to classify it. If I had to put it on a shelf, it would go under political satire. *Network* (1976) would be on one side and director Boots Riley's own *Sorry to Bother You* (2018) on the other.
 
-      It is a wild fucking ride, and it is a lot of fun. The politics are surprisingly titillating. I rarely see a socialist enjoy themselves this much. But the story is truly nonsensical.
+      Riley came to movies from music, as the frontman of the Oakland hip-hop group The Coup. He's also an avowed communist. The film takes its title from one of the group's songs, about people who shoplift clothes and resell them cheap. Here the boosters are Corvette (Keke Palmer), Sade (Naomi Ackie), and Mariah (Taylour Paige). Their target is a chain run by the fashion mogul Christie Smith (Demi Moore).
 
-      Current rating: 67/100
+      It's a great setup for a movie about trying to survive in America today. The cost of living vs. making some cash vs. finding a path to better your life: they all seem to be at odds with each other.
+
+      ## Seventeen Degrees
+
+      The inventiveness of the filmmaking here is jaw-dropping. Some of these sequences are the most interesting work I saw on a screen this year, hands down.
+
+      Take Christie's office. The whole room sits on a slant, so anyone who comes to see her has to fight the floor. That's no camera trick. Riley [tilted the actual set 17 degrees](https://deadline.com/2026/05/guillermo-del-toro-boots-riley-hand-made-effects-i-love-boosters-1236929669/). Then there's the police chase, shot on a miniature version of the Bay Area. It was like watching *Beetlejuice* (1988), only more intense and more over the top. Guillermo del Toro was impressed enough to go online and praise how much of it is handmade.
+
+      There's an old argument in film theory about what a camera is for. The critic André Bazin thought its gift was recording the world as it is. The formalists thought cinema got interesting when it bent the world into something else, like a crooked set that looks like the inside of a troubled mind. See *The Cabinet of Dr. Caligari* (1920).
+
+      Riley is a formalist to the bone. He doesn't use a camera like a camcorder. He's after reality as we experience it, which is messier and more impressionistic than what we see and hear. Christie's office doesn't show you what power looks like. It shows you how power feels.
+
+      ## A Socialist Having Fun
+
+      I rarely see a socialist enjoy themselves this much. A lot of socialist art, especially out of the Soviet Union, was rote, naturalistic, and deeply dishonest. It gave you a dour picture of poverty and told you what to think about it. The point was to promote the propaganda, not to investigate the oppression.
+
+      It didn't start out that way. In the 1920s, Soviet directors were some of the most daring in the world. Sergei Eisenstein built whole sequences out of montage, crashing one shot into the next until the collision made its own meaning. Then, in the 1930s, Stalin's government made socialist realism the official style. "Formalism" became something you got accused of.
+
+      Riley picks up the thread they cut. He isn't interested in just showing you poverty. He wants to poke at the actual experience of it, and he's playful about it. The politics end up being surprisingly titillating.
+
+      ## A Spoonful of Sugar
+
+      A satire doesn't work unless it's hilarious, and this one is gut-burstingly funny. That's its strongest point. One standout is LaKeith Stanfield as the Pinky Ring Guy. Spoiler ahead: he turns out to be a soul-sucking demon (yes, really). His sex scenes are explicit, and they go so far past ridiculous that I could not stop laughing.
+
+      Those laughs have a job to do. Riley is getting us to swallow some serious, even grim, criticism of economic oppression around the world. But the movie is so jovial, almost frivolous, that it goes right down. You barely notice the polemic at its core.
+
+      Riley isn't the first Marxist to figure this out. Bertolt Brecht built his career on political theater, and he still put pleasure first. Theater, he [wrote](https://en.wikipedia.org/wiki/A_Short_Organum_for_the_Theatre), "needs no other passport than fun, but this it has got to have."
+
+      ## Too Kaleidoscopic
+
+      For the first 30 to 45 minutes, I was right there with him. The dialogue is fantastic, and the editing is incredible. Then it becomes lost in excess. Riley throws too much at us, too often, and too intensely. The whole thing gets so kaleidoscopic that you can't follow a narrative thread through it. I'm not even sure Riley knew what was happening in some scenes.
+
+      I don't need realism. A movie can break from reality, as long as it builds a logic of its own to replace it. Riley has his own poetic logic, and it works about half the time. The other half, he's all over the place.
+
+      That ends up hurting the politics too. Maya Phillips of [The New York Times](https://www.nytimes.com/2026/05/21/movies/i-love-boosters-review.html) felt the wackiness came at the cost of "a more coherent and biting political message." I'm with her. Once you can't remotely follow the story, the critique goes dull.
+
+      ## Chess Pieces
+
+      None of this is on the cast. The performances are uniformly very good. Moore is having a real renaissance, with *The Substance* (2024) as the prime example. Will Poulter is strong here too.
+
+      Then there's Palmer, who is such a breath of fresh air. Riley drops us into an almost alien world. Early on, Corvette is our guide. She's the bridge between that world and ours, and Palmer is fantastic at it. But there are too many moving pieces for any one character to lock in and stay with us. By the end, we've lost her completely.
+
+      She isn't the only one. The plot is so chaotic that we can't keep up with anybody in it. Radheyan Simonpillai of [The Guardian](https://www.theguardian.com/film/2026/may/19/i-love-boosters-review-boots-riley) wrote that the characters "can feel frustratingly limited." I'd go further. There are no real characters here. They're chess pieces, pawns mostly, and they get moved around to make a point.
+
+      That's where the film slips back toward the old Soviet propaganda. Riley escapes it in his style, but not in his people. The message and the mechanics of the story outweigh anybody in it. It's the weakest part of the film, by far.
+
+      ## Marx Gets a Ray Gun
+
+      The best example is the ray gun (spoilers ahead). The boosters team up with Jianhu (Poppy Liu), a factory worker from China who stole a teleporter from her bosses. It turns out to have two extra settings. The "situational accelerator" takes any conflict and cranks it up. "Deconstruction" breaks a thing down into what went into it. Riley has [said](https://www.hammertonail.com/film-festivals/boots-siff26/) he wanted to put dialectical materialism into a machine. That's the Marxist idea that conflict is what drives history forward.
+
+      So it's a completely ridiculous gadget, grounded in political theory. That's clever, and it's cool. It still didn't land for me, and I'm exactly the nerd it was built for. I have a graduate degree in literature, and I spent it deep in Marxist theory and post-structuralism.
+
+      Here's my problem. Deconstruction isn't Marxist. It comes from Jacques Derrida, a post-structuralist who was living in a different universe from old-school Marx. What the gun really does is closer to undoing what Marx called commodity fetishism, the idea that a product hides the labor behind it. When the gun heals a cut on Jianhu's body, it's giving her back the work she put in. That's a great idea with the wrong name on it. I enjoyed the exploration, but I didn't see enough intellectual chops to take it to the next level.
+
+      ## A Wild Fucking Ride
+
+      The box office was rough. The film made about $10 million on a $20 million budget. I get it, because this is not an easy movie to sell, or even to describe.
+
+      You may notice that this ranks above several films I scored higher. That's on purpose. The score measures how well a movie works. The rank also rewards how much it dares. I gave [*Mother Mary*](https://film.danielwipert.com/film/19/) (2026) extra points for ambition too. Riley's is so bold that it gets a little more oomph.
+
+      The story is truly nonsensical. It's also a wild fucking ride, and a lot of fun. I'll take that over a tidy movie with nothing on its mind.
+
+      Current Rating: 67/100
 
   - rank: 13
     slug: obsession-2025
