@@ -48,6 +48,15 @@ Read it out loud. If you need a breath in the middle, split it there.
 - Name and link any critic you quote: `[The Cosmic Circus](https://...)`.
 - Check directors, stars, years, and box office before publishing.
 
+## 5. How a new review gets made
+
+Notes first, draft second. Dan's rule (Dec 18, 2026).
+
+1. **Interview.** Ask Dan questions one at a time and record his answers in a notes doc. Add background facts there too.
+2. **No draft yet.** Don't write review prose or pick sections while he is still talking, even if it's tempting.
+3. **Draft only when he says so.** Then organize the notes into about six headed sections of 2 to 4 paragraphs, building to the verdict.
+4. **Dan copy edits** in the draft doc, then Claude does the copy edit checklist below.
+
 ## Copy edit checklist
 
 1. Split every run-on.
