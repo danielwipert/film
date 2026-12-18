@@ -30,6 +30,7 @@ Read it out loud. If you need a breath in the middle, split it there.
 - Splitting a sentence should not change the words more than it has to.
 - Keep his opinions, jokes, and swearing as written.
 - Don't make it sound formal.
+- Baseball metaphors are part of Dan's style. Keep them, even when another review already uses one.
 
 ## 3. Cut repetition
 
