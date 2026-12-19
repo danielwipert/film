@@ -119,6 +119,15 @@ img { display: block; max-width: 100%; }
 .tile.sealed { background: #000; border: 2px dashed #fff; border-bottom: 8px solid var(--ink); }
 .tile-coming { flex: 1; min-height: clamp(200px, 28vw, 380px); display: flex; align-items: center; justify-content: center; text-align: center; font-family: var(--bowlby); font-size: clamp(24px, 4vw, 48px); line-height: 1; }
 
+/* On the Bubble: films just outside the top 20 */
+.bubble-row { display: flex; flex-direction: column; gap: 6px; padding-top: 8px; }
+.bubble-row .label { letter-spacing: 3px; }
+.bubble-tile { background: #fff; color: #000; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 16px; padding: 12px 14px; border-left: 10px solid var(--ink); }
+.bubble-badge { font-size: clamp(16px, 2vw, 22px); line-height: 1; color: var(--ink); }
+.bubble-title { font-family: var(--anton); font-size: clamp(22px, 3vw, 34px); line-height: 1; text-transform: uppercase; }
+.bubble-tile:hover .bubble-title { text-decoration: underline; text-decoration-thickness: 3px; }
+.listing.listing-bubble { flex: none; margin-top: 4px; padding-top: 10px; border-top: 2px dotted rgba(255,255,255,.4); }
+
 /* The top ten */
 .top-ten-head { text-align: center; padding: 26px 0 8px; }
 .top-ten-head h2 { margin: 0; font-size: clamp(40px, 7vw, 90px); line-height: 1; }
@@ -158,6 +167,7 @@ img { display: block; max-width: 100%; }
 .cover-text { position: relative; z-index: 1; padding: 0 clamp(16px, 3vw, 40px) clamp(20px, 3vw, 40px); font-family: var(--anton); text-transform: uppercase; line-height: 0.92; letter-spacing: 0.01em; }
 .cover-text p, .cover-text h1 { margin: 0; }
 .cover-rank { font-size: clamp(56px, 10vw, 150px); }
+.cover-rank.cover-bubble { font-size: clamp(40px, 6vw, 90px); }
 .cover-title { font-weight: 400; font-size: clamp(64px, 12vw, 170px); line-height: 0.92; }
 .cover-sub { font-family: var(--sans); font-weight: 500; text-transform: none; letter-spacing: 0; font-size: clamp(18px, 2.6vw, 30px); line-height: 1.3; margin-top: 16px !important; }
 

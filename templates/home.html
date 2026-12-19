@@ -52,6 +52,19 @@
       </div>
       {% endif %}
 
+      {% if bubble %}
+      <div class="bubble-row">
+        <p class="label center">ON THE BUBBLE · JUST OUTSIDE THE TOP {{ total }}</p>
+        {% for f in bubble %}
+        <a class="bubble-tile" href="{{ f.url }}" style="{{ inkstyle(f) }}">
+          <span class="bubble-badge bowlby">ON THE BUBBLE</span>
+          <span class="bubble-title">{{ f.title }}</span>
+          <span class="mono small">{{ f.fact_line }}</span>
+        </a>
+        {% endfor %}
+      </div>
+      {% endif %}
+
       {% for a, b in pairs %}
       <div class="double">
         <p class="label center">DOUBLE FEATURE · No. {{ a.rank }} &amp; No. {{ b.rank }}</p>
@@ -120,6 +133,13 @@
         </ol>
         {% endfor %}
       </div>
+      {% if bubble %}
+      <ul class="listing listing-bubble">
+        {% for f in bubble %}
+        <li style="{{ inkstyle(f) }}"><a href="{{ f.url }}"><span class="listing-rank">Bubble</span><span>{{ f.title }} ({{ f.year }})</span><span class="leader"></span><span class="mono small">{% if not is_placeholder(f.director) %}Dir. {{ f.director }}{% endif %}</span></a></li>
+        {% endfor %}
+      </ul>
+      {% endif %}
     </div>
   </section>
 

@@ -55,6 +55,15 @@ def ink_for(rank, list_size=20):
     return INKS[(list_size - rank) % len(INKS)]
 
 
+BUBBLE_LABEL = "On the Bubble"   # films ranked past the list size: just outside the top 20
+
+
+def is_bubble(film, list_size):
+    """True for a film ranked past the list (No. 21 and up). It stays on the
+    site with an "On the Bubble" badge instead of a number."""
+    return film["rank"] > list_size
+
+
 def is_placeholder(value):
     """True if a field is empty or still a [placeholder]."""
     return not value or (isinstance(value, str) and value.strip().startswith("["))
@@ -150,7 +159,10 @@ def add_extras(site, films):
         for field in TEXT_FIELDS:
             film[field] = smart_quotes(film.get(field))
         film["ink"] = ink_for(film["rank"], size)
-        film["url"] = f"film/{film['rank']}/"
+        film["bubble"] = is_bubble(film, size)
+        # Bubble films get an address by name, so it never changes if more films move.
+        film["url"] = f"film/bubble/{film['slug']}/" if film["bubble"] else f"film/{film['rank']}/"
+        film["label"] = BUBBLE_LABEL if film["bubble"] else f"No. {film['rank']}"
         film["blocks"] = essay_blocks(film["essay"])
         # The Cinematheque-style fact line: "USA 2026 · Dir. Name · 112 min. · English"
         parts = []
@@ -226,7 +238,7 @@ def make_share_cards(site, films):
     make_home_card(site, INKS, out_dir / "home.png", SHARE_CACHE)
     for film in films:
         still = STATIC / film["still"] if film.get("still") else None
-        name = f"film-{film['rank']}-{film['slug']}.png"
+        name = f"film-bubble-{film['slug']}.png" if film["bubble"] else f"film-{film['rank']}-{film['slug']}.png"
         make_film_card(film, site, still, out_dir / name, SHARE_CACHE)
         film["share_img"] = f"static/img/share/{name}"
 
@@ -246,7 +258,7 @@ def report_missing(films):
         if not essay_paras or any(p.startswith("[") for p in essay_paras):
             todo.append("essay")
         if todo:
-            print(f"  No. {film['rank']} {film['title']}: still needs {', '.join(todo)}")
+            print(f"  {'On the Bubble' if film['rank'] > 20 else 'No. ' + str(film['rank'])} {film['title']}: still needs {', '.join(todo)}")
 
 
 def build():
@@ -274,15 +286,18 @@ def build():
     listings = [slots[:10], slots[10:]]
     html = env.get_template("home.html").render(
         site=site, films=films, pairs=pairs, solos=solos, feature=feature,
-        listings=listings, total=site["list_size"], root="")
+        listings=listings, bubble=[f for f in films if f["bubble"]],
+        total=site["list_size"], root="")
     (OUTPUT / "index.html").write_text(html, encoding="utf-8")
 
     # One page per film, at _site/film/<rank>/index.html
+    # (bubble films at _site/film/bubble/<slug>/index.html).
     template = env.get_template("film.html")
     for film in films:
-        page_dir = OUTPUT / "film" / str(film["rank"])
+        page_dir = OUTPUT / film["url"]
         page_dir.mkdir(parents=True)
-        html = template.render(site=site, film=film, total=site["list_size"], root="../../")
+        root = "../" * film["url"].strip("/").count("/") + "../"
+        html = template.render(site=site, film=film, total=site["list_size"], root=root)
         (page_dir / "index.html").write_text(html, encoding="utf-8")
 
     # "Page not found" page. GitHub Pages shows it for any missing address,
@@ -301,7 +316,12 @@ def build():
         if len(films) == site["list_size"]:
             print("  All films are live.")
         else:
-            print(f"  Live: No. {films[0]['rank']} down to No. {films[-1]['rank']}. The rest show as Coming soon.")
+            ranked = [f for f in films if not f["bubble"]]
+            bubble = [f["title"] for f in films if f["bubble"]]
+            if bubble:
+                print(f"  On the Bubble: {', '.join(bubble)}")
+            if ranked:
+                print(f"  Live: No. {ranked[0]['rank']} down to No. {ranked[-1]['rank']}. The rest show as Coming soon.")
     else:
         print("  Nothing live yet: every film shows as Coming soon.")
     print("  Still to write:")

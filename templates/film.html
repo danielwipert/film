@@ -1,8 +1,8 @@
 {% extends "base.html" %}
-{% block title %}No. {{ film.rank }} {{ film.title }} · {{ site.title }}{% endblock %}
+{% block title %}{% if film.bubble %}On the Bubble: {{ film.title }}{% else %}No. {{ film.rank }} {{ film.title }}{% endif %} · {{ site.title }}{% endblock %}
 {% block head %}
-  <meta name="description" content="No. {{ film.rank }} of {{ site.author }}'s top {{ total }} films of {{ site.year }}: {{ film.title }}.">
-  <meta property="og:title" content="No. {{ film.rank }}: {{ film.title }} · {{ site.title }}">
+  <meta name="description" content="{% if film.bubble %}On the bubble, just outside {{ site.author }}'s top {{ total }} films of {{ site.year }}{% else %}No. {{ film.rank }} of {{ site.author }}'s top {{ total }} films of {{ site.year }}{% endif %}: {{ film.title }}.">
+  <meta property="og:title" content="{{ film.label }}: {{ film.title }} · {{ site.title }}">
   <meta property="og:url" content="{{ site.url }}/{{ film.url }}">
   <meta property="og:image" content="{{ site.url }}/{{ film.share_img }}">
   <meta name="twitter:image" content="{{ site.url }}/{{ film.share_img }}">
@@ -15,10 +15,10 @@
     {% if film.cover_img %}<img class="cover-img{% if film.still_top %} cover-top{% endif %}" src="{{ root }}{{ film.cover_img }}" alt="" width="1600" height="1000">{% endif %}
     <nav class="topbar">
       <a href="{{ root }}" class="stripe bowlby">TOP {{ total }} FILMS</a>
-      <span class="label tint">No. {{ film.rank }} OF {{ total }}</span>
+      <span class="label tint">{% if film.bubble %}ON THE BUBBLE{% else %}No. {{ film.rank }} OF {{ total }}{% endif %}</span>
     </nav>
     <div class="cover-text">
-      <p class="cover-rank">No. {{ film.rank }}</p>
+      <p class="cover-rank{% if film.bubble %} cover-bubble{% endif %}">{{ film.label }}</p>
       <h1 class="cover-title">{{ film.title }}</h1>
       <p class="cover-sub">{{ film.fact_line }}</p>
     </div>
@@ -71,7 +71,7 @@
     {% if film.next %}
     <a class="next-feature" href="{{ root }}{{ film.next.url }}" style="--ink: {{ film.next.ink.ink }}; --deep: {{ film.next.ink.deep }}">
       <span class="label boxed">NEXT FEATURE</span>
-      <span class="next-title">No. {{ film.next.rank }} {{ film.next.title }}</span>
+      <span class="next-title">{{ film.next.label }} {{ film.next.title }}</span>
       <span class="boxed">Read the program note →</span>
     </a>
     {% elif film.coming_next %}
@@ -86,9 +86,9 @@
   <p class="tmdb-note mono small">Film facts and stills from <a href="https://www.themoviedb.org/">TMDB</a>. This site uses the TMDB API but is not endorsed or certified by TMDB.</p>
 
   <nav class="bottombar" aria-label="Program">
-    {% if film.prev %}<a href="{{ root }}{{ film.prev.url }}">← No. {{ film.prev.rank }}</a>{% else %}<span></span>{% endif %}
+    {% if film.prev %}<a href="{{ root }}{{ film.prev.url }}">← {{ film.prev.label }}</a>{% else %}<span></span>{% endif %}
     <a href="{{ root }}">THE PROGRAM</a>
-    {% if film.next %}<a href="{{ root }}{{ film.next.url }}">No. {{ film.next.rank }} →</a>{% else %}<span></span>{% endif %}
+    {% if film.next %}<a href="{{ root }}{{ film.next.url }}">{{ film.next.label }} →</a>{% else %}<span></span>{% endif %}
   </nav>
 </div>
 {% endblock %}

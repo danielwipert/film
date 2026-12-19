@@ -26,7 +26,7 @@ from halftone import CELLS, RECIPE_VERSION, crop_to, halftone
 
 FONTS = Path(__file__).parent / "fonts"
 W, H = 1200, 630
-CARD_VERSION = "3"   # bump this when you change the drawing code, so old cards get redrawn
+CARD_VERSION = "4"   # bump this when you change the drawing code, so old cards get redrawn
 
 # The Sunset cascade behind the logo, back to front: Cobalt, Plum, Rose, Tomato, Mustard.
 CASCADE = ["#2F4E9C", "#7A3B6B", "#B84A62", "#C8452F", "#B8861F"]
@@ -148,7 +148,7 @@ def make_home_card(site, inks, out_path, cache_dir):
 def make_film_card(film, site, still_path, out_path, cache_dir):
     ink = film["ink"]
     still_bytes = hashlib.md5(still_path.read_bytes()).hexdigest() if still_path else None
-    key = ["film", CARD_VERSION, RECIPE_VERSION, film["rank"], film["title"], film["fact_line"],
+    key = ["film", CARD_VERSION, RECIPE_VERSION, film["rank"], film.get("label"), film["title"], film["fact_line"],
            ink, still_bytes, film.get("still_focus_y", 0.4), site["year"], site["list_size"]]
     if film.get("still_top"):
         key.append("still_top")
@@ -189,7 +189,7 @@ def make_film_card(film, site, still_path, out_path, cache_dir):
             top_gap = title_font.getbbox(line)[1]
             y -= line_h
             draw.text((left, y - top_gap), line, font=title_font, fill="#fff")
-        rank = f"NO. {film['rank']}"
+        rank = film.get("label", f"No. {film['rank']}").upper()
         y -= round(rank_font.size * 0.95)
         draw.text((left, y - rank_font.getbbox(rank)[1]), rank, font=rank_font, fill="#fff")
         return card

@@ -3,6 +3,7 @@
 # 2026: films are revealed as their full reviews are finished, like the songs site.
 # How the reveal works:
 #   - "countdown_at" is the lowest rank that's live. Every film from No. 20
+#     (and any film ranked past 20, shown "On the Bubble")
 #     down to that number gets its page. The rest show as "Coming soon"
 #     tiles, with no page and nothing hidden in the code.
 #   - To release the next film: fill it in below, then lower countdown_at by one.
@@ -21,7 +22,7 @@
 
 site:
   hidden_preview: false         # true = keep search engines away. false = open to everyone (since Dec 16).
-  countdown_at: 13              # lowest live rank. 13 = No. 20 down to No. 13 show. 1 = all films live.
+  countdown_at: 14              # lowest live rank. 14 = On the Bubble + No. 20 down to No. 14 show. 1 = all films live.
   url: "https://film.danielwipert.com"
   year: 2026
   list_size: 20
@@ -32,7 +33,7 @@ site:
 
 films:
 
-  - rank: 20
+  - rank: 21
     slug: clayface
     title: "Clayface"
     year: 2026
@@ -106,7 +107,7 @@ films:
 
       Current Rating: 73/100
 
-  - rank: 19
+  - rank: 20
     slug: mother-mary-2026
     title: "Mother Mary"
     year: 2026
@@ -170,11 +171,11 @@ films:
 
       This movie is for people who have had a long friendship go in and out of love, trust, and betrayal, until it's almost a kaleidoscope rather than a bond. And yet the gravity between the two of you never lets go. If you've ridden that perilous wave, you'll recognize something here.
 
-      *Clayface* (2026), one spot down at No. 20, is the smaller swing and the cleaner hit. *Mother Mary* points to the fences, swings as hard as it can, and sends the ball just to the wrong side of the foul pole. It doesn't count. But it was a big swing, and I watched it the whole way out.
+      *Clayface* (2026), one spot down and now on the bubble, is the smaller swing and the cleaner hit. *Mother Mary* points to the fences, swings as hard as it can, and sends the ball just to the wrong side of the foul pole. It doesn't count. But it was a big swing, and I watched it the whole way out.
 
       Current Rating: 68/100
 
-  - rank: 18
+  - rank: 19
     slug: the-housemaid-2025
     title: "The Housemaid"
     year: 2025
@@ -240,7 +241,7 @@ films:
 
       Current Rating: 72/100
 
-  - rank: 17
+  - rank: 18
     slug: resident-evil-2026
     title: "Resident Evil"
     year: 2026
@@ -334,7 +335,7 @@ films:
 
       Current Rating: 67/100
 
-  - rank: 16
+  - rank: 17
     slug: idiots-2026
     title: "Idiots"
     year: 2026
@@ -411,7 +412,7 @@ films:
 
       Current Rating: 73/100
 
-  - rank: 15
+  - rank: 16
     slug: insidious-out-of-the-further
     title: "Insidious: Out of the Further"
     year: 2026
@@ -455,7 +456,7 @@ films:
 
       ## Nobody Believes Your Mother
 
-      Horror has been hooked on trauma since the mid-2010s. The good ones, like *The Babadook* (2014), *It Follows* (2014), and *Raw* (2016), took something real in a person's life and turned it into a monster. *The Haunting of Hill House* did it as well as anybody. Eve comes out of that world herself, as one of the stars of its follow-up, *The Haunting of Bly Manor*. Then came the copycats. During and after COVID, trauma horror got rote and boring, a lot like what happened to [erotic thrillers](https://film.danielwipert.com/film/18/).
+      Horror has been hooked on trauma since the mid-2010s. The good ones, like *The Babadook* (2014), *It Follows* (2014), and *Raw* (2016), took something real in a person's life and turned it into a monster. *The Haunting of Hill House* did it as well as anybody. Eve comes out of that world herself, as one of the stars of its follow-up, *The Haunting of Bly Manor*. Then came the copycats. During and after COVID, trauma horror got rote and boring, a lot like what happened to [erotic thrillers](https://film.danielwipert.com/film/19/).
 
       This movie gets it right (spoilers ahead). Gemma's mother looks like a woman losing her mind, but she isn't. She's seeing another world, and it's every bit as terrible as she says. Nobody believes her. That makes her a Cassandra, the prophet from Greek myth who was cursed to tell the truth and never be believed. The trauma comes from the haunting, not from mental illness.
 
@@ -485,7 +486,7 @@ films:
 
       Current Rating: 73/100
 
-  - rank: 14
+  - rank: 15
     slug: i-love-boosters
     title: "I Love Boosters"
     year: 2026
@@ -571,13 +572,13 @@ films:
 
       The box office was rough. The film made about $10 million on a $20 million budget. I get it, because this is not an easy movie to sell, or even to describe.
 
-      You may notice that this ranks above several films I scored higher. That's on purpose. The score measures how well a movie works. The rank also rewards how much it dares. I gave [*Mother Mary*](https://film.danielwipert.com/film/19/) (2026) extra points for ambition too. Riley's is so bold that it gets a little more oomph.
+      You may notice that this ranks above several films I scored higher. That's on purpose. The score measures how well a movie works. The rank also rewards how much it dares. I gave [*Mother Mary*](https://film.danielwipert.com/film/20/) (2026) extra points for ambition too. Riley's is so bold that it gets a little more oomph.
 
       The story is truly nonsensical. It's also a wild fucking ride, and a lot of fun. I'll take that over a tidy movie with nothing on its mind.
 
       Current Rating: 67/100
 
-  - rank: 13
+  - rank: 14
     slug: obsession-2025
     title: "Obsession"
     year: 2025
@@ -664,6 +665,17 @@ films:
       I still think the script is undercooked. But on a second watch, the movie worked on me far more than it had before. It's a very effective film. And somewhere out there, a kid with a camera and a YouTube channel just watched $750,000 turn into half a billion. I can't wait to see what that kid makes.
 
       Current Rating: 74/100
+
+  - rank: 13
+    slug: i-play-rocky
+    title: "I Play Rocky"
+    year: 2026
+    letterboxd_url: "https://letterboxd.com/daniel_wipert/film/i-play-rocky/"
+    director: "Peter Farrelly"
+    standfirst: "[One sentence on why this film made the list.]"
+    pull_quote: ""
+    essay: |
+      [Draft waiting for Dan's copy edit: https://claude.ai/artifact/7taHihJR2PEfnszwymvrvq]
 
   - rank: 12
     slug: project-hail-mary
