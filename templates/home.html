@@ -8,7 +8,7 @@
   </div>
   {% else %}
   <a class="tile" href="{{ f.url }}" style="{{ inkstyle(f) }}">
-    <div class="tile-strip"><span class="tile-rank">No. {{ f.rank }}</span><span>{% if not is_placeholder(f.director) %}Dir. {{ f.director }}{% endif %}</span></div>
+    <div class="tile-strip"><span class="tile-rank">{{ f.label }}</span><span>{% if not is_placeholder(f.director) %}Dir. {{ f.director }}{% endif %}</span></div>
     <div class="tile-still ht">{% if f.tile_img %}<img{% if f.still_top %} class="keep-top"{% endif %} src="{{ f.tile_img }}" alt="" width="900" height="600" loading="lazy">{% endif %}</div>
     <div class="tile-text">
       <span class="tile-title">{{ f.title }}</span>
@@ -53,15 +53,17 @@
       {% endif %}
 
       {% if bubble %}
-      <div class="bubble-row">
+      <div class="double bubble-row">
         <p class="label center">ON THE BUBBLE · JUST OUTSIDE THE TOP {{ total }}</p>
-        {% for f in bubble %}
-        <a class="bubble-tile" href="{{ f.url }}" style="{{ inkstyle(f) }}">
-          <span class="bubble-badge bowlby">ON THE BUBBLE</span>
-          <span class="bubble-title">{{ f.title }}</span>
-          <span class="mono small">{{ f.fact_line }}</span>
-        </a>
-        {% endfor %}
+        <div class="double-row">
+          {% for f in bubble %}{{ tile(f) }}{% endfor %}
+          {% if bubble|length is odd %}
+          <div class="bubble-side" style="{{ inkstyle(bubble[-1]) }}">
+            <span class="bowlby">ON THE<br>BUBBLE</span>
+            <span class="serif italic">Just missed the cut. Still worth a ticket.</span>
+          </div>
+          {% endif %}
+        </div>
       </div>
       {% endif %}
 
