@@ -354,7 +354,7 @@ films:
     production: "Gramercy Park Media, Peachtree Media Partners"
     distributor: "[Distributor]"
     trailer_url: "https://www.youtube.com/watch?v=UoAf0LNAn30"
-    where_to_watch: [{"label": "Philo", "url": "https://www.themoviedb.org/movie/445466-idiots/watch?locale=US"}]
+    where_to_watch: [{"label": "Philo", "url": "https://www.themoviedb.org/movie/445466-idiots/watch?locale=US"}, {"label": "AMC+", "url": "https://www.themoviedb.org/movie/445466-idiots/watch?locale=US"}]
     standfirst: "For about an hour, the golden age of improv comedy is back."
     pull_quote: ""
     essay: |
@@ -504,7 +504,7 @@ films:
     production: "Savage Rose Films, Waypoint Entertainment"
     distributor: "[Distributor]"
     trailer_url: "https://www.youtube.com/watch?v=I1xZegSgN8w"
-    where_to_watch: []
+    where_to_watch: [{"label": "Hulu", "url": "https://www.themoviedb.org/movie/1227877-i-love-boosters/watch?locale=US"}]
     standfirst: "Boots Riley builds the wildest world of the year, then loses us in it."
     pull_quote: ""
     essay: |
@@ -671,7 +671,18 @@ films:
     title: "I Play Rocky"
     year: 2026
     letterboxd_url: "https://letterboxd.com/daniel_wipert/film/i-play-rocky/"
+    still: "img/stills/i-play-rocky.jpg"
+    backdrop: 5
+    tmdb_id: 1286656
     director: "Peter Farrelly"
+    country: "USA / Australia"
+    runtime: 128
+    language: "English"
+    writers: "Peter Gamble"
+    stars: "Anthony Ippolito, AnnaSophia Robb, P.J. Byrne, Toby Kebbell"
+    cinematographer: "Sean Porter"
+    production: "Eden Rock Media, Baha Productions"
+    trailer_url: "https://www.youtube.com/watch?v=jq5oCjhQtIc"
     standfirst: "[One sentence on why this film made the list.]"
     pull_quote: ""
     essay: |
