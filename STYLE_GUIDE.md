@@ -13,8 +13,8 @@ These apply to every review on film.danielwipert.com, whether Dan writes it or C
 ### Structure
 
 - **Headers stay.** Use about one per 200 words, so five or six for a 1,000-word review. Each header is a chapter of one argument, not a fresh topic.
-- **The film comes first.** Open on a telling detail from the film. Studio and industry background comes after it.
-- **Close the loop.** The last paragraph returns to the opening image and gives the verdict.
+- **Open on the review's strongest element (Dan, Dec 23).** Each review has its own character, so pick the opening that makes Dan's case most strongly for that film. It might be a scene, a film-theory idea, the director's past, a personal memory, a sharp claim or a striking fact. Don't default to a scene, and don't open two neighboring reviews (by rank) the same way. Never move material to the top just to fill a formula. This replaces the old "open on a telling detail from the film" rule, and the site rule wins over the Review row of the mode table.
+- **Close the loop.** The last paragraph returns to whatever the review opened on and gives the verdict.
 - **The balance matches the score.** A 75 reads mostly as praise with a clear limit.
 - **Plot carries judgment.** Put the description and the verdict together.
 - **The rating goes on the last line:** `Current Rating: 73/100`.
