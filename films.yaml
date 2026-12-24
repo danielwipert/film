@@ -22,7 +22,7 @@
 
 site:
   hidden_preview: false         # true = keep search engines away. false = open to everyone (since Dec 16).
-  countdown_at: 12              # lowest live rank. 12 = On the Bubble + No. 20 down to No. 12 show. 1 = all films live.
+  countdown_at: 9              # lowest live rank. 12 = On the Bubble + No. 20 down to No. 12 show. 1 = all films live.
   url: "https://film.danielwipert.com"
   year: 2026
   list_size: 20
@@ -830,13 +830,76 @@ films:
     distributor: "[Distributor]"
     trailer_url: "https://www.youtube.com/watch?v=GEbaLieo_Kw"
     where_to_watch: [{"label": "Netflix", "url": "https://www.themoviedb.org/movie/1476682-gail-daughtry-and-the-celebrity-sex-pass/watch?locale=US"}]
-    standfirst: "[One sentence on why this film made the list.]"
+    standfirst: "A really, really hilarious movie that never tries to plumb the depths."
     pull_quote: ""
     essay: |
-      [Your essay or Letterboxd review goes here.]
+      In 1993, David Foster Wallace published “E Unibus Pluram,” an essay about what television had done to American fiction. His target was irony. Irony and ridicule are entertaining and effective, he granted, but they are also “agents of a great despair and stasis in U.S. culture.” An ironist can mock anything and affirm nothing. That detached irony goes back to Gen X, and it runs straight through the alt comedy scene and hipster culture in general. It’s almost dissociative. It can’t say anything about life with a straight face.
+
+      *Gail Daughtry and the Celebrity Sex Pass* (2026) is soaked in it, and it’s a really, really hilarious movie. Both facts explain where it sits on this list. The score measures how well a film does what it set out to do. The rank also rewards ambition. *Gail Daughtry* is the clearest example of that split on the whole list. It scores higher than [*Pillion*](https://film.danielwipert.com/film/10/) (2025) and [*Union County*](https://film.danielwipert.com/film/9/) (2026), and it still ranks below both. They go into the mysterious abyss of the human psyche. *Gail Daughtry* doesn’t try.
+
+      ## Wet Hot Summers
+
+      I first knew David Wain from *The State* on MTV, mostly from clips. That’s the sketch troupe where he met Ken Marino, who co-wrote this film with him. I remember *Stella* much better, the Comedy Central show from the trio Wain formed with Michael Showalter and Michael Ian Black. I watched every episode I could catch, and I was kind of blown away by it.
+
+      I didn’t see *Wet Hot American Summer* (2001) when it came out. I watched it in the summer of 2004, and it became a seminal movie for me and my group of friends. It was just so over the top, so absurdist. We had never seen anything like that before. It became a touchstone for people coming of age in the early aughts. It really just changed how I viewed comedy.
+
+      *Role Models* (2008) went the other way. I saw it in theaters, just out of grad school and trying to figure out my life, and I was pretty underwhelmed. It came at the end of what I call [the golden age of improv](https://film.danielwipert.com/film/17/). The peak was *Knocked Up* (2007) and *Superbad* (2007). The era ended in the summer of 2009 with *The Hangover* (2009), then *Funny People* (2009). In between came a flood of raunchy R-rated comedies, and *Role Models* felt like kind of a boring retread of the Apatow wave.
+
+      Then, four or five years ago, during the pandemic, I watched it again and thought, this is way funnier than I remember it being. After I moved in with a good friend, it became a comfort movie at home. I’ve watched it about 10 times since, and I can quote nearly the whole thing. It went from a throwaway retread of the Apatow stuff to one of my classic comedies.
+
+      *Gail Daughtry* premiered at Sundance in January, the fifth feature Wain has premiered there. Full disclosure: I know someone who worked on it below the line, so I followed it closely as it came together. I may be a little biased.
+
+      ## Over the Rainbow
+
+      Gail (Zoey Deutch) is a wide-eyed hairdresser from Kansas. Early on, she catches her fiancé, Tom (Michael Cassidy), using his celebrity pass with Jennifer Aniston. So she heads to Los Angeles to use hers on Jon Hamm, who plays himself. Along the way she collects an eager would-be agent (Ben Wang), a disgraced paparazzo (Marino) and John Slattery, playing a sadder version of himself who hasn’t worked in a decade.
+
+      Several critics read the film as a riff on *The Wizard of Oz* (1939), and the name gives it away. As Adam Nayman of [The New Republic](https://newrepublic.com/article/213109/gail-daughtry-celebrity-sex-pass-beautifully-implausible) points out, Gail Daughtry inverts Dorothy Gale. So this is a parody, too.
+
+      ## A Feeding Frenzy of Laughs
+
+      One of the scenes that made me laugh hardest is the group’s first encounter with Slattery, in his garage. Absolutely hilarious. But it’s hard to pick one scene, because this isn’t scene-based comedy. It’s situational. Every scene has something funny in it, and sometimes the premise alone is the joke.
+
+      I couldn’t name the funniest scene in *Role Models*, or even in *Wet Hot*, which I’ve seen about 10 times. It’s not scenes that are funny. It’s characters that are funny. It’s premises that are funny. It’s the whole vibe of absurdism, constantly playing off itself, that creates this sort of feeding frenzy of laughs. Wain’s films are funny the way a vibe is funny, not the way a sketch is.
+
+      ## Stretch Armstrong
+
+      None of it holds together without Deutch. She is the glue of the film, and the film doesn’t work unless she works. She has to be like Stretch Armstrong (which dates me, but that’s who I am: a millennial), stretching in all these different directions. She has to embody the “yes, and” principle of iO-style improv, where you accept whatever your scene partner hands you and build on it. That’s what lets each situation bridge into the next instead of playing as a separate sketch.
+
+      ## Against the Icon
+
+      The cameos are there for laughs, and they get them. Aniston is fantastic early on. Slattery is unbelievably good, and Hamm is very good at comedy. The jabs at fame, that famous people are weird and cut off from the public, knock down a rote straw man that’s been set up a billion times. I didn’t find them interesting.
+
+      What I found startling is something else. We see these actors and immediately think of their characters, but they aren’t their characters. They’re people with personalities. All three play totally against the iconography of their fame. Aniston is seared into people’s minds as Rachel from *Friends*, but she’s a human being with many layers. Slattery wasn’t well known before *Mad Men*. Then he became Roger Sterling and truly embodied him.
+
+      Hamm is the clearest case. Don Draper made him a household name. Back in 2015, Daniel D’Addario of [TIME](https://time.com/3757903/jon-hamm-don-draper-rehab/) saw him building a post-*Mad Men* career by “playing against his good looks and charm, negating his celebrity.” Here he negates it by name.
+
+      ## Hypnotically Bland
+
+      One of the most negative things about the film is that it doesn’t look particularly interesting. The acting, the writing and some of the production design are absurdist. The cinematography and the color grading are not. Nayman called Kevin Atkinson’s cinematography “hypnotically bland,” and I love that line.
+
+      It’s a knock on Wain in general. I’ve never found his films cinematically magical or experimental. He doesn’t use the camera as a paintbrush. He’s no Steven Soderbergh, who shot *Unsane* (2018) and *High Flying Bird* (2019) on iPhones. Soderbergh is often his own cinematographer, under the name Peter Andrews.
+
+      The look here isn’t a parody of glossy studio style, and it isn’t a visual play on Oz either. *The Wizard of Oz* is famous for its jump from sepia to Technicolor, and Wain never touches it. If he had attempted something, I would have picked up on it. So the plain look is a limit, not a choice.
+
+      There’s some fairy-tale, Wes Anderson-style stuff at the start. But the Kansas scenes don’t look like Kansas, or like middle America. Nayman notes that Main Street and the Inland Empire end up looking alike, and I agree. The film was shot entirely in Los Angeles. Wain uses no cultural touch points to make it read as middle America, so the film loses a whole level of irony and social commentary. The Midwest-meets-Hollywood contrast is right there in the premise, and the look never cashes it in.
+
+      ## Laughter, Not Wisdom
+
+      Absurdist comedy is easy to imitate and very hard to get right. Done well, it gives a film extra power. But it makes it very hard, nearly impossible, to say anything serious about love, emotion or human relationships. That’s kind of the point. Nothing in this movie is serious, which is why the laughs boil over. It’s also why it can’t reach the heights of the greatest films. Nayman makes a similar point: he found it deliberately underwhelming as a love story.
+
+      Parody has the same problem. A parody pokes fun at a genre or a group of works, in film, books or music. It lends itself to laughter, but not to wisdom. *Gail Daughtry* doesn’t have much wisdom, and it doesn’t really try for any.
+
+      It can be done. *The Love Witch* (2016) is absurdist and works through parody, satirizing a certain type of film, yet it is deep in wisdom and in emotional and mental insight. It’s one of my favorite films ever, maybe my favorite of the 21st century. Anna Biller wrote, directed, produced, edited and scored it, and designed the sets and costumes herself. [Screen Slate](https://www.screenslate.com/articles/love-witch) warned against mistaking it for easy irony, because for all its laughs it plays things fairly straight. That balance shows how hard this is. You have to work at an exceptional level as a filmmaker, storyteller and technician to reach that height. *Gail Daughtry* doesn’t.
+
+      I don’t want to mark it down just for being a comedy. I love absurdist comedies, and they can be very, very hard to pull off. Comedy has long been treated as the lesser form, and the Oscars rarely reward it. So the line I’m drawing is about ambition, not genre. I do think it’s harder to reach authentic depths of emotion than to make an absurdist comedy. They’re almost different art forms. *Union County* is very lived-in, steeped in authentic feeling, and *Pillion* goes there too.
+
+      ## Only Time Will Tell
+
+      I’ve seen *Gail Daughtry* once. Even so, it already felt very lived-in as a comedy, which is a very good sign. Getting belly laughs on a first watch, especially from an absurdist comedy, tells me it’s built for lots of repeat viewings. Will it become a comfort movie like *Role Models*? Only time will tell. I’ll change, and it might get funnier or less funny.
+
+      Wallace worried that irony could mock everything and affirm nothing. *Gail Daughtry* never tries to affirm a thing, and it isn’t going into the mysterious abyss of the human psyche. But it’s a really fun absurdist comedy, so successful at what it’s going for that it outscores *Pillion* and *Union County*. The irony that keeps it from climbing is the same irony that makes it this funny.
 
       Current Rating: 85/100
-
   - rank: 10
     slug: pillion-2025
     title: "Pillion"
@@ -856,51 +919,72 @@ films:
     distributor: "[Distributor]"
     trailer_url: "https://www.youtube.com/watch?v=Gl8n5I-IIHU"
     where_to_watch: [{"label": "HBO Max", "url": "https://www.themoviedb.org/movie/1287141-pillion/watch?locale=US"}]
-    standfirst: "[One sentence on why this film made the list.]"
+    standfirst: "This whole movie is gray area, and that ambition deserves respect."
     pull_quote: ""
     essay: |
-      ## What Works
+      (Warning: spoilers for the novel, and a small one for the film.) Adam Mars-Jones’s novel *Box Hill* (2020) ends brutally. Colin meets Ray, a biker, on his 18th birthday in 1975, and they stay together for more than six years. Then Ray dies in a bike accident, and his biker friends won’t tell Colin where he’s buried. Colin never sees him again. He can’t even visit his grave.
 
-      The acting and set up are just perfect. Harry Melling and Alexander Skarsgård are delightful, but perhaps that is not the right word. I think the narrative structure works very well. The story explores aspects of relationships that are rarely if ever shown in a wide release film. Truly remarkable.
+      I only know that because the ending of *Pillion* (2025) bothered me so much that I went and looked it up. Harry Lighton’s film is based on the book, and adapting it was a tightrope walk. Mars-Jones himself has called it “more of a transformation than an adaptation,” in a conversation with Lighton for [Publishers Weekly](https://www.publishersweekly.com/pw/by-topic/industry-news/page-to-screen/article/99832-adam-mars-jones-and-harry-lighton-talk-making-box-hill-into-pillion.html). Lighton moved the story to the present day and made Colin a man in his thirties, and in the film Ray doesn’t die. So the film does its own thing, but I suspect the novel’s undertow still pulls at it, especially around the ending.
 
-      ## What Doesn’t Work
+      That ending left me with a mystery. I think *Pillion* is so good, and it explores aspects of relationships that are rarely if ever shown in a wide-release film. So why was I so upset by its last 10 minutes? I think I’ve solved it, a little bit.
 
-      This is one of the few movies I have seen that could have used an extra 20 minutes. The biggest flaw is making Ray into a fully dynamic character who just disappears. I get that is realistic or maybe just Colin's lens we are seeing. But the drop off is severe in the last 10 minutes. It feels like an atavistic narrative appendage from the novel.
+      ## A Late Coming of Age
 
-      ## Concept
+      At its core, *Pillion* is almost a coming-of-age story, just for a man who’s a bit older. Colin (Harry Melling) hands out parking tickets in suburban Bromley, still lives with his parents and sings in a barbershop quartet. In everyday life he’s shy and passive. He’s a people pleaser who practices self-abandonment, setting aside his own desires and needs for the people around him. Then Ray (Alexander Skarsgård), a handsome biker, slips him a note in a pub.
 
-      This is based on a book, which makes it a tightrope walk. I think the interesting thing is that the author essentially said the movie has very little to do with the original novel Box Hill. So the film does its own thing, but I suspect that the novel still has an undertow, especially around the ending.
+      What Colin discovers is that he really enjoys being subservient to another person. He cooks and cleans for Ray, sleeps on the floor at the foot of his bed and rides behind him on the motorbike, in the seat that gives the film its title. That’s the paradox. Colin takes the subservience he has practiced his whole life and turns it all the way up, and it gives him a path toward self-respect. That’s really what it’s all about.
 
-      But at the end of the day, the whole concept is fascinating and very underrepresented in tv and especially film.
+      The writing is really well done across the board, and the script won the screenplay prize in the Un Certain Regard section at Cannes, where the film premiered in May 2025. The opening hour is just splendid, as the story turns us into Colin, navigating a whole new universe with fear, excitement and ecstasy. I have zero experience with this world, but it felt fully drawn to me.
 
-      ## Writing and Narrative Structure
+      ## Two Minutes of Research
 
-      Really well done across the board. The opening hour is just splendid as the story turns us into Colin, navigating a whole new universe with fear, excitement, and ecstasy.
+      The BDSM is clearly in your face. Colin is exploring a very specific subculture, one with a lot of conspicuous manifestations of behavior, and the film shows them. I don’t think that’s wrong. But the BDSM is really just the lens for Colin’s journey, almost irrelevant on some level. The film makes it explicit that this is a character study, and it just happens to be about BDSM.
 
-      ## Direction
+      The critical and cultural reception may have overemphasized that part of it. I am extremely perplexed by the bizarre misreadings of this film. I’m hearing way too many ill-informed hot takes that clearly have no clue what goes on in normal BDSM relationships. I don’t partake in that world, but I know what it is and how it works. It takes about two minutes to find out. So if you don’t know anything about BDSM relationship dynamics, I would implore you to do some casual research before forming an opinion on this film.
 
-      I did not see a lot of flourishes here. Harry Lighton is a first timer, and he plays it pretty conservatively as a director. I think this is a neutral point. He focuses on the actors and the words, rather than the camera.
+      I can see where some of the hot takes come from. This whole movie is like walking on landmines, especially in the post-#MeToo world. Colin makes a choice not many people would make. A lot of viewers, especially younger ones, might judge it harshly and see him putting himself in an abusive situation. What he actually learns is that he likes being subservient as long as it’s within a loving relationship. The heart of the film is that juxtaposition: a loving, healthy relationship set against the BDSM world and its roles.
 
-      ## Technical Craft
+      ## This Whole Movie Is Gray Area
 
-      Not much to say here. This was tele-shot. We are not meant to feel the camera in this film. Neither good nor bad.
+      Going there at all is why *Pillion* ranks above *Gail Daughtry and the Celebrity Sex Pass* (2026), even though *Pillion* has the lower score. To me, it’s pretty clear. *Pillion* explores a world few films explore. Everybody recognizes the iconography of the BDSM subculture, but people know very, very, very little about it.
 
-      ## Performances
+      It’s also a brave story to tell. Yes, the book already existed. But it took nerve to film it with an actor from *Harry Potter*, where Melling played Dudley Dursley, and with Skarsgård, who’s not necessarily A-list but isn’t that far off.
 
-      Immense. Harry Melling and Alexander Skarsgård are truly phenomenal. This is an actor's showcase film. The entire story, vibe, and film rest on their shoulders. They killed it.
+      It’s especially brave after #MeToo. It’s my opinion that Gen Z tends to view consent in more black-and-white terms than other generations. I think that creates friction when they try to explore consent, because they just have a map that says it’s black and white when it’s usually not. [*Obsession*](https://film.danielwipert.com/film/14/) (2025) plays with consent, and it repeats that party line: everything must be black and white, and anything that isn’t is evil. That’s my millennial sort of bastardization of their viewpoint, but it’s not that far off.
 
-      ## Final Take
+      *Pillion* dives into the gray area instead. This whole movie is gray area. That ambition, to me, deserves respect and needs to be rewarded with a higher ranking.
 
-      I was very excited for this one. So I had high expectations going into it. They were met and exceeded in many ways. I honestly can not say enough about the performances. Melling plays his part perfectly, but it it is Skarsgård who has the tougher role and elevates this film. He is so layered while doing so little, what a fucking actor. Just like his father.
+      ## Easier to Be Mean
 
-      I loved the story. I have zero experience with this world. But it felt fully drawn to me. I am extremely perplexed by the bizarre misreadings of this film. While I do not partake in the BDSM world, I know what it is and how it works. It takes about 2 minutes to find out. So if you do not know anything about BDSM relationships dynamics, I would implore you to do some casual research before forming an opinion on this film. I am hearing way too many ill-informed hot takes that clearly have no clue what goes on in normal BDSM relationships.
+      The performances are immense. This is an actor’s showcase film. The entire story, vibe and film rest on Melling’s and Skarsgård’s shoulders, and they killed it.
 
-      Now it's not all glaze here (always intended). I think the story ends much too soon. If you know the novel, you can understand why. In that sense, it holds true to the novel. But as the author noted, this movie has very little to do with the novel, so I do not understand why they keep a similar ending. We need to see what happens to Ray. The movie makes him too integral to the story to just drop him.
+      Melling is so good, and it’s not an easy role by any stretch of the imagination. Colin isn’t as conflicted as Ray. He’s a fish out of water, but he loves it. He’s so excited by it, and there’s such a novelty to it. Melling plays it almost like an awakening. He shows the transformation from point A to point B, which is what film is all about, what stories are all about.
 
-      The Day Off is so fucking magical. Even if it had to end, we need to see Ray. It needed the gas station scene from Umbrellas of Cherbourg. We need to see that the characters have moved on, but the embers of their love still remain floating in the miasma of the universe.
+      Still, it’s Skarsgård who has the tougher role and elevates this film. On the surface, Ray looks like the easier part, just a gruff, domineering personality. But it’s easier to be mean than to be nice, and it’s easier to play one note than to be dynamic. Skarsgård plays Ray as an incredibly complicated, troubled person. On screen, Ray literally dominates. Underneath, Skarsgård adds an undercurrent: Ray is attractive and seems successful, yet he’s a deeply, deeply sad man. So alone.
+
+      Ray uses dominance in this subculture to dip a toe in the water of actual intimacy, but he can’t go in. Colin uses submission the same way, and he gets there. Skarsgård is so layered while doing so little. What a fucking actor. Just like his father, Stellan.
+
+      Lighton, a first-time feature director, stays out of their way. I did not see a lot of flourishes here. He plays it pretty conservatively, focusing on the actors and the words rather than the camera. It’s shot almost like television, and we’re not meant to feel the camera in this film. That’s neither good nor bad.
+
+      ## The Day Off
+
+      (Warning: spoilers from here on.) After Colin’s mother dies, he tells Ray he loves him and asks for a day off from their roles. Ray gives him one. They’re out in the open, doing what Colin wants. They go to the cinema and the park, and they share their first kiss. It’s a magical moment where Colin comes alive. The Day Off is the centerpiece of the film and its emotional climax, and it is so fucking magical.
+
+      It’s also too much for Ray. Colin wants a closer, more intimate relationship, and Ray is too afraid of intimacy to get there. Their roles had already started to slip a bit. The next day, Ray is gone.
+
+      This is one of the few movies I’ve seen that could have used an extra 20 minutes. The biggest flaw is that it makes Ray a fully dynamic character, and then he just disappears. I get that it’s realistic, or maybe it’s just Colin’s lens we’re seeing. But the drop-off in the last 10 minutes is severe. It feels like an atavistic narrative appendage from the novel. If the film has so little to do with the book, I don’t understand why it keeps a similar ending.
+
+      Now, it’s not all glaze here (always intended). Even if it had to end, we need to see Ray. It needs the gas station scene from *The Umbrellas of Cherbourg* (1964), where the old lovers meet again years later and part. We need to see that the characters have moved on, but the embers of their love still remain floating in the miasma of the universe.
+
+      ## We Don’t Need Ray
+
+      Then, talking it through, I realized something. The film isn’t really about Colin and Ray forming a relationship. It’s about Colin learning to respect his own needs and desires. And we don’t need Ray for that anymore at the end. What Colin learns is that intimacy is what he wants. The subservient role was just his path to get there. In the last scene, he’s sitting down with a new man to work out a new arrangement, and this time Colin is setting the terms.
+
+      That doesn’t change my reading so much as confirm it. It solves the mystery of why I think this film is so good and why the ending still upset me.
+
+      Mars-Jones’s Colin can’t even find Ray’s grave. Lighton’s Colin doesn’t need to go looking. I was very excited for this one, so I had high expectations going in, and they were met and exceeded in many ways. I still wish we got one last look at Ray at the gas station. But the 83 is probably where it needs to be.
 
       Current Rating: 83/100
-
   - rank: 9
     slug: union-county-2026
     title: "Union County"
@@ -931,15 +1015,15 @@ films:
 
       One detail stuck. People were stealing pills out of their friends’ medicine cabinets. It struck me that someone could be so deceptive and so far down that they’d do that to a friend. It has been seared into my mind ever since. Whenever I think about the addiction crisis, I think of how it causes people to do such awful things to each other.
 
-      I’ve followed the opioid crisis super, super closely from that drive on. I’ve never struggled with opioids myself, but I’m no stranger to the pull of escape. Even so, *Union County* (2026) definitely showed me another side of it. It has an ingrained, grounded authenticity that gives it the ability to tell a great story, even when it gets too quiet.
+      I’ve followed the opioid crisis super, super closely from that drive on. I’ve never struggled with opioids myself, but I’m no stranger to the pull of escape. Even so, *Union County* (2026) definitely showed me another side of it. It has an ingrained, grounded authenticity that lets it tell a great story, even when it gets too quiet.
 
       ## Not From the Sidelines
 
-      It could do that because every shot feels lived in. Writer-director Adam Meeks expanded the film from his own 2020 short, and he shot it in Bellefontaine, Ohio, a small town northwest of Columbus. He filled the cast with people from the local recovery community, folks who showed up and shared their own stories.
+      It can do that because every shot feels lived in. Writer-director Adam Meeks expanded the film from his own 2020 short, and he shot it in Bellefontaine, Ohio, a small town northwest of Columbus. He filled the cast with people from the local recovery community, folks who showed up and shared their own stories.
 
       I first heard about it out of Sundance this January. The second I heard the premise, I could tell it would be good: Will Poulter, real people, real support groups, real conversations with people who live it. That’s what it takes to tell this story. You can’t tell the story from the sidelines. You can’t tell the story as just a writer who doesn’t know the life.
 
-      There’s a long tradition behind this. The Italian neorealists after World War II shot on real streets with nonprofessional actors, most famously in *Bicycle Thieves* (1948). [The AV Club](https://www.avclub.com/union-county-review) called *Union County* neo-realist, and that’s the right word. Poulter, the star, called himself the most inauthentic thing in the movie.
+      There’s a long tradition behind this. The Italian neorealists after World War II shot on real streets with nonprofessional actors, most famously in *Bicycle Thieves* (1948). [The AV Club](https://www.avclub.com/union-county-review) called *Union County* “neo-realist,” and that’s the right word. Poulter, the star, has [said](https://www.thewrap.com/creative-content/movies/will-poulter-union-county-sundance/) he was “the most inauthentic thing about it.”
 
       ## Poulter Holds It Together
 
@@ -947,7 +1031,7 @@ films:
 
       That’s harder than it sounds. He’s a movie star surrounded by people who lived this. One false note and the whole thing would feel like a performance dropped into a documentary. He never hits one. [The Playlist](https://theplaylist.net/union-county-review-will-poulter-is-sensational-in-an-addiction-drama-that-avoids-sensationalizing-sundance-20260125/) called him sensational, and I agree. His acting is fantastic, and it has earned him a Film Independent Spirit nomination for Best Lead Performance.
 
-      I’ve always been drawn to Will Poulter. He was chilling as a racist cop in *Detroit* (2017). He was very good in the Hulu miniseries *Dopesick*, too, as a Purdue Pharma sales rep pushing OxyContin, so he has already played the crisis from the other side of the counter. He was strong in [*I Love Boosters*](https://film.danielwipert.com/film/15/) (2026) this year as well.
+      I’ve always been drawn to Will Poulter. He was chilling as a racist cop in *Detroit* (2017). He was very good in the Hulu miniseries *Dopesick*, too, as a Purdue Pharma sales rep pushing OxyContin, so he has already played the crisis from the other side of the counter. He was strong in [*I Love Boosters*](https://film.danielwipert.com/film/15/) (2026) as well.
 
       ## After Rock Bottom
 
@@ -959,7 +1043,7 @@ films:
 
       ## The Couch
 
-      (Warning: spoiler.) Cody has the program, the judge and the second chance, and he still relapses. He uses, crashes his car into a tree, and walks for miles until he ends up asleep on the couch in his sister’s house. He wakes up with his niece there. There’s such a sense of shame. It’s shameful for him just to be in the room, and you just feel that throughout the scene.
+      (Warning: spoiler.) Cody has the program, the judge and the second chance, and he still relapses. He uses, crashes his car into a tree, and walks for miles until he ends up asleep on the couch in his sister’s house. He wakes up with his niece there. There’s such a sense of shame. It’s shameful for him even to be in the room, and you feel that throughout the scene.
 
       That scene really crystallizes it for me. It’s a rock-bottom moment, and it sits at the core of what recovery looks like. You don’t just face the thing you were running from. You face the damage you’ve done to yourself and to everyone around you, and you have to own up to it.
 
@@ -967,23 +1051,23 @@ films:
 
       Opioids have plagued this country for more than 25 years. The CDC counts about 806,000 opioid overdose deaths from 1999 to 2023. The crisis has come in waves. First came the prescription pills. Then doctors pulled back on OxyContin, and people turned to heroin. Then fentanyl took over, and the death rate spiked again. The topic goes in and out of fashion with each wave.
 
-      There’s been good work about it. *Dopesick* was pretty good. HBO’s *Heroin: Cape Cod, USA* (2015) and PBS’s *Frontline* have done strong documentary work. But for something this serious, that has killed this many people, I don’t think we’ve truly come to terms with what it is and why it’s happened. It isn’t just Purdue Pharma, the Sackler family, and a drug that was too easy to get. The bigger question is why people are wanting to escape from their lives. That question rarely gets asked.
+      There’s been good work about it. *Dopesick* was pretty good. HBO’s *Heroin: Cape Cod, USA* (2015) and PBS’s *Frontline* have done strong documentary work. But for something this serious, that has killed this many people, I don’t think we’ve truly come to terms with what it is and why it’s happened. It isn’t just Purdue Pharma, the Sackler family, and a drug that was too easy to get. The bigger question is why people want to escape from their lives. That question rarely gets asked.
 
-      I think about addiction broadly. Alcoholism and opioid addiction each have their specifics, but they share a layer underneath. At the core, it’s escapism: I can’t deal with the way that I’m feeling, so I’m going to take this substance to make that feeling go away. The feeling can be a million things, from trauma to abuse to plain boredom. Opioids are especially dangerous because they’re so addictive, but the bigger question is what makes someone destroy themselves, and nearly everyone around them, for this feeling. When you talk to addicts, it’s not about the high. It’s about the escape.
+      I think about addiction broadly. Alcoholism and opioid addiction each have their specifics, but they share a layer underneath. At the core, it’s escapism: I can’t deal with the way that I’m feeling, so I’m going to take this substance to make that feeling go away. The feeling can be a million things, from trauma to abuse to plain boredom. Opioids are especially dangerous because they’re so addictive, but the real question is what makes someone destroy themselves, and nearly everyone around them, for this feeling. When you talk to addicts, it’s not about the high. It’s about the escape.
 
-      So why does the country keep looking away? Because the causes are systemic, pervasive, and decades in the making. The economists Anne Case and Angus Deaton, whose 2015 research on deaths from drugs, alcohol and suicide gave rise to the phrase, call them “deaths of despair.” This is an addiction crisis, but it’s also a cost-of-living crisis. When people are poor and desperate, deaths of despair go up. In my view, at the heart of the addiction is a society that has become almost sick in and of itself. The cost of living, an extreme narcissism where nobody cares about anybody else, hyper-late-stage capitalism: they’re all intertwined.
+      So why does the country keep looking away? Because the causes are systemic, pervasive, and decades in the making. The economists Anne Case and Angus Deaton have a name for the deaths from drugs, alcohol and suicide that their 2015 research tracked: “deaths of despair.” This is an addiction crisis, but it’s also a cost-of-living crisis. When people are poor and desperate, deaths of despair go up. In my view, at the heart of the addiction is a society that has become almost sick in and of itself. The cost of living, an extreme narcissism where nobody cares about anybody else, hyper-late-stage capitalism: they’re all intertwined.
 
-      It’s messy, too. Plenty of people watch resources pour into one specific problem while they struggle and get no help at all. That creates conflict, and it gives a lot of addiction support a weird undertone. *Union County* doesn’t answer all of this. Nobody could. But it at least approaches the question and asks it. It’s very hard to answer well and honestly, but *Union County* goes for it.
+      It’s messy, too. Plenty of people watch resources pour into one specific problem while they struggle and get no help at all. That creates conflict, and it gives a lot of addiction support a weird undertone. *Union County* doesn’t answer all of this. Nobody could. But it at least asks the question. That question is very hard to answer well and honestly, but *Union County* goes for it.
 
       ## Too Quiet by Half
 
-      This is a small, quiet film with a few very intense moments. My one real knock is that it leans a little bit too hard into the indie slice-of-life look. There are long takes of people sitting at a table. There are long shots of nature. That style is easy to parody, and plenty of indie films use it in place of an actual story. *Union County* slips into that here and there.
+      This is a small, quiet film with a few very intense moments. My one real knock is that it leans a little too hard into the indie slice-of-life look. There are long takes of people sitting at a table. There are long shots of nature. That style is easy to parody, and plenty of indie films use it in place of an actual story. *Union County* slips into that here and there.
 
       There’s a name for it. Critics call it slow cinema: minimalist, observational, built on long takes and “dead time,” where nothing happens on purpose. In 2010, *Sight & Sound* editor Nick James wrote a famous editorial taking aim at the trend. Those nature shots are also cousins of the “pillow shots” in Yasujirō Ozu’s films, quiet cutaways to a landscape or an empty room. In Ozu they carry real meaning. Here they sometimes just fill time.
 
       The funny thing is that the same realism that makes *Union County* so authentic is what keeps it small. It never builds to an ambitious thesis statement. It comes across as a little bit too quaint and too quiet to tell a bigger, more universal story.
 
-      That’s not the end of the world. It’s still a great film. It’s a character exploration along with this sort of almost essay on what it means to be addicted in America in 2026. That radio story in the West Virginia mountains showed me what addiction makes people do to each other. *Union County* shows what it takes to own up to it and come back.
+      That’s not the end of the world. It’s still a great film. It’s a character exploration that doubles as a sort of essay on what it means to be addicted in America in 2026. That radio story in the West Virginia mountains showed me what addiction makes people do to each other. *Union County* shows what it takes to own up to it and come back.
 
       Current Rating: 84/100
   - rank: 8
