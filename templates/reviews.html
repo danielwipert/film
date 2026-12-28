@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+{# Every review in one place: standalone reviews first (newest first), then the Top 20. #}
+{% macro inkstyle(f) %}--ink: {{ f.ink.ink }}; --tint: {{ f.ink.tint }}; --deep: {{ f.ink.deep }}{% endmacro %}
+{% block site_name %}{{ site.author }} · Film Reviews{% endblock %}
+{% block title %}Film Reviews · {{ site.author }}{% endblock %}
+{% block head %}
+  <meta name="description" content="Every film review by {{ site.author }}.">
+  <meta property="og:title" content="Film Reviews · {{ site.author }}">
+  <meta property="og:url" content="{{ site.url }}/reviews/">
+  <meta property="og:image" content="{{ site.url }}/static/img/share/home.png">
+  <meta name="twitter:image" content="{{ site.url }}/static/img/share/home.png">
+{% endblock %}
+{% block content %}
+<div class="page">
+  <header class="dots">
+    <div class="panel masthead">
+      <h1 class="reviews-logo stripe bowlby">FILM REVIEWS</h1>
+      <a class="reviews-link label" href="{{ root }}">← THE TOP {{ total }} FILMS OF {{ site.year }}</a>
+    </div>
+  </header>
+
+  {% if reviews %}
+  <section class="dots" aria-label="Reviews">
+    <div class="panel program">
+      <div class="review-grid">
+        {% for f in reviews %}
+        <a class="tile" href="{{ root }}{{ f.url }}" style="{{ inkstyle(f) }}">
+          <div class="tile-strip"><span class="tile-rank">{{ f.label }}</span><span>{% if not is_placeholder(f.director) %}Dir. {{ f.director }}{% endif %}</span></div>
+          <div class="tile-still ht">{% if f.tile_img %}<img{% if f.still_top %} class="keep-top"{% endif %} src="{{ root }}{{ f.tile_img }}" alt="" width="900" height="600" loading="lazy">{% endif %}</div>
+          <div class="tile-text">
+            <span class="tile-title">{{ f.title }}</span>
+            <span class="mono small">{{ f.fact_line }}</span>
+          </div>
+        </a>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+  {% endif %}
+
+  <section class="dots" aria-label="{{ site.title }}">
+    <div class="panel listings">
+      <h2 class="stripe bowlby">TOP {{ total }} OF {{ site.year }}</h2>
+      <ol class="listing">
+        {% for f in films %}
+        <li style="{{ inkstyle(f) }}"><a href="{{ root }}{{ f.url }}"><span class="listing-rank">{% if f.bubble %}Bubble{% else %}No. {{ f.rank }}{% endif %}</span><span>{{ f.title }} ({{ f.year }})</span><span class="leader"></span><span class="mono small">{% if not is_placeholder(f.director) %}Dir. {{ f.director }}{% endif %}</span></a></li>
+        {% endfor %}
+      </ol>
+    </div>
+  </section>
+
+  <footer class="footer serif strong">
+    <span><a href="https://danielwipert.com">More from Daniel Wipert at danielwipert.com →</a></span>
+    <span class="mono small">Film facts and stills from <a href="https://www.themoviedb.org/">TMDB</a>. This site uses the TMDB API but is not endorsed or certified by TMDB.</span>
+  </footer>
+</div>
+{% endblock %}

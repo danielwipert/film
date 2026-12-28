@@ -38,3 +38,5 @@
 | 2026-12-16 | Review style guide added; main rule is no run-on sentences | Dan noticed a lot of run-ons while copy editing | STYLE_GUIDE.md, CLAUDE.md |
 | 2026-12-16 | Reviews can include links, written as [words](https://address); underlined in the film's ink | Dan wants quoted critics named and linked | build.py `add_links`, site.css |
 | 2026-12-16 | `still_top: true` per film: the cover starts below the black bar and both crops keep the top edge; used for Idiots | The bar and the crop were hiding the faces | films.yaml, film.html, home.html, site.css |
+| 2026-12-28 | This repo holds every review: the Top 20 stays the home page, standalone reviews live in `reviews/` and show at /reviews/ | One home for all reviews; no second site to look after | reviews/, build.py, reviews.html |
+| 2026-12-28 | Notes, drafts and the status list live in this public repo | Dan is fine with them being readable on GitHub; one repo is simpler | notes/ |

@@ -8,7 +8,7 @@ To run it on your own computer instead:
     $env:TMDB_API_KEY = "your token"        (PowerShell)
     python tools/fill_tmdb.py
 
-What it fills for every film in films.yaml:
+What it fills for every film in films.yaml and every review in reviews/:
     tmdb_id          which TMDB film it matched (change this to fix a wrong match)
     director, writers, stars, cinematographer, production, country, runtime,
     language, trailer_url, where_to_watch (US streaming, from JustWatch via TMDB)
@@ -43,6 +43,7 @@ from halftone import crop_to   # noqa: E402  (same crop the site uses)
 
 REPO = Path(__file__).resolve().parent.parent
 FILMS_FILE = REPO / "films.yaml"
+REVIEWS_DIR = REPO / "reviews"      # standalone reviews: one film per file
 STILLS = REPO / "static" / "img" / "stills"
 API = "https://api.themoviedb.org/3"
 IMAGES = "https://image.tmdb.org/t/p/w1280"
@@ -184,12 +185,20 @@ def auto_pick(tmdb, shots):
 
 def film_blocks(lines):
     starts = [i for i, l in enumerate(lines) if l.strip().startswith("- rank:")]
+    if not starts:                          # a file in reviews/: the whole file is one film
+        return [(0, len(lines))]
     return [(s, starts[n + 1] if n + 1 < len(starts) else len(lines)) for n, s in enumerate(starts)]
+
+
+def find_rank(lines, start):
+    """The film's rank, or 0 for a standalone review (which has none)."""
+    m = re.match(r"^\s*- rank:\s*(\d+)", lines[start])
+    return int(m.group(1)) if m else 0
 
 
 def find_field(lines, start, end, name):
     for i in range(start, end):
-        m = re.match(rf"^(\s+){re.escape(name)}:\s?(.*)$", lines[i])
+        m = re.match(rf"^(\s*){re.escape(name)}:\s?(.*)$", lines[i])
         if m:
             return i, m.group(2).strip()
     return None, None
@@ -218,10 +227,11 @@ def set_field(lines, start, end, name, value, force):
             j, _ = find_field(lines, start, end, other)
             if j is not None and j >= insert_at:
                 insert_at = j + 1
-        lines.insert(insert_at, f"    {name}: {as_yaml(value)}")
+        indent = re.match(r"^(\s*)", lines[anchor]).group(1) if anchor != start else "    "
+        lines.insert(insert_at, f"{indent}{name}: {as_yaml(value)}")
         return 1
     if force or is_empty(current):
-        indent = re.match(r"^(\s+)", lines[i]).group(1)
+        indent = re.match(r"^(\s*)", lines[i]).group(1)
         lines[i] = f"{indent}{name}: {as_yaml(value)}"
     return 0
 
@@ -233,7 +243,7 @@ def run(tmdb, films_path, force, download=True, stills_only=False):
     report = []
     # Bottom-up, so inserting lines doesn't shift blocks still to do.
     for start, end in reversed(film_blocks(lines)):
-        rank = lines[start].split(":", 1)[1].strip()
+        rank = find_rank(lines, start)
         _, title = find_field(lines, start, end, "title")
         _, year = find_field(lines, start, end, "year")
         _, slug = find_field(lines, start, end, "slug")
@@ -241,11 +251,11 @@ def run(tmdb, films_path, force, download=True, stills_only=False):
         _, still = find_field(lines, start, end, "still")
         _, pick = find_field(lines, start, end, "backdrop")
         title = json.loads(title) if title.startswith('"') else title
-        slug = slug.strip('"')
+        slug = slug.strip('"') if slug else films_path.stem      # a review's file name is its slug
 
         tmdb_id = int(tmdb_id) if tmdb_id and tmdb_id.isdigit() else tmdb.find(title, year)
         if not tmdb_id:
-            report.append((int(rank), title, "NOT FOUND on TMDB: add its tmdb_id by hand"))
+            report.append((rank, title, "NOT FOUND on TMDB: add its tmdb_id by hand"))
             continue
         d = tmdb.details(tmdb_id)
         facts = facts_from(d)
@@ -258,7 +268,7 @@ def run(tmdb, films_path, force, download=True, stills_only=False):
 
         note = f"matched TMDB {tmdb_id} ({d.get('title')}, {found_year})"
         if found_year != str(year):
-            note += f"  ← CHECK: year in films.yaml is {year}"
+            note += f"  ← CHECK: year in {films_path.name} is {year}"
 
         shots = backdrops(d)
         own_still = still and f"img/stills/{slug}.jpg" not in still   # a still you made yourself: never replace it
@@ -281,12 +291,13 @@ def run(tmdb, films_path, force, download=True, stills_only=False):
             note += f", still {min(n, len(shots))} of {len(shots)}"
         elif not shots:
             note += ", no stills on TMDB yet"
-        report.append((int(rank), title, note))
+        report.append((rank, title, note))
 
     films_path.write_text("\n".join(lines), encoding="utf-8")
-    print("Filled from TMDB. Check any line marked CHECK or NOT FOUND:\n")
+    print(f"Filled {films_path.name} from TMDB. Check any line marked CHECK or NOT FOUND:\n")
     for rank, title, note in sorted(report, reverse=True):
-        print(f"  No. {rank:>2}  {title}: {note}")
+        print(f"  {f'No. {rank:>2}' if rank else 'Review'}  {title}: {note}")
+    print()
 
 
 def candidates(tmdb, films_path, slugs, out_dir, count=16):
@@ -298,7 +309,7 @@ def candidates(tmdb, films_path, slugs, out_dir, count=16):
     for start, end in film_blocks(lines):
         _, slug = find_field(lines, start, end, "slug")
         _, tmdb_id = find_field(lines, start, end, "tmdb_id")
-        slug = slug.strip('"')
+        slug = slug.strip('"') if slug else films_path.stem
         if slug not in wanted or not tmdb_id:
             continue
         shots = backdrops(tmdb.details(int(tmdb_id)))
@@ -318,15 +329,20 @@ def main():
                         help="only re-pick and re-download stills (films with a backdrop number keep theirs)")
     parser.add_argument("--candidates", default="",
                         help="comma-separated slugs: download their top 16 stills into candidates/ to choose from")
-    parser.add_argument("--films", default=str(FILMS_FILE), help="films file to update (default: films.yaml)")
+    parser.add_argument("--films", help="one file to update (default: films.yaml and everything in reviews/)")
     args = parser.parse_args()
     key = os.environ.get("TMDB_API_KEY", "").strip()
     if not key:
         sys.exit("No TMDB key found. Set TMDB_API_KEY (see the top of this file).")
-    if args.candidates:
-        candidates(TMDB(key), Path(args.films), args.candidates, REPO / "candidates")
-        return
-    run(TMDB(key), Path(args.films), args.force, stills_only=args.stills)
+    if args.films:
+        files = [Path(args.films)]
+    else:
+        files = [FILMS_FILE] + [p for p in sorted(REVIEWS_DIR.glob("*.yaml")) if not p.name.startswith("_")]
+    for path in files:
+        if args.candidates:
+            candidates(TMDB(key), path, args.candidates, REPO / "candidates")
+        else:
+            run(TMDB(key), path, args.force, stills_only=args.stills)
 
 
 if __name__ == "__main__":

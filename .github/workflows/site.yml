@@ -41,7 +41,7 @@ jobs:
         uses: actions/cache@v4
         with:
           path: .cache
-          key: images-${{ hashFiles('halftone.py', 'sharecard.py', 'films.yaml', 'static/img/stills/**') }}
+          key: images-${{ hashFiles('halftone.py', 'sharecard.py', 'films.yaml', 'reviews/**', 'static/img/stills/**') }}
           restore-keys: images-
 
       - name: Build the site

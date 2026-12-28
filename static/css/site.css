@@ -239,3 +239,10 @@ a:focus-visible { outline: 3px solid var(--coral); outline-offset: 3px; }
 .home-link a:hover { color: var(--text); }
 .standby-home { margin: 18px 0 0; font-family: var(--cond); font-size: 14px; letter-spacing: 1px; }
 .standby-home a { color: #ccc; text-decoration: underline; }
+
+/* ---------- All reviews page, and the link to it on the home page ---------- */
+.reviews-link { align-self: flex-start; color: var(--coral); padding: 6px 0; }
+.reviews-link:hover { text-decoration: underline; }
+.reviews-logo { margin: 0; font-size: clamp(36px, 9vw, 120px); line-height: 1; }
+.review-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 8px; }
+@media (max-width: 640px) { .masthead .reviews-link { order: 6; } }

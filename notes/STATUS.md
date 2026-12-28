@@ -1,0 +1,34 @@
+# Review status
+
+Stages: fact sheet, interview, draft, copy edit, fact check, ready, live.
+
+## Standalone reviews
+
+| Film | Score | Stage | Next step | Last change | Files |
+| --- | --- | --- | --- | --- | --- |
+| *The Further Mis-Adventures of Cliff Booth* | | Interview | Dan answers the interview questions | December 28, 2026 | [review](../reviews/cliff-booth.yaml) |
+
+## Top 20 of 2026
+
+Nos. 7 to 1 aren't released yet. Their text is in [films.yaml](../films.yaml).
+
+| No. | Film | Score | Stage |
+| --- | --- | --- | --- |
+| Bubble | *Clayface* | 73 | Live |
+| 20 | *Mother Mary* | 68 | Live |
+| 19 | *The Housemaid* | 72 | Live |
+| 18 | *Resident Evil* | 67 | Live |
+| 17 | *Idiots* | 73 | Live |
+| 16 | *Insidious: Out of the Further* | 73 | Live |
+| 15 | *I Love Boosters* | 67 | Live |
+| 14 | *Obsession* | 74 | Live |
+| 13 | *I Play Rocky* | 76 | Live |
+| 12 | *Project Hail Mary* | 75 | Live |
+| 11 | *Gail Daughtry and the Celebrity Sex Pass* | 85 | Live |
+| 10 | *Pillion* | 83 | Live |
+| 9 | *Union County* | 84 | Live |
+| 8 | *You Can See Everything* | 85 | Live |
+
+## Change log (newest first)
+
+- December 28, 2026: Status list started.
