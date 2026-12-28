@@ -31,5 +31,6 @@ Nos. 7 to 1 aren't released yet. Their text is in [films.yaml](../films.yaml).
 
 ## Change log (newest first)
 
+- December 28, 2026: Cliff Booth interview started; first impressions recorded.
 - December 28, 2026: Cliff Booth notes added.
 - December 28, 2026: Status list started.

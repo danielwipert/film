@@ -1,7 +1,7 @@
 # The Further Mis-Adventures of Cliff Booth (2026): review notes
 
-- **Status:** Step 2, interview (fact sheet done, waiting on Dan's first answer)
-- **Last change:** 2026-12-28, 6:00 a.m. Central
+- **Status:** Step 2, interview (first notes recorded, score still open)
+- **Last change:** 2026-12-28, 6:25 a.m. Central
 - **Score:** not given yet
 
 "Checked" below means the linked page was opened, unless a line says otherwise.
@@ -85,7 +85,17 @@ None found in a quick search. Paste it here word for word if Dan has one.
 
 ## 4. Dan's thoughts (interview)
 
-*(Empty until Dan talks.)*
+### 1. First impressions (2026-12-28)
+
+> "just some initial notes on cliff, this seems like lesser Tarantino and lesser fincher, the biggest issue I see now is the miscasting of the female love interest Crosby"
+
+**Fact check**
+- *Crosby:* Karen Crosby is the character. Elizabeth Debicki plays her.
+- *Love interest:* Holds up. [ReelViews](https://www.reelviews.net/reelviews/the-further-mis-adventures-of-cliff-booth) calls it the film's "central romantic attachment," and [Variety](https://au.variety.com/2026/film/reviews/the-further-mis-adventures-of-cliff-booth-review-brad-pitt-42758/) describes a frosty mutual attraction that turns kinky.
+- *Lesser Tarantino, lesser Fincher:* Opinion, nothing to correct. Tarantino wrote it and Fincher directed it. Best objection: Nick Newman of The Film Stage calls it Fincher's best in about fifteen years.
+- *Miscasting:* Opinion. Best objection: Brian Tallerico of [RogerEbert.com](https://www.rogerebert.com/reviews/the-further-mis-adventures-of-cliff-booth-quentin-tarantino-david-fincher-brad-pitt-movie-review-2026), who dislikes the film, calls Debicki the "movie MVP by some stretch." James Berardinelli of ReelViews blames the writing: he calls her role underwritten and says she seems to have "lost half her arc."
+
+**Still to ask:** why she feels miscast; the score; which version Dan saw.
 
 ## 5. Facts to watch
 
@@ -95,6 +105,7 @@ None found in a quick search. Paste it here word for word if Dan has one.
 - **Budget:** $200 million is still repeated in the press, including IndieWire. Fincher's own figure is $120 million to $123 million.
 - **Opening number:** $4.16 million is five days; $2.65 million is the weekend alone.
 - **Karen or Kate Crosby:** Netflix says Karen. Variety's review says Kate.
+- **Crosby's job:** Netflix and Variety call her an agent. RogerEbert.com says Charlie's aide, and ReelViews says his assistant.
 - **Cinematographer:** Cronenweth did not replace Messerschmidt on the film. He shot the last four or five days of additional photography.
 - **Real people on screen:** James Stacy, Sam Wanamaker and Sharon Tate were real. Keep claims about them separate from the film's versions.
 - **Quotes:** Requote only from the linked page. The Guardian review (Peter Bradshaw, 4 out of 5 stars per Wikipedia) could not be opened.
