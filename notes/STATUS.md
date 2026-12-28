@@ -31,6 +31,7 @@ Nos. 7 to 1 aren't released yet. Their text is in [films.yaml](../films.yaml).
 
 ## Change log (newest first)
 
+- December 28, 2026: Cliff Booth interview: sections 21 and 22 added; fact sheet corrected (the Verdusco brothers attack Hot Rod, not Cliff).
 - December 28, 2026: Cliff Booth interview: 20 answers so far, gut score 62.
 - December 28, 2026: Cliff Booth interview started; first impressions recorded.
 - December 28, 2026: Cliff Booth notes added.

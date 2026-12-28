@@ -1,7 +1,7 @@
 # The Further Mis-Adventures of Cliff Booth (2026): review notes
 
 - **Status:** Step 2, interview (in progress; gut score given)
-- **Last change:** 2026-12-28, 6:54 a.m. Central
+- **Last change:** 2026-12-28, 7:04 a.m. Central
 - **Score:** 62/100, gut score, not locked
 
 "Checked" below means the linked page was opened, unless a line says otherwise.
@@ -70,7 +70,7 @@ Sources: [Netflix Tudum](https://www.netflix.com/tudum/articles/david-fincher-ne
 
 **Production facts**
 - Tarantino passed on directing it. He told The Hollywood Reporter: "I love this script, but I'm still walking down the same ground I've already walked. It just kind of unenthused me." (Quoted in [RogerEbert.com](https://www.rogerebert.com/reviews/the-further-mis-adventures-of-cliff-booth-quentin-tarantino-david-fincher-brad-pitt-movie-review-2026); original interview not opened)
-- The Cliff and Hot Rod fight was rehearsed for about a month and plays mostly as one shot from a stationary camera, assembled with stunt doubles and motion capture. The final scene took four weeks to shoot (Quartz).
+- The Verdusco brothers' attack on Hot Rod was rehearsed for about a month and plays mostly as one shot from a stationary camera, assembled with stunt doubles and motion capture. (Corrected 2026-12-28: an earlier version wrongly said Cliff fights Hot Rod.) The final scene took four weeks to shoot (Quartz).
 - The poolside lunch was shot on location in La Cañada, then partly refilmed inside a custom LED volume so Fincher could keep the background consistent ([The Playlist](https://theplaylist.net/cliff-booth-david-fincher-erik-messerschmidt-led-volume-cinematography-20261214/)).
 - AI: Fincher has acknowledged using it to clean up dialogue. A mocked shot of two men sitting backwards on a wagon was changed for the Netflix version, which now shows the wagon with no one on it. Neither he nor Netflix has explained the change ([World of Reel](https://www.worldofreel.com/blog/2026/12/23/cliff-booth-is-now-on-netflix-ai-wagon-shot-has-been-quietly-fixed)).
 
@@ -273,7 +273,30 @@ None found in a quick search. Paste it here word for word if Dan has one.
 - *"Ends poorly for him":* Correct. He is shot, burned and loses part of a finger, and the film leaves open whether he lives.
 - *The gap Dan points to is fair:* None of the articles checked gives a stated reason for keeping the money, beyond looking after Gus.
 
-**Still to ask:** what surprised Dan about Caan; a Pitt moment that proves it; what made the tennis and lunch scenes uncinematic; what makes it feel like a Netflix movie; whether answers 1 to 8 still hold; why it's lesser Fincher; which version Dan saw, and on what screen (it matters for a claim about the look).
+### 21. Why a suicide mission? (spoilers) (2026-12-28, after finishing)
+
+> "Yes this whole suicide mission thing which seems like an accurate read, why do a suicide mission? Also knowing cliff is a true war hero who helped liberate the Philippines why would the brothers even push the cash. I could easily see them just write it off for what cliff did for their country"
+
+**Fact check**
+- *War hero in the Philippines:* Correct, and it's in the film. The brothers are Filipino and know Cliff by reputation as an American hero of the Filipino resistance, credited with killing 47 Japanese soldiers. Cliff says he fought with a unit called the Bloody Pigs ([transcript](https://scrapsfromtheloft.com/movies/the-further-mis-adventures-of-cliff-booth-2026-transcript/); [No Film School](https://nofilmschool.com/the-further-misadventures-of-cliff-booth-ending-explained)). "Fought with the Filipino resistance" is closer than "helped liberate."
+- *Would they write it off?* Opinion, and the scene supports it. They doubt him at first, then Fernando thanks him for helping the Filipino people. They still check that Charlie will pay. Cliff tells them the claim is valid and the money is coming, so as far as the transcript shows, he never asks them to drop it. The transcript doesn't label speakers, so check this against the film.
+- *Sharper version of the point:* He shoots them after they've thanked him, when a deal looked possible.
+- *"Suicide mission":* No Film School's phrase. Credit it if used.
+- *Best objection:* Cliff isn't there for the money by then. He wants payback for Hot Rod (Wikipedia; No Film School).
+
+### 22. Cliff and Hot Rod (spoilers) (2026-12-28, after finishing)
+
+Dan asked:
+
+> "How are cliff and hot rod really connected"
+
+**What the sources show**
+- Cliff is a fan. He regularly screens Hot Rod's film *Soul Brothers Die Hard* at the New Beverly, and quotes it in the mid-credits scene ([Wikipedia](https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth)).
+- They appear to meet for the first time on Charlie's set (transcript; speakers mostly unlabeled).
+- The brothers break Hot Rod's knee to scare Charlie, his co-star. Cliff then refuses to deliver the money because he wants revenge for him (Wikipedia).
+- No source checked shows a closer friendship. That supports a criticism that the payback motive is thin, if Dan agrees.
+
+**Still to ask:** whether the payback motive convinced Dan (asked, waiting); what surprised Dan about Caan; a Pitt moment that proves it; what made the tennis and lunch scenes uncinematic; what makes it feel like a Netflix movie; whether answers 1 to 8 still hold; why it's lesser Fincher; which version Dan saw, and on what screen (it matters for a claim about the look).
 
 ## 5. Facts to watch
 
