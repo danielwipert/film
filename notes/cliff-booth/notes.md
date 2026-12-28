@@ -1,8 +1,9 @@
 # The Further Mis-Adventures of Cliff Booth (2026): review notes
 
-- **Status:** Step 2, interview (in progress; gut score given)
-- **Last change:** 2026-12-28, 7:04 a.m. Central
-- **Score:** 62/100, gut score, not locked
+- **Status:** Step 2, interview (nearly done; a few questions left, listed at the end of section 4)
+- **Last change:** 2026-12-28, 9:43 a.m. Central
+- **Notes locked:** No. No drafting until Dan says the notes are locked.
+- **Score:** 55/100 (down from a gut score of 62), Dan's score "right now"
 
 "Checked" below means the linked page was opened, unless a line says otherwise.
 
@@ -296,7 +297,236 @@ Dan asked:
 - The brothers break Hot Rod's knee to scare Charlie, his co-star. Cliff then refuses to deliver the money because he wants revenge for him (Wikipedia).
 - No source checked shows a closer friendship. That supports a criticism that the payback motive is thin, if Dan agrees.
 
-**Still to ask:** whether the payback motive convinced Dan (asked, waiting); what surprised Dan about Caan; a Pitt moment that proves it; what made the tennis and lunch scenes uncinematic; what makes it feel like a Netflix movie; whether answers 1 to 8 still hold; why it's lesser Fincher; which version Dan saw, and on what screen (it matters for a claim about the look).
+### 23. "Cliff says he only does this work for friends" (spoilers) (2026-12-28, after finishing)
+
+Asked whether the film earned the payback motive, Dan said:
+
+> "Yeah I just don't get it, cliff says he only does this work for friends. Caan isn't a friend so why risk his life just for cash?"
+
+**Fact check**
+- *Only for friends:* Correct. Cliff tells Charlie: "Anything I've done, I've done for friends, and we ain't friends, so good luck" ([transcript](https://scrapsfromtheloft.com/movies/the-further-mis-adventures-of-cliff-booth-2026-transcript/); check the wording against the film before quoting).
+- *Not a friend:* Correct. Cliff says so twice, and later tells Charlie "don't ever call me again."
+- *"Just for cash":* Needs a fix. Cliff turns Charlie down until he hears Toni is the target, and [ReelViews](https://www.reelviews.net/reelviews/the-further-mis-adventures-of-cliff-booth) says he gets involved largely because of their shared past. By the final fight he has quit on Charlie. The film's stated motives are Toni and Hot Rod, so the stronger complaint is that neither one feels like enough.
+
+### 24. Why it's lesser Fincher (2026-12-28, after finishing)
+
+> "Yeah, I think like the big issue is that it just doesn't not have the kinetic energy or the pop of his best work like I'm thinking like fight club seven social network it's almost like he's gotten bored with filmmaking or something. I don't know if that's true or not, but I'm just I'm just not seeing the pop on screen at all that I used to have could also been getting older. You know I haven't really been impressed with much of anything. He's done for a long time. Maybe we can walk through the last few films and I can give you my opinion on them and see see where I land with venture these days I didn't like the killer that I was born. I didn't like the hitman movie well walk-through the movie and see what you've done."
+
+(Dictated. "venture" is read as "Fincher." "the killer that I was born" is read as "*The Killer*, I was bored," and "the hitman movie" as the same film. Dan to confirm.)
+
+**Fact check**
+- *Fight Club, Seven, The Social Network:* All Fincher's: *Seven* (1995), *Fight Club* (1999), *The Social Network* (2010) ([filmography](https://en.wikipedia.org/wiki/David_Fincher_filmography)).
+- *"Bored with filmmaking" and "getting older":* **Sensitive: a living person's state of mind.** Dan says he doesn't know if it's true, so the review should frame it as how the film comes across ("it plays like...").
+- *What Fincher has said:* He is 64. He told The Ringer's *The Big Picture* podcast, "In all seriousness, I could see this being my last movie." He also reportedly said he has less patience than he used to and no longer wants to work more than 10 hours a day ([Yelzkizi](https://yelzkizi.org/david-fincher-says-the-further-mis-adventures-of-cliff-booth-may-be-his-final-movie/)). Check the quote against the podcast before using it.
+- *Pattern worth noting:* His last three features, *Mank*, *The Killer* and this one, are all Netflix films. That ties back to section 10.
+- *Best objection:* Nick Newman of The Film Stage calls this his best in about fifteen years.
+
+### 25. Dan on David Fincher (spoken, 2026-12-28)
+
+*Dan is talking this through out loud. Thoughts are grouped by theme, in Dan's words. Speech recognition may have misheard some of them.*
+
+#### Where Dan stands: a longtime fan (state this clearly in the review)
+
+> "I would say that David Fincher is one of my favorite directors, specifically films like Seven, The Game, Fight Club is probably in my top 10 films all time. So obviously, I have a strong [...] affinity for David Fincher. So let's make sure that that is clearly stated."
+
+**Fact check**
+- All three are Fincher's: *Seven* (1995), *The Game* (1997), *Fight Club* (1999).
+- *For the draft:* The disappointment in this review comes from a fan. Say so early.
+
+#### The frame: a fan who hasn't loved one in 16 years
+
+> "I'm thinking The Social Network is probably the last film that I just adored, and I love it. I already said it's one of my favorite films. But since then, it's been what 16 years now. Since that movie came out. And I really have not connected with what Fincher has been doing since then. Which I think is fascinating to me because it's sort of like, you would think somebody that I adore and love so much with films like Fight Club and Seven and all that, I would absolutely love most of their work, but that's just not the case right now."
+
+> "And so, yeah, that's how I'm approaching Cliff Booth. It's sort of like, hey, I used to love this director. But he hasn't done much lately that I've really liked in the last 16 years."
+
+- *16 years:* Correct (2010 to 2026).
+- *Keep it exact:* Dan does like *Dragon Tattoo* ("very good") and partly likes *Mindhunter*, and hasn't seen *Mank*. So write "hasn't adored one since" or "not much," never "nothing."
+
+#### Ups and downs
+
+> "So I think that like any filmmaker, he has some ups and downs. Even the best filmmakers have ups and downs. And I think Panic Room I didn't love. I didn't think it was very good. I very much disliked The Curious Case of Benjamin Button. I think it's borderline unwatchably bad. But then obviously he does like a masterstroke or masterpiece with Social Network. So he is very up and down, up and down."
+
+- *Order:* Correct. *Panic Room* (2002), *Zodiac* (2007), *Benjamin Button* (2008), then *The Social Network* (2010).
+- *Worth noting:* *Benjamin Button* also stars Brad Pitt. *Cliff Booth* is the fourth Fincher and Pitt film, after *Seven*, *Fight Club* and *Benjamin Button*. Dan loves two of the first three.
+
+#### The peak: *The Social Network* (2010)
+
+> "Social Network is also one of my favorite films. Maybe not top 10, but definitely pushing top 50, top 100 all time. I've seen that movie at least 15 times. I saw it 3 times when it came out in the theater. Almost like a life-changing film for me. And that was like I probably Fincher at the top of the absolute top of his game. While like Fight Club and The Game and Seven are more raw and more punk, Social Network has this refinement to it that is just beautiful. It's a beautiful, beautiful film. And so that's how I'm approaching Fincher with this Cliff Booth movie."
+
+- *For the draft:* "Raw and punk" against "refinement" is Dan's own frame for good Fincher. This is the bar *Cliff Booth* is measured against.
+
+#### The recurring problem: amazing technique, but it doesn't always work
+
+> "There's a lots to love about it, but that's like very typical of Fincher. In that, there's the technical feat, the technical aspects of his films are almost universally amazing. But sometimes, they just don't work for whatever reason. Story, acting, production, studio stuff, right?"
+
+- *For the draft:* This may be the thread that links his filmography to *Cliff Booth*. It also needs squaring with section 8, where Dan calls this film's look "muted and muddled."
+
+#### Where Dan starts to disconnect: *Zodiac* (2007)
+
+> "I think Zodiac is the one where I start to stop connecting as deeply with. His films. I've rewatched that a few times. Zodiac is definitely one of those. Oh, hey, it's this underappreciated film. It's very much a film bro, film cinephile bro, letterbox person film. I don't love it. I think it's deeply flawed. And I don't think it's a very super successful film."
+
+> "So Zodiac's probably the first one where I'm like, huh, this has the elements of being amazing, but it's not connecting with me."
+
+**Fact check** ([Wikipedia](https://en.wikipedia.org/wiki/Zodiac_(film)))
+- *"Not a very super successful film":* True at the box office: about $84.7 million worldwide on a reported budget of $65 million to $85 million. If Dan means artistically, that's opinion.
+- *"Underappreciated":* That was its reputation, but it's hard to call it that now. It ranked 12th in the BBC's 2016 critics' poll of the century's best films and 19th on The New York Times' 2025 list. "The one cinephiles champion" is safer.
+- *"Studio stuff":* Paramount wanted *Zodiac* shorter, but Fincher had final cut and made the trims himself. Don't blame the studio for this one.
+- *Timeline to watch:* *The Social Network* (2010), one of Dan's favorites, came after *Zodiac*. So the story is uneven, not a straight decline.
+
+#### The turning point: *Gone Girl* (2014)
+
+> "And, yeah, and that sort of souring of my connection to him and love of his work has continued. I really think, well, Zodiac was the precursor to the sort of distancing between uh, my affinity for his films. I really think it was Gone Girl that solidified it. For a lot of reasons. I mean, one, I couldn't figure out why he was choosing to film a book like that. I mean, that's like airport fiction. It's like a page turner. It's not super literary. I'm sure it's a fun read, but like it's just not what I consider like really really good literature. So I was confused as to why he decided to film that movie."
+
+> "The funny part is I've seen Gone Girl probably about 20 times. Because I find it such a fascinating film. To me, it is such a bizarre juxtaposition of a filmmaker who is so good, so [...] deft [...] At filmmaking, at creating kinetic action without guns going off, with just people talking, with just scene setting. A brilliant filmmaker that we saw in Fight Club and Seven and The Game. But in Gone Girl, that's juxtaposed, all that mastery is juxtaposed with this absolutely trash story. That is not super interesting, realistic, in depth, or insightful."
+
+> "And so I use that as sort of the real true turning point in his career, where Fincher was more about being able to just make movies and not really caring all that much about source material."
+
+**Fact check** ([*Gone Girl*](https://en.wikipedia.org/wiki/Gone_Girl_(film)), [*Dragon Tattoo*](https://en.wikipedia.org/wiki/The_Girl_with_the_Dragon_Tattoo_(2011_film)))
+- *The book:* Gillian Flynn's 2012 novel. Flynn also wrote the screenplay, so "trash story" lands on the same writer twice.
+- *"Airport fiction" and "trash story":* Opinion. "Airport fiction" is also Dan's own term in the review spec (propulsion without character).
+- *Turning point:* One snag. *The Girl with the Dragon Tattoo* (2011) came first, and it was also a hit thriller novel. Dan needs a line on why *Gone Girl* is the turn and not that one.
+- *"Not really caring about source material":* **Sensitive: claims to know a living person's motives.** Write it as how the choices look.
+- *Best objection:* It was his biggest hit ($370.9 million worldwide), reviews were strong (88% on Rotten Tomatoes), and Rosamund Pike got an Oscar nomination.
+- *Links to Cliff Booth:* "Kinetic action [...] with just people talking" is what Dan says is missing from the tennis and lunch scenes (section 12) and from this film's "pop" (section 24). "Dime store noir" (section 6) echoes "airport fiction."
+
+#### *The Girl with the Dragon Tattoo* (2011): a good one
+
+> "I've saw Girl with the Dragon Tattoo is very good, really good adaptation."
+
+> "The Girl with the Dragon Tattoo. I don't know very well." (said later)
+
+- *To settle with Dan:* Which film is the turning point? Dan first said *Gone Girl* was "the real true turning point," then floated *Dragon Tattoo*, then landed on *The Social Network* as the last one loved. These fit together as: last great one (*The Social Network*), then the break (*Gone Girl*).
+- *This sharpens the Gone Girl point:* It's also a hit thriller novel, and Dan likes it. So the problem isn't that Fincher films page-turners; it's what Dan thinks of this particular story. Ask what makes one work and not the other.
+
+#### *Mindhunter* (2017 to 2019): style over storytelling
+
+> "I liked Mindhunter. Okay, I think the style was phenomenal. I think the storytelling was actually quite poor. Very, very dour. And overly cynical."
+
+- Same pattern as *Zodiac*: great technique, weaker story.
+- Fincher directed 7 episodes and was an executive producer, so the storytelling isn't his alone.
+
+#### More on *Zodiac*
+
+> "Zodiac is another one, very highly regarded in the film community. I don't love it. I think it's bordering on being really, really good, but it doesn't get there."
+
+- "Very highly regarded" is correct, and is a better way to put it than "underappreciated."
+
+#### The big miss: *The Killer* (2023)
+
+> "I did watch The Killer. I thought it was very boring and poor. Not a bad film per se, but certainly very, very mid. And when you have a very mid film coming from a filmmaker like Fincher, who has Michael Fassbender as his star, it just seems like a real big miss to me."
+
+**Fact check** ([Wikipedia](https://en.wikipedia.org/wiki/The_Killer_(2023_film)))
+- *Fassbender as the star:* Correct. He plays an unnamed hitman. This also confirms *The Killer* and "the hitman movie" in section 24 are the same film.
+- *Best objection:* Critics mostly liked it: 85% on Rotten Tomatoes and 73 on Metacritic.
+- *Useful link:* Andrew Kevin Walker, who wrote *Seven*, wrote the script. The same writer and director made one of Dan's favorites.
+
+#### Is it the Netflix deal?
+
+> "And, that kind of leads into this. And maybe this is him and his deal with Netflix. Can you remind me of what his deal with Netflix was? And I think it's over now."
+
+**Fact check**
+- *The deal:* An exclusive deal signed in 2020. Its features are *Mank*, *The Killer* and *Cliff Booth* ([FanBolt](https://www.fanbolt.com/182669/david-fincher-exits-netflix-exclusive-deal-ahead-of-the-further-mis-adventures-of-cliff-booth-release/)). He worked with Netflix before that, on *House of Cards* and *Mindhunter*.
+- *Is it over?* He isn't renewing, but sources disagree on the end date. September reports say it runs out in 2027 ([TheWrap](https://www.thewrap.com/industry-news/business/david-fincher-exits-netflix-deal/)). Fincher is quoted as saying it was an eight-year contract that ended in October ([Far Out](https://faroutmagazine.co.uk/david-fincher-clarifies-netflix-exit/), citing Cinemania). Safe wording: "he is not renewing his Netflix deal."
+- *Best objection to blaming Netflix:* Fincher calls it "the best experience I've ever had" and says it was easier than working with the big studios (Far Out).
+- *Supports "running out of steam":* His stated reason for not renewing is "I feel like I need to take some time off" (Far Out). Check against the original interview before quoting.
+
+#### Recent Fincher, film by film
+- *Gone Girl* (2014): done, see above
+- Not mentioned yet: *Alien 3* (1992)
+- *Panic Room* (2002) and *The Curious Case of Benjamin Button* (2008): done, see "Ups and downs"
+- *The Girl with the Dragon Tattoo* (2011): done, see above
+- *Mindhunter* (Netflix series, 2017 to 2019; he directed 7 episodes): done, see above
+- *Mank* (2020): Dan hasn't seen it ("I haven't seen Mank, so I can't comment on it"). The review shouldn't judge it, or make claims about all of his recent films.
+- *The Killer* (2023): done, see above
+
+#### Artists move on
+
+Heard on the call just before Dan's next message. Speech recognition, so confirm the wording with Dan:
+
+> "this happens with artists where it's like you have a deep connection with a certain period of their work, but they end up changing or they end up evolving and they end up going a different direction. And you start to disconnect. This happens all the time with me in music. And so it's not that abnormal that I don't really like a lot of his more recent work. He's just gone in a different direction than like I'm interested in."
+
+- This is a gentler explanation than "bored" (section 24), and it avoids guessing at Fincher's state of mind.
+
+### 26. Loving the first film, and nervous about this one (spoken, 2026-12-28)
+
+> "I will say, Once Upon a Time in Hollywood, I absolutely adore. [...] It's a phenomenal film, unbelievably done. Just gorgeous, beautiful through and through. Truly, truly, what Scorsese would say is pure cinema. You sit down and watch Once Upon a Time in Hollywood, every single scene captures you. There's maybe one or two scenes that are misses in that film. The rest are like grand slam home runs. Every single one."
+
+> "So excited about maybe the potential of going back to that. But I was very concerned that Fincher was signing on to work with Tarantino, it sounds like a dream team, right? But I was a little bit nervous because it's like, is there enough of a film or enough character here of Cliff Booth to really do his own feature film?"
+
+Dan asked:
+
+> "Was this movie a novel first? Is this Tarantino's novel, about Once Upon a Time in Hollywood, or is this something brand new?"
+
+**Fact check**
+- *Novel first?* No. It's an original screenplay. Tarantino's 2021 novel retells the first film. His novel of this one came out December 8, 2026, after the November 16 premiere. Karen's speech and the derby were carried over from *The Movie Critic* (section 15).
+- *"What Scorsese would say is pure cinema":* Not found as a Scorsese quote. It may be the ["Absolute Cinema" meme](https://knowyourmeme.com/memes/absolute-cinema), which uses his picture. "Would say" keeps it safe as a joke, but don't print it as something he said.
+- *"Grand slam home runs":* A baseball metaphor, so it stays (spec, section 6).
+- *Small tension:* "Literally ever scene" (section 14) against "maybe one or two scenes that are misses" here. Use the second; it's more believable.
+
+### 27. Is there enough of Cliff for his own film? (spoken, 2026-12-28)
+
+> "Yeah, so I think that like ultimately I was wrong about there not being enough character. I think there's more than enough character here. To fill an entire film. I loved the scenes with him in Once Upon a Time in Hollywood. I mean, they're hypnotic and beautiful and wonderful. You sit there and you just want to be there with him or be him. You know, truly like a high point of what cinema is all about."
+
+> "But for some reason, that doesn't translate at all in the new movie."
+
+> "And I think that has a lot to do with Fincher. I think Tarantino was able to make Cliff pop on screen. Just truly pop. And he just doesn't as much here."
+
+A longer first answer, heard on the call just before (speech recognition; confirm the wording with Dan):
+
+> "I was wrong. I was 100% wrong. That's the weird paradox of this film. Because, watching Cliff in Once Upon a Time was so hypnotic. Those scenes of him driving through the night in Los Angeles, going home, feeding his dog, I don't know. [...] I could watch a movie with Brad Pitt playing Cliff 2 hours. I could watch multiple movies. I could watch a whole TV series of him just living his life. Because it's just like a fascinating sort of world that he lives in. And a character that he inhabits. Truly like a unique and one of the more interesting characters I've seen in film in a long time. So that's not the problem here. It's not the problem that there wasn't enough of the character to expand or explore. I think it's what Tarantino chose to explore here with him that sort of just seemed sort of muted and boring and flaccid. Which is bizarre."
+
+- *Fact check:* Opinion throughout. The driving-home and dog-feeding scenes are in the first film.
+- *Square this with section 16:* There Dan says Pitt "continues that same vibe" and carries the film. So Pitt's performance carries over, but the spell of those scenes doesn't.
+- *Who gets the blame:* The longer answer blames what Tarantino chose to explore (the script). This one blames Fincher (the directing). Both can be true, but the review should say which matters more.
+- *For the draft:* "The weird paradox of this film" could be the spine of the review: a great character, played by the right actor, in the wrong story. It also answers section 18, about how so much talent made something so middling.
+- *Links:* The slice-of-life half (section 7) is the part Dan would have watched for hours.
+
+### 28. What made Cliff pop: Tarantino's approach vs. Fincher's (spoken, 2026-12-28)
+
+> "I think ultimately, you know, now that you say that, like what did make it pop, it was the color, it was the color grading, it was the lighting. It was Brad Pitt's presence on screen. But it was also, I think, the thing that really made it interesting and really made it work for me Once Upon a Time in Hollywood is Tarantino did such a good job with world building and the production design. That we just feel like we're in that space. We feel like we're in the late 60s in Los Angeles. Right? It felt lived in. It felt like we were there with him and in addition, that allowed Tarantino to do these very long, languishing shots. The entire movie is like that. Where it just feels like the camera, it's almost as if the camera disappears. Right? He stays with the characters. He focuses on them for so long and lets them do their thing. That it does feel like you're no longer watching a movie, but you're watching somebody's life."
+
+> "And I think that is one of the main differences here between Fincher's approach and Tarantino's approach. Is that Fincher goes for a more kinetic, that's what he's known for, he's known for these quick edits. He's, remember, he came from music videos, right? He's definitely of that Gen X, music video era. Like him and Michael Bay come to mind."
+
+**Fact check**
+- *Production design:* Dan is in good company. Barbara Ling was the production designer, and the film won the Oscar for it. Tarantino wanted 1969 Los Angeles rebuilt without computer imagery, though the film still used more than 75 digital effects shots ([Wikipedia](https://en.wikipedia.org/wiki/Once_Upon_a_Time_in_Hollywood)).
+- *Came from music videos, with Michael Bay:* Correct. Fincher co-founded Propaganda Films in 1986, and Bay also directed there ([Wikipedia](https://en.wikipedia.org/wiki/Propaganda_Films)).
+- *"Gen X":* Fincher was born in 1962, just before the usual Gen X start of 1965. Write "MTV era."
+- *"Languishing shots":* Dan probably means "languid" or "lingering." "Languishing" means wasting away. Confirm.
+- *Best objection:* Adam Nayman of The Ringer calls Fincher's direction here among the "loosest and most relaxed" of his career, so critics may not see this film as fast.
+- *To settle:* Section 24 says this film lacks Fincher's kinetic energy. This says kinetic is the wrong approach for Cliff. Asked Dan which it is.
+
+### 29. Two people talking in a room (spoken, 2026-12-28)
+
+> "but yeah, I think it's just sort of like the styles are so different. You know, we can point out like the opening scene of Inglorious Bastards and how riveting that scene is. I think it's the opening scene. With Christoph Waltz in the small house, sort of visiting, but also interrogating this person. Um, like it's just two people talking in a room, but Tarantino makes it into this almost biblical level drama. And that's what Tarantino is so good at. He's good at just having people in a scene, and he has such a deep and a dynamic cinematic skill and knowledge and vernacular that he makes those scenes pop."
+
+> "But here, Fincher, for whatever reason, just struggles to make such a fascinating character. In a fascinating time, in what could have been a fascinating story. Nothing seems to pop. It just sort of lands flat over and over and over again."
+
+**Fact check**
+- *The scene:* Correct. It opens *Inglourious Basterds* (2009; note the film's spelling). Waltz plays Hans Landa, questioning a French dairy farmer in his house. (From general knowledge; confirm in the full fact check.)
+- *Best use:* Set it against Karen's speech at the tennis club (section 12). Both are people talking at a table.
+- *Best objection:* Tarantino wrote both scenes, so the difference has to be the directing. That helps Dan's case against Fincher. But Dan also praised Fincher for "creating kinetic action [...] with just people talking" (section 25), so he can do it and doesn't here.
+- *"Struggles":* Keep it about what's on screen, not the man.
+
+### 30. The score drops to 55 (spoken, 2026-12-28)
+
+> "I'm gonna drop it. I'm dropping it. I'm dropping it down to 55. Now that I've sort of thought about it a little bit more, I'm thinking about my letterbox translation. A 55 would be between, on the border of 2.5 to 3 stars, and I'm not really sure which one I'm going to give it. I might bump it down to 2.5 stars on letterbox, but we can go with 55 right now as the score. Just because of the people involved."
+
+> "It's like this is Fincher, this is Tarantino. These are two of some of the best filmmakers of this generation or whatever era. And this is both the story and the directions are swing and a miss."
+
+- *Replaces* the gut score of 62 in section 11.
+- *Star math:* Correct. 2.5 stars is 50 and 3 stars is 60. The Letterboxd rating is still open.
+- *Settles who gets the blame (section 27):* Both. The story and the directing.
+- *"Swing and a miss":* A baseball metaphor, so it stays (spec, section 6). It answers the "grand slam home runs" of the first film (section 26), and could be the closing line or the standfirst.
+
+**Still to ask, most useful first:**
+1. Do answers 1 to 8 still hold now that Dan has seen the whole film?
+2. Was *Cliff Booth* seen on Netflix or in IMAX, and on what screen? (It matters for "muted and muddled.")
+3. Is the film too kinetic for Cliff, or stuck in between? (Partly answered: "lands flat.")
+4. What should a Cliff Booth film have been about?
+5. What made the tennis and lunch scenes uncinematic, and is that the "Netflix movie" feeling?
+6. Which Pitt moment proves he carries the film, and what surprised Dan about Caan?
+7. Does Toni count as reason enough for Cliff to risk his life?
+8. Which film is Fincher's turning point, and why does *Dragon Tattoo* work when *Gone Girl* doesn't?
 
 ## 5. Facts to watch
 
