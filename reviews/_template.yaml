@@ -1,0 +1,33 @@
+# Template for a new review. Copy this file and give the copy a short name.
+#
+# How to use this file:
+#   1. The file name is the web address: reviews/cliff-booth.yaml -> film.danielwipert.com/reviews/cliff-booth/
+#   2. Fill in title and year (the first premiere, festivals included).
+#   3. The "Fill film facts from TMDB" button fills the facts and the still.
+#   4. Paste the finished review under "essay: |" with a blank line between
+#      paragraphs. Keep the two-space indent. "## " starts a section heading.
+#   5. When it's ready to publish, set reviewed to today's date and live to true.
+# Anything in [square brackets] is a placeholder. A review can't go live until
+# title, year, reviewed, standfirst and essay are filled in.
+
+live: false                     # true = on the site. false = not on the site (but still readable on GitHub).
+reviewed: "[YYYY-MM-DD]"        # the date you publish; the newest review shows first
+title: "[Film title]"
+year: "[Year]"
+letterboxd_url: ""
+director: "[Director]"
+country: "[Country]"
+runtime: 0
+language: "[Language]"
+writers: "[Writers]"
+stars: "[Stars]"
+cinematographer: "[Cinematographer]"
+production: "[Production]"
+distributor: "[Distributor]"
+trailer_url: ""
+where_to_watch: []
+ink: ""                         # optional: Tomato, Mustard, Teal, Cobalt, Plum, Olive, Rust, Harbor, Rose or Forest
+standfirst: "[One sentence that sums up the review]"
+pull_quote: ""
+essay: |
+  [Review goes here]

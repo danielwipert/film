@@ -1,4 +1,4 @@
-"""Build the Top 20 Films site.
+"""Build the film site: the Top 20 list, plus standalone reviews.
 
 What this script does, step by step:
   1. Reads every film from films.yaml.
@@ -6,7 +6,8 @@ What this script does, step by step:
   3. Checks each live film has the fields its page needs.
   4. Turns each film's still into a halftone print in its ink (see halftone.py).
   5. Fills in the HTML templates (in the templates/ folder) with that data.
-  6. Writes the finished website into the _site/ folder.
+  6. Does the same for each standalone review in the reviews/ folder.
+  7. Writes the finished website into the _site/ folder.
 
 Run it from this folder with:
     python build.py
@@ -26,6 +27,7 @@ from sharecard import make_film_card, make_home_card
 
 ROOT = Path(__file__).parent
 DATA_FILE = ROOT / "films.yaml"
+REVIEWS_DIR = ROOT / "reviews"      # one file per standalone review
 TEMPLATES = ROOT / "templates"
 STATIC = ROOT / "static"
 OUTPUT = ROOT / "_site"
@@ -75,6 +77,57 @@ def load_data():
         data = yaml.safe_load(f)
     films = sorted(data.get("films") or [], key=lambda f: f["rank"], reverse=True)
     return data["site"], films
+
+
+def load_reviews():
+    """Read the standalone reviews: one .yaml file each in reviews/.
+    The file name is the web address: cliff-booth.yaml -> /reviews/cliff-booth/.
+    Files starting with "_" (like _template.yaml) are skipped.
+    Returns them newest first, by their "reviewed" date."""
+    reviews = []
+    for path in sorted(REVIEWS_DIR.glob("*.yaml")):
+        if path.name.startswith("_"):
+            continue
+        with open(path, encoding="utf-8") as f:
+            review = yaml.safe_load(f) or {}
+        review["slug"] = path.stem
+        review["standalone"] = True
+        reviews.append(review)
+    return sorted(reviews, key=lambda r: str(r.get("reviewed") or ""), reverse=True)
+
+
+def live_reviews(reviews):
+    """Only reviews that say "live: true". The rest are left out completely."""
+    return [r for r in reviews if r.get("live") is True]
+
+
+def check_reviews(reviews, films):
+    """Stop with a clear message if a live review isn't ready to publish."""
+    problems = []
+    film_slugs = {f["slug"] for f in films}
+    ink_names = [k["name"] for k in INKS]
+    for review in reviews:
+        name = f"reviews/{review['slug']}.yaml"
+        for field in ["title", "year", "reviewed", "standfirst", "essay"]:
+            if is_placeholder(review.get(field)):
+                problems.append(f"{name} is missing '{field}'")
+        if review.get("ink") and review["ink"] not in ink_names:
+            problems.append(f"{name} has an unknown ink. Pick one of: {', '.join(ink_names)}")
+        if review["slug"] in film_slugs:
+            problems.append(f"{name} has the same name as a film in films.yaml. Rename the file")
+        if review.get("still") and not (STATIC / review["still"]).exists():
+            problems.append(f"{name} still not found: static/{review['still']}")
+    if problems:
+        raise SystemExit("Some reviews need fixing:\n  - " + "\n  - ".join(problems))
+
+
+def ink_for_review(review):
+    """The ink named in the review's file, or one picked from its file name
+    (so it stays the same however many reviews you add)."""
+    for ink in INKS:
+        if ink["name"] == review.get("ink"):
+            return ink
+    return INKS[int(hashlib.md5(review["slug"].encode()).hexdigest(), 16) % len(INKS)]
 
 
 def live_films(site, films):
@@ -152,38 +205,53 @@ def essay_blocks(essay):
     return blocks
 
 
+def add_text(film):
+    """Curly quotes, essay blocks, fact line and credits: the same for every film page."""
+    for field in TEXT_FIELDS:
+        film[field] = smart_quotes(film.get(field))
+    film["blocks"] = essay_blocks(film["essay"])
+    # The Cinematheque-style fact line: "USA 2026 · Dir. Name · 112 min. · English"
+    parts = []
+    if not is_placeholder(film.get("country")):
+        parts.append(f"{film['country']} {film['year']}")
+    else:
+        parts.append(str(film["year"]))
+    if not is_placeholder(film.get("director")):
+        parts.append(f"Dir. {film['director']}")
+    if film.get("runtime"):
+        parts.append(f"{film['runtime']} min.")
+    if not is_placeholder(film.get("language")):
+        parts.append(film["language"])
+    film["fact_line"] = " · ".join(parts)
+    film["credits"] = [
+        (label, film.get(key)) for label, key in [
+            ("Director", "director"), ("Writer", "writers"), ("Starring", "stars"),
+            ("Cinematography", "cinematographer"), ("Production", "production"),
+            ("Distributor", "distributor"),
+        ] if not is_placeholder(film.get(key))
+    ]
+
+
+def add_review_extras(reviews):
+    """The same as add_extras, for standalone reviews: no rank, no next film."""
+    for review in reviews:
+        review["ink"] = ink_for_review(review)
+        review["bubble"] = False
+        review["url"] = f"reviews/{review['slug']}/"
+        review["label"] = "Review"
+        add_text(review)
+
+
 def add_extras(site, films):
     """Add the things templates need that aren't typed in by hand."""
     size = site["list_size"]
     for film in films:
-        for field in TEXT_FIELDS:
-            film[field] = smart_quotes(film.get(field))
         film["ink"] = ink_for(film["rank"], size)
         film["bubble"] = is_bubble(film, size)
         # Bubble films get an address by name, so it never changes if more films move.
         film["url"] = f"film/bubble/{film['slug']}/" if film["bubble"] else f"film/{film['rank']}/"
         film["label"] = BUBBLE_LABEL if film["bubble"] else f"No. {film['rank']}"
-        film["blocks"] = essay_blocks(film["essay"])
-        # The Cinematheque-style fact line: "USA 2026 · Dir. Name · 112 min. · English"
-        parts = []
-        if not is_placeholder(film.get("country")):
-            parts.append(f"{film['country']} {film['year']}")
-        else:
-            parts.append(str(film["year"]))
-        if not is_placeholder(film.get("director")):
-            parts.append(f"Dir. {film['director']}")
-        if film.get("runtime"):
-            parts.append(f"{film['runtime']} min.")
-        if not is_placeholder(film.get("language")):
-            parts.append(film["language"])
-        film["fact_line"] = " · ".join(parts)
-        film["credits"] = [
-            (label, film.get(key)) for label, key in [
-                ("Director", "director"), ("Writer", "writers"), ("Starring", "stars"),
-                ("Cinematography", "cinematographer"), ("Production", "production"),
-                ("Distributor", "distributor"),
-            ] if not is_placeholder(film.get(key))
-        ]
+        add_text(film)
     for i, film in enumerate(films):
         film["prev"] = films[i - 1] if i > 0 else None          # higher rank number
         film["next"] = films[i + 1] if i < len(films) - 1 else None  # closer to No. 1
@@ -233,12 +301,17 @@ def remove_hidden_stills(films):
 
 
 def make_share_cards(site, films):
-    """Draw the link-preview pictures: one for the home page, one per live film."""
+    """Draw the link-preview pictures: one for the home page, one per live film or review."""
     out_dir = OUTPUT / "static" / "img" / "share"
     make_home_card(site, INKS, out_dir / "home.png", SHARE_CACHE)
     for film in films:
         still = STATIC / film["still"] if film.get("still") else None
-        name = f"film-bubble-{film['slug']}.png" if film["bubble"] else f"film-{film['rank']}-{film['slug']}.png"
+        if film.get("standalone"):
+            name = f"review-{film['slug']}.png"
+        elif film["bubble"]:
+            name = f"film-bubble-{film['slug']}.png"
+        else:
+            name = f"film-{film['rank']}-{film['slug']}.png"
         make_film_card(film, site, still, out_dir / name, SHARE_CACHE)
         film["share_img"] = f"static/img/share/{name}"
 
@@ -266,6 +339,11 @@ def build():
     films = live_films(site, all_films)
     check_films(films)
     add_extras(site, films)
+    all_reviews = load_reviews()
+    reviews = live_reviews(all_reviews)
+    check_reviews(reviews, all_films)
+    add_review_extras(reviews)
+    pages = films + reviews          # everything that gets its own page
 
     env = Environment(loader=FileSystemLoader(TEMPLATES), autoescape=select_autoescape(["html"]))
     env.globals["css_version"] = hashlib.md5((STATIC / "css" / "site.css").read_bytes()).hexdigest()[:8]
@@ -276,9 +354,9 @@ def build():
         shutil.rmtree(OUTPUT)
     OUTPUT.mkdir()
     shutil.copytree(STATIC, OUTPUT / "static")
-    remove_hidden_stills(films)
-    make_stills(films)
-    make_share_cards(site, films)
+    remove_hidden_stills(pages)
+    make_stills(pages)
+    make_share_cards(site, pages)
 
     # Home page.
     slots = make_slots(site, films)
@@ -291,14 +369,21 @@ def build():
     (OUTPUT / "index.html").write_text(html, encoding="utf-8")
 
     # One page per film, at _site/film/<rank>/index.html
-    # (bubble films at _site/film/bubble/<slug>/index.html).
+    # (bubble films at _site/film/bubble/<slug>/index.html,
+    # standalone reviews at _site/reviews/<slug>/index.html).
     template = env.get_template("film.html")
-    for film in films:
+    for film in pages:
         page_dir = OUTPUT / film["url"]
         page_dir.mkdir(parents=True)
         root = "../" * film["url"].strip("/").count("/") + "../"
         html = template.render(site=site, film=film, total=site["list_size"], root=root)
         (page_dir / "index.html").write_text(html, encoding="utf-8")
+
+    # The page that lists every review: standalone ones first, then the Top 20.
+    html = env.get_template("reviews.html").render(
+        site=site, reviews=reviews, films=films, total=site["list_size"], root="../")
+    (OUTPUT / "reviews").mkdir(exist_ok=True)
+    (OUTPUT / "reviews" / "index.html").write_text(html, encoding="utf-8")
 
     # "Page not found" page. GitHub Pages shows it for any missing address,
     # so its links start from the top of the site.
@@ -324,6 +409,7 @@ def build():
                 print(f"  Live: No. {ranked[0]['rank']} down to No. {ranked[-1]['rank']}. The rest show as Coming soon.")
     else:
         print("  Nothing live yet: every film shows as Coming soon.")
+    print(f"  Standalone reviews: {len(reviews)} live, {len(all_reviews) - len(reviews)} not live yet")
     print("  Still to write:")
     report_missing(all_films)
 
@@ -333,10 +419,13 @@ if __name__ == "__main__":
 
     parser = argparse.ArgumentParser(description="Build the Top 20 Films site.")
     parser.add_argument("--data", help="use a different films file (for testing)")
+    parser.add_argument("--reviews", help="use a different reviews folder (for testing)")
     parser.add_argument("--out", help="write the site to a different folder (for testing)")
     args = parser.parse_args()
     if args.data:
         DATA_FILE = Path(args.data)
+    if args.reviews:
+        REVIEWS_DIR = Path(args.reviews)
     if args.out:
         OUTPUT = Path(args.out)
     build()

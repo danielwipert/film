@@ -1,6 +1,6 @@
-# Top 20 Films of 2026
+# Film reviews, and the Top 20 Films of 2026
 
-Daniel Wipert's top 20 films of the year, at **film.danielwipert.com**.
+All of Daniel Wipert's film reviews, at **film.danielwipert.com**. The home page is his top 20 films of the year; `/reviews/` lists every review.
 Home page = a New Beverly-style cinema calendar. Each film page = a Sight & Sound-style program note.
 Built the same way as Uncharted Tracks (the songs site).
 
@@ -12,7 +12,9 @@ Built the same way as Uncharted Tracks (the songs site).
 | File / folder | What it is |
 | --- | --- |
 | `films.yaml` | All the content: every film, its facts and your essay. This is the file you edit most. |
-| `build.py` | The Python script that turns `films.yaml` into web pages. |
+| `reviews/` | Standalone reviews, one file per film. `_template.yaml` is the blank one to copy. |
+| `notes/` | Interview notes, drafts and `STATUS.md`, the list of where every review stands. Not on the website, but readable on GitHub. |
+| `build.py` | The Python script that turns `films.yaml` and `reviews/` into web pages. |
 | `halftone.py` | Turns each film still into a dot pattern in that film's ink. Tweak the look in `RECIPE` at the top. |
 | `sharecard.py` | Draws the link-preview pictures (1200 × 630): one for the home page, one per live film. |
 | `fonts/` | Font files `sharecard.py` draws with (free, SIL Open Font License). The website itself uses Google Fonts. |
@@ -51,6 +53,16 @@ To see the full countdown with stand-in data:
 python build.py --data tests/films_test.yaml --out _test_site
 python -m http.server 8000 --directory _test_site
 ```
+
+## Adding a standalone review
+
+1. Copy `reviews/_template.yaml` and give the copy a short name, like `reviews/cliff-booth.yaml`. The name becomes the web address: `film.danielwipert.com/reviews/cliff-booth/`.
+2. Fill in the title and year. Commit and push.
+3. Run the **Fill film facts from TMDB** button (below) to fill the credits and still.
+4. Paste in the finished review and the standfirst.
+5. To publish, set `reviewed` to today's date and `live: true`, then commit and push.
+
+While it says `live: false`, the review is left off the website completely.
 
 ## Releasing the next film
 
@@ -96,7 +108,7 @@ One-time setup: save your TMDB key as a repo secret named `TMDB_API_KEY`
 (repo → **Settings** → **Secrets and variables** → **Actions** → **New repository secret**).
 
 Then any time: repo → **Actions** → **Fill film facts from TMDB** → **Run workflow**.
-It fills only the blanks and placeholders, saves the changes, and republishes the site.
+It fills only the blanks and placeholders in `films.yaml` and `reviews/`, saves the changes, and republishes the site.
 Tick **force** to refresh everything it fills (your essays and standfirsts are never touched).
 
 - **Wrong film matched?** Change that film's `tmdb_id` to the right one (the number in its themoviedb.org address) and run again with force.

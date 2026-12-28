@@ -148,10 +148,12 @@ def make_home_card(site, inks, out_path, cache_dir):
 def make_film_card(film, site, still_path, out_path, cache_dir):
     ink = film["ink"]
     still_bytes = hashlib.md5(still_path.read_bytes()).hexdigest() if still_path else None
-    key = ["film", CARD_VERSION, RECIPE_VERSION, film["rank"], film.get("label"), film["title"], film["fact_line"],
+    key = ["film", CARD_VERSION, RECIPE_VERSION, film.get("rank"), film.get("label"), film["title"], film["fact_line"],
            ink, still_bytes, film.get("still_focus_y", 0.4), site["year"], site["list_size"]]
     if film.get("still_top"):
         key.append("still_top")
+    if film.get("standalone"):
+        key.append("standalone")
 
     def draw_it():
         if still_path and film.get("still_top"):
@@ -168,8 +170,9 @@ def make_film_card(film, site, still_path, out_path, cache_dir):
 
         # Black bar across the top: small striped logo + label in the film's pale tint.
         draw.rectangle((0, 0, W, 96), fill="#000")
-        striped_text(card, (34, 20), f"TOP {site['list_size']} FILMS", font("bowlby", 40), stripe=3, gap=2)
-        label = f"OF {site['year']} · NOW SHOWING"
+        logo = "FILM REVIEWS" if film.get("standalone") else f"TOP {site['list_size']} FILMS"
+        striped_text(card, (34, 20), logo, font("bowlby", 40), stripe=3, gap=2)
+        label = "NOW SHOWING" if film.get("standalone") else f"OF {site['year']} · NOW SHOWING"
         lab = font("cond", 22)
         draw_spaced(draw, (W - 34 - text_width(draw, label, lab, 3), 35), label, lab, ink["tint"], 3)
 
@@ -189,7 +192,7 @@ def make_film_card(film, site, still_path, out_path, cache_dir):
             top_gap = title_font.getbbox(line)[1]
             y -= line_h
             draw.text((left, y - top_gap), line, font=title_font, fill="#fff")
-        rank = film.get("label", f"No. {film['rank']}").upper()
+        rank = (film.get("label") or f"No. {film['rank']}").upper()
         y -= round(rank_font.size * 0.95)
         draw.text((left, y - rank_font.getbbox(rank)[1]), rank, font=rank_font, fill="#fff")
         return card
