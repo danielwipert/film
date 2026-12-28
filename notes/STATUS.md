@@ -6,7 +6,7 @@ Stages: fact sheet, interview, draft, copy edit, fact check, ready, live.
 
 | Film | Score | Stage | Next step | Last change | Files |
 | --- | --- | --- | --- | --- | --- |
-| *The Further Mis-Adventures of Cliff Booth* | | Interview | Dan answers the interview questions | December 28, 2026 | [notes](cliff-booth/notes.md), [review](../reviews/cliff-booth.yaml) |
+| *The Further Mis-Adventures of Cliff Booth* | 62 (gut score, not locked) | Interview | Finish the interview, then confirm answers 1 to 8 and the score | December 28, 2026 | [notes](cliff-booth/notes.md), [review](../reviews/cliff-booth.yaml) |
 
 ## Top 20 of 2026
 
@@ -31,6 +31,7 @@ Nos. 7 to 1 aren't released yet. Their text is in [films.yaml](../films.yaml).
 
 ## Change log (newest first)
 
+- December 28, 2026: Cliff Booth interview: 20 answers so far, gut score 62.
 - December 28, 2026: Cliff Booth interview started; first impressions recorded.
 - December 28, 2026: Cliff Booth notes added.
 - December 28, 2026: Status list started.
