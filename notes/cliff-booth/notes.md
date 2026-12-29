@@ -1,8 +1,8 @@
 # The Further Mis-Adventures of Cliff Booth (2026): review notes
 
-- **Status:** Step 2, interview questions all answered. Waiting for Dan to add anything else or lock the notes
-- **Last change:** 2026-12-28, 6:31 p.m. Central
-- **Notes locked:** No. No drafting until Dan says the notes are locked.
+- **Status:** Notes locked. First draft written (draft.md, same folder); waiting for Dan's edits
+- **Last change:** 2026-12-28, 6:37 p.m. Central
+- **Notes locked:** Yes. Dan locked them and said to draft on 2026-12-28, 6:31 p.m. Central
 - **Score:** 55/100 (down from a gut score of 62), Dan's score "right now"
 
 "Checked" below means the linked page was opened, unless a line says otherwise.
@@ -57,7 +57,7 @@ Sources: [Netflix Tudum](https://www.netflix.com/tudum/articles/david-fincher-ne
 
 **US release:** November 25, 2026, IMAX only, for two weeks. Netflix streaming December 23, 2026. Distributor: Netflix.
 
-**Logline:** In 1977, eight years after *Once Upon a Time... in Hollywood*, Cliff Booth works as a fixer for Hollywood's elite. TV star Charlie Peters hires him after a drunken remark about wanting his wife dead brings two gangster brothers to Los Angeles to collect. (Spoiler:) Cliff takes on the brothers in an emptied restaurant, Lucy's El Adobe. He shoots Fernando, is set on fire and loses part of a finger, and the film freezes as he swings a sledgehammer at Eddie. A mid-credits scene shows him alive but badly hurt in the burning building; whether he survives is left open. ([No Film School](https://nofilmschool.com/the-further-misadventures-of-cliff-booth-ending-explained), [What's on Netflix](https://www.whats-on-netflix.com/news/the-further-mis-adventures-of-cliff-booth-ending-explained/))
+**Logline:** In 1977, eight years after *Once Upon a Time... in Hollywood*, Cliff Booth works as a fixer for Hollywood's elite. TV star Charlie Peters turns to him after drunkenly agreeing to have his wife killed, which brings two gangster brothers to Los Angeles to do the job or get paid anyway. (Corrected at the draft fact check: the [transcript](https://scrapsfromtheloft.com/movies/the-further-mis-adventures-of-cliff-booth-2026-transcript/) shows a deal, not just a remark; What's on Netflix tells it more softly.) (Spoiler:) Cliff takes on the brothers in an emptied restaurant, Lucy's El Adobe. He shoots Fernando, is set on fire and loses part of a finger, and the film freezes as he swings a sledgehammer at Eddie. A mid-credits scene shows him alive but badly hurt in the burning building; whether he survives is left open. ([No Film School](https://nofilmschool.com/the-further-misadventures-of-cliff-booth-ending-explained), [What's on Netflix](https://www.whats-on-netflix.com/news/the-further-mis-adventures-of-cliff-booth-ending-explained/))
 
 **Cast and characters** (Wikipedia; leads also on Tudum)
 - Brad Pitt: Cliff Booth
