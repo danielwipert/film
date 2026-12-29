@@ -29,8 +29,16 @@ Nos. 7 to 1 aren't released yet. Their text is in [films.yaml](../films.yaml).
 | 9 | *Union County* | 84 | Live |
 | 8 | *You Can See Everything* | 85 | Live |
 
+## Site to-do
+
+- [ ] SEO work, once the new addresses are live:
+  - Add a sitemap (a file that lists every page) to the build.
+  - Submit the sitemap to Google Search Console.
+  - Check how titles and descriptions look in search results.
+
 ## Change log (newest first)
 
+- December 28, 2026: SEO follow-up added to the site to-do.
 - December 28, 2026: Cliff Booth draft 1 written, copy-edited and fact-checked.
 - December 28, 2026: Cliff Booth notes locked by Dan at 43 sections; draft started.
 - December 28, 2026: Cliff Booth interview questions all answered, 42 sections, notes not locked yet.
