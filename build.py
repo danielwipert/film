@@ -28,7 +28,6 @@ from sharecard import make_film_card, make_home_card
 ROOT = Path(__file__).parent
 DATA_FILE = ROOT / "films.yaml"
 REVIEWS_DIR = ROOT / "reviews"      # one file per standalone review
-REDIRECTS_FILE = ROOT / "redirects.yaml"   # old addresses and where they lead now
 TEMPLATES = ROOT / "templates"
 STATIC = ROOT / "static"
 OUTPUT = ROOT / "_site"
@@ -316,23 +315,6 @@ def list_address(site):
     return f"top-20/{site['year']}/"
 
 
-def write_redirects(env, site, pages):
-    """Old addresses (in redirects.yaml) forward to the film's page today."""
-    with open(REDIRECTS_FILE, encoding="utf-8") as f:
-        redirects = yaml.safe_load(f) or {}
-    by_url = {p["url"]: p for p in pages}
-    for old, new in redirects.items():
-        film = by_url.get(new)
-        if not film:
-            continue          # that film isn't live in this build, so don't name it
-        page_dir = OUTPUT / old
-        page_dir.mkdir(parents=True)
-        html = env.get_template("redirect.html").render(
-            site=site, url=new, name=film["title"], heading=f"{film['label']}: {film['title']}",
-            image=film["share_img"])
-        (page_dir / "index.html").write_text(html, encoding="utf-8")
-
-
 def write_list_shortcut(env, site):
     """/top-20/ on its own leads to this year's list."""
     html = env.get_template("redirect.html").render(
@@ -454,7 +436,6 @@ def build():
     (OUTPUT / "reviews").mkdir(exist_ok=True)
     (OUTPUT / "reviews" / "index.html").write_text(html, encoding="utf-8")
 
-    write_redirects(env, site, pages)
     write_list_shortcut(env, site)
 
     # "Page not found" page. GitHub Pages shows it for any missing address,

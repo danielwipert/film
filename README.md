@@ -21,7 +21,6 @@ Built the same way as Uncharted Tracks (the songs site).
 | --- | --- |
 | `films.yaml` | All the content: every film, its facts and your essay. This is the file you edit most. |
 | `reviews/` | Standalone reviews, one file per film. `_template.yaml` is the blank one to copy. |
-| `redirects.yaml` | Old addresses, like `/film/12/`, and the page each one leads to now. |
 | `notes/` | Interview notes, drafts and `STATUS.md`, the list of where every review stands. Not on the website, but readable on GitHub. |
 | `build.py` | The Python script that turns `films.yaml` and `reviews/` into web pages. |
 | `halftone.py` | Turns each film still into a dot pattern in that film's ink. Tweak the look in `RECIPE` at the top. |
