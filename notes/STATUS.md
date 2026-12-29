@@ -66,6 +66,7 @@ Nos. 7 to 1 aren't released yet. Their text is in [films.yaml](../films.yaml).
 
 ## Change log (newest first)
 
+- December 28, 2026, 9:00 p.m. Central: *Mother Mary* republished with Dan's line edit; the last section, "For Those Who Like the Abyss," was cut by Dan.
 - December 28, 2026: Everything outstanding gathered into one to-do list at the top.
 - December 28, 2026: New addresses published: `/reviews/<name>/` and `/top-20/2026/`.
 - December 28, 2026: SEO follow-up and new review design added to the site to-do.
