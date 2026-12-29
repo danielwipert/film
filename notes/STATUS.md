@@ -6,7 +6,7 @@ Stages: fact sheet, interview, draft, copy edit, fact check, ready, live.
 
 | Film | Score | Stage | Next step | Last change | Files |
 | --- | --- | --- | --- | --- | --- |
-| *The Further Mis-Adventures of Cliff Booth* | | Interview | Dan answers the interview questions | December 28, 2026 | [notes](cliff-booth/notes.md), [review](../reviews/cliff-booth.yaml) |
+| *The Further Mis-Adventures of Cliff Booth* | 55 | Draft | Dan edits draft 1 | December 28, 2026 | [notes](cliff-booth/notes.md), [draft](cliff-booth/draft.md), [review](../reviews/cliff-booth.yaml) |
 
 ## Top 20 of 2026
 
@@ -31,5 +31,12 @@ Nos. 7 to 1 aren't released yet. Their text is in [films.yaml](../films.yaml).
 
 ## Change log (newest first)
 
+- December 28, 2026: Cliff Booth draft 1 written, copy-edited and fact-checked.
+- December 28, 2026: Cliff Booth notes locked by Dan at 43 sections; draft started.
+- December 28, 2026: Cliff Booth interview questions all answered, 42 sections, notes not locked yet.
+- December 28, 2026: Cliff Booth interview paused at 30 sections; score lowered from 62 to 55.
+- December 28, 2026: Cliff Booth interview: sections 21 and 22 added; fact sheet corrected (the Verdusco brothers attack Hot Rod, not Cliff).
+- December 28, 2026: Cliff Booth interview: 20 answers so far, gut score 62.
+- December 28, 2026: Cliff Booth interview started; first impressions recorded.
 - December 28, 2026: Cliff Booth notes added.
 - December 28, 2026: Status list started.
