@@ -1,7 +1,7 @@
 # The Further Mis-Adventures of Cliff Booth (2026): review notes
 
 - **Status:** Step 2, interview questions all answered. Waiting for Dan to add anything else or lock the notes
-- **Last change:** 2026-12-28, 6:29 p.m. Central
+- **Last change:** 2026-12-28, 6:31 p.m. Central
 - **Notes locked:** No. No drafting until Dan says the notes are locked.
 - **Score:** 55/100 (down from a gut score of 62), Dan's score "right now"
 
@@ -16,14 +16,14 @@
 - **Verdict:** 55/100. Story and directing are both "a swing and a miss" (30).
 - **The paradox:** A great character and the right actor, in the wrong film (27, 39).
 - **Where Dan is coming from:** A Fincher fan who hasn't adored one since *The Social Network* (2010) and lost him at *Gone Girl* (25, 40).
-- **What works:** Brad Pitt in the quiet scenes, Peter Weller as his father, Scott Caan (16, 17, 39, 42).
+- **What works:** Brad Pitt in the quiet scenes, Peter Weller as his father, Scott Caan (16, 17, 39, 42), the two brothers and a strong opening (43).
 - **What doesn't:**
   - The script: a slice of life with a noir "shoehorned" in, low stakes, and an ending with no motive Dan believed (6, 7, 13, 19 to 23, 39, 41)
   - Karen: miscast, and the wrong personality for a 1970s agent (1 to 4, 31, 34)
   - The look: muted, muddled and smoggy (8, 33)
   - The tennis and lunch scenes, the low point (12, 35)
   - The "Netflix movie" feeling, a lack of craft (10, 35, 37, 38)
-- **Compared with:** *Once Upon a Time... in Hollywood* (8, 13 to 15, 26, 28), the opening of *Inglourious Basterds* (29), the rowing scene in *The Social Network* (35), *Paper Tiger* (37)
+- **Compared with:** *Once Upon a Time... in Hollywood* (8, 13 to 15, 26, 28), the opening of *Inglourious Basterds* (29), the rowing scene in *The Social Network* (35), *Paper Tiger* (37), and the 1970s LA noirs *The Long Goodbye*, *The Killing of a Chinese Bookie* and *Chinatown* (43)
 - **Dan says must be in the review:** Sue Mengers (36), Peter Weller by name (39), being a Fincher fan (25)
 - **Check before publishing:** the runtime, lines quoted from the transcript, the Fincher podcast and Cinemania quotes, the end date of his Netflix deal, when the noir plot starts, and Netflix's camera rule
 
@@ -675,6 +675,23 @@ Asked whether Dan believed Cliff cared about Toni enough to risk his life:
 - *Gugino "not very good":* Opinion. Critics who agree blame the part: RogerEbert.com says she is "totally wasted here," and ReelViews calls the role underwritten. That also fits Dan's own standard of rarely blaming the actor.
 - *Pattern:* The three men Dan praises have the fuller parts. The two women's roles are the ones Dan finds weakest. Dan hasn't said this; ask before using it.
 - *"Hits a home run":* Baseball, so it stays.
+
+### 43. The brothers, the opening, and the sweaty 1970s LA noirs (spoken, evening of 2026-12-28)
+
+> "I also will call out in terms of what the acting, the two brothers, the two Filipino brothers, phenomenal. Absolutely fantastic. So good."
+
+> "the opening of this movie I thought was pretty strong."
+
+> "the whole sort of film to me feels maybe, I don't know if indebted's the right word. It feels like there's a deep link to The Long Goodbye, by Altman, and really, really deeply Killing of a Chinese Bookie. By John Cassavetes. And I feel like those LA noirs in the 70s were so palpably sweaty and pulpy and bloody, and it just fucking those movies just feel like you're sweating when you're watching the movie. Like, it's just great. It's exactly what you want one of these noirs sort of to be. And unfortunately, with this one, it just was not. It was not it. The tone was all over the place. And it just certainly did not even remotely match the sort of noir, pulpy grittiness of The Long Goodbye, Killing of a Chinese Bookie, or even something like Chinatown."
+
+**Fact check**
+- *The brothers:* Eddie (Matt Groove) and Fernando (JB Tadena) Verdusco. The characters are Filipino. Tadena is Filipino American ([Inquirer](https://usa.inquirer.net/207297/fil-am-jb-tadena-lands-roles-in-the-pitt-and-new-brad-pitt-film)). Groove's background wasn't confirmed, so say "the two Filipino brothers" about the characters, not the actors.
+- *The opening:* Opinion, and others agree. InReview calls the opening sequence "pretty delightful" ([InReview](https://inreviewonline.com/2026/11/24/the-further-mis-adventures-of-cliff-booth-review/)). It is a fake-out, a blaxploitation film playing at the New Beverly ([Deep Focus Review](https://www.deepfocusreview.com/?p=33557)). Dan didn't say how much of the start "the opening" covers.
+- *The Long Goodbye:* 1973, Robert Altman, Elliott Gould as Philip Marlowe, set in 1970s Los Angeles ([Wikipedia](https://en.wikipedia.org/wiki/The_Long_Goodbye_(film))). Correct. Its look is soft and pastel on purpose, so "sweaty" is safer for it than "bloody".
+- *The Killing of a Chinese Bookie:* 1976, John Cassavetes, Ben Gazzara as a Sunset Strip club owner pushed into a killing to clear a gambling debt ([Wikipedia](https://en.wikipedia.org/wiki/The_Killing_of_a_Chinese_Bookie)). Correct, and the strongest match for this story.
+- *Chinatown:* 1974, Roman Polanski. Made in the 70s but set in the 1930s, so call it a 70s noir, not a noir about the 70s. (From general knowledge; no page opened.)
+- *The link:* Dan's reading. No source found shows Fincher or Tarantino naming these films as influences here. In the Dazed interview, Fincher mentions *The Wild Bunch* and Steve McQueen in *The Getaway* as models for the character ([Dazed](https://www.dazeddigital.com/film-tv/article/71410/1/david-fincher-the-further-mis-adventures-of-cliff-booth-film-interview-ai)). Write "feels linked to", not "based on" or "indebted to".
+- *Fits with:* the noir that starts too late (6), slice of life or noir (7), and the muted look (8, 33).
 
 ## 5. Facts to watch
 
