@@ -28,6 +28,7 @@ from sharecard import make_film_card, make_home_card
 ROOT = Path(__file__).parent
 DATA_FILE = ROOT / "films.yaml"
 REVIEWS_DIR = ROOT / "reviews"      # one file per standalone review
+REDIRECTS_FILE = ROOT / "redirects.yaml"   # old addresses and where they lead now
 TEMPLATES = ROOT / "templates"
 STATIC = ROOT / "static"
 OUTPUT = ROOT / "_site"
@@ -96,6 +97,33 @@ def load_reviews():
     return sorted(reviews, key=lambda r: str(r.get("reviewed") or ""), reverse=True)
 
 
+def page_name(slug):
+    """The film's permanent address under /reviews/: its slug without the year
+    on the end. "mother-mary-2026" -> /reviews/mother-mary/"""
+    return re.sub(r"-(19|20)\d\d$", "", slug)
+
+
+def film_page(film):
+    """page_name for a film on the list. A review file's name is used as it is."""
+    return film["slug"] if film.get("review") else page_name(film.get("slug") or "")
+
+
+def add_ranked_reviews(films, reviews):
+    """A film in films.yaml can point to a review you already wrote:
+          - rank: 9
+            review: cliff-booth
+    Its facts and essay then come from reviews/cliff-booth.yaml, so the film
+    keeps its one page and the list only adds the rank."""
+    by_slug = {r["slug"]: r for r in reviews}
+    for i, film in enumerate(films):
+        name = film.get("review")
+        if not name:
+            continue
+        if name not in by_slug:
+            raise SystemExit(f"films.yaml: No. {film['rank']} points to reviews/{name}.yaml, which doesn't exist")
+        films[i] = {**by_slug[name], **film, "standalone": False}
+
+
 def live_reviews(reviews):
     """Only reviews that say "live: true". The rest are left out completely."""
     return [r for r in reviews if r.get("live") is True]
@@ -104,7 +132,7 @@ def live_reviews(reviews):
 def check_reviews(reviews, films):
     """Stop with a clear message if a live review isn't ready to publish."""
     problems = []
-    film_slugs = {f["slug"] for f in films}
+    list_pages = {page_name(f["slug"]) for f in films if not f.get("review")}
     ink_names = [k["name"] for k in INKS]
     for review in reviews:
         name = f"reviews/{review['slug']}.yaml"
@@ -113,8 +141,8 @@ def check_reviews(reviews, films):
                 problems.append(f"{name} is missing '{field}'")
         if review.get("ink") and review["ink"] not in ink_names:
             problems.append(f"{name} has an unknown ink. Pick one of: {', '.join(ink_names)}")
-        if review["slug"] in film_slugs:
-            problems.append(f"{name} has the same name as a film in films.yaml. Rename the file")
+        if review["slug"] in list_pages:
+            problems.append(f"{name} has the same address as a film in films.yaml. Rename the file")
         if review.get("still") and not (STATIC / review["still"]).exists():
             problems.append(f"{name} still not found: static/{review['still']}")
     if problems:
@@ -140,7 +168,7 @@ def live_films(site, films):
 def check_films(films):
     """Stop with a clear message if a live film is missing something."""
     problems = []
-    seen = set()
+    seen, pages = set(), set()
     for film in films:
         name = film.get("title", "(untitled film)")
         for field in REQUIRED_FIELDS:
@@ -149,6 +177,12 @@ def check_films(films):
         if film.get("rank") in seen:
             problems.append(f"Rank {film.get('rank')} is used more than once")
         seen.add(film.get("rank"))
+        page = film_page(film)
+        if page in pages:
+            problems.append(f"'{name}' has the same address as another film: /reviews/{page}/")
+        pages.add(page)
+        if film.get("review") and film.get("live") is not True:
+            problems.append(f"'{name}' is on the list, but reviews/{film['review']}.yaml doesn't say live: true")
         if film.get("still") and not (STATIC / film["still"]).exists():
             problems.append(f"'{name}' still not found: static/{film['still']}")
     if problems:
@@ -248,8 +282,7 @@ def add_extras(site, films):
     for film in films:
         film["ink"] = ink_for(film["rank"], size)
         film["bubble"] = is_bubble(film, size)
-        # Bubble films get an address by name, so it never changes if more films move.
-        film["url"] = f"film/bubble/{film['slug']}/" if film["bubble"] else f"film/{film['rank']}/"
+        film["url"] = f"reviews/{film_page(film)}/"      # by name, so a new rank never changes it
         film["label"] = BUBBLE_LABEL if film["bubble"] else f"No. {film['rank']}"
         add_text(film)
     for i, film in enumerate(films):
@@ -276,6 +309,36 @@ def layout_home(slots):
     for i, s in enumerate(solos):
         s["grow"] = i          # 0 for No. 10 ... 8 for No. 2: banners grow toward No. 1
     return pairs, solos, by_rank[1]
+
+
+def list_address(site):
+    """Where this year's list lives: top-20/2026/"""
+    return f"top-20/{site['year']}/"
+
+
+def write_redirects(env, site, pages):
+    """Old addresses (in redirects.yaml) forward to the film's page today."""
+    with open(REDIRECTS_FILE, encoding="utf-8") as f:
+        redirects = yaml.safe_load(f) or {}
+    by_url = {p["url"]: p for p in pages}
+    for old, new in redirects.items():
+        film = by_url.get(new)
+        if not film:
+            continue          # that film isn't live in this build, so don't name it
+        page_dir = OUTPUT / old
+        page_dir.mkdir(parents=True)
+        html = env.get_template("redirect.html").render(
+            site=site, url=new, name=film["title"], heading=f"{film['label']}: {film['title']}",
+            image=film["share_img"])
+        (page_dir / "index.html").write_text(html, encoding="utf-8")
+
+
+def write_list_shortcut(env, site):
+    """/top-20/ on its own leads to this year's list."""
+    html = env.get_template("redirect.html").render(
+        site=site, url=list_address(site), name=site["title"], heading=site["title"],
+        image="static/img/share/home.png")
+    (OUTPUT / "top-20" / "index.html").write_text(html, encoding="utf-8")
 
 
 def make_stills(films):
@@ -336,11 +399,13 @@ def report_missing(films):
 
 def build():
     site, all_films = load_data()
+    all_reviews = load_reviews()
+    add_ranked_reviews(all_films, all_reviews)
     films = live_films(site, all_films)
     check_films(films)
     add_extras(site, films)
-    all_reviews = load_reviews()
-    reviews = live_reviews(all_reviews)
+    on_list = {f["review"] for f in films if f.get("review")}      # these pages are built as list films
+    reviews = [r for r in live_reviews(all_reviews) if r["slug"] not in on_list]
     check_reviews(reviews, all_films)
     add_review_extras(reviews)
     pages = films + reviews          # everything that gets its own page
@@ -358,19 +423,21 @@ def build():
     make_stills(pages)
     make_share_cards(site, pages)
 
-    # Home page.
+    # This year's list. It has its own address, and it's also the home page.
+    list_url = env.globals["list_url"] = list_address(site)
     slots = make_slots(site, films)
     pairs, solos, feature = layout_home(slots)
     listings = [slots[:10], slots[10:]]
-    html = env.get_template("home.html").render(
-        site=site, films=films, pairs=pairs, solos=solos, feature=feature,
-        listings=listings, bubble=[f for f in films if f["bubble"]],
-        total=site["list_size"], root="")
-    (OUTPUT / "index.html").write_text(html, encoding="utf-8")
+    (OUTPUT / list_url).mkdir(parents=True)
+    for folder, root in [("", ""), (list_url, "../../")]:
+        html = env.get_template("home.html").render(
+            site=site, films=films, pairs=pairs, solos=solos, feature=feature,
+            listings=listings, bubble=[f for f in films if f["bubble"]],
+            total=site["list_size"], root=root)
+        (OUTPUT / folder / "index.html").write_text(html, encoding="utf-8")
 
-    # One page per film, at _site/film/<rank>/index.html
-    # (bubble films at _site/film/bubble/<slug>/index.html,
-    # standalone reviews at _site/reviews/<slug>/index.html).
+    # One permanent page per film, at _site/reviews/<name>/index.html,
+    # whether it's on a list or not.
     template = env.get_template("film.html")
     for film in pages:
         page_dir = OUTPUT / film["url"]
@@ -380,10 +447,15 @@ def build():
         (page_dir / "index.html").write_text(html, encoding="utf-8")
 
     # The page that lists every review: standalone ones first, then the Top 20.
+    tiles = sorted(reviews + [f for f in films if f.get("review")],
+                   key=lambda r: str(r["reviewed"]), reverse=True)
     html = env.get_template("reviews.html").render(
-        site=site, reviews=reviews, films=films, total=site["list_size"], root="../")
+        site=site, reviews=tiles, films=films, total=site["list_size"], root="../")
     (OUTPUT / "reviews").mkdir(exist_ok=True)
     (OUTPUT / "reviews" / "index.html").write_text(html, encoding="utf-8")
+
+    write_redirects(env, site, pages)
+    write_list_shortcut(env, site)
 
     # "Page not found" page. GitHub Pages shows it for any missing address,
     # so its links start from the top of the site.

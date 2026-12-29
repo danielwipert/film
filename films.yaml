@@ -18,6 +18,8 @@
 #     tools/pull_letterboxd.py copies your Letterboxd reviews in for you.
 #   - "still" is optional. Leave it out and the page shows a dot pattern in
 #     the film's ink. With a still, the site turns it into a halftone print.
+#   - Already reviewed the film in reviews/? Then give it just a rank and
+#     "review: cliff-booth" (the review's file name). Its page stays the same.
 #   - Anything in [square brackets] is a placeholder; the build lists what's left.
 
 site:
@@ -453,7 +455,7 @@ films:
 
       ## Nobody Believes Your Mother
 
-      The haunting runs in Gemma’s family, which makes this a trauma movie. Horror has been hooked on trauma since the mid-2010s. The good ones took something real in a person’s life and turned it into a monster. *The Babadook* (2014) and *It Follows* (2014) did that. So did *Raw* (2016). *The Haunting of Hill House* did it as well as anybody. Eve comes out of that world herself, as one of the stars of its follow-up, *The Haunting of Bly Manor*. Then came the copycats. During and after COVID, trauma horror got rote and boring, a lot like what happened to [erotic thrillers](https://film.danielwipert.com/film/19/).
+      The haunting runs in Gemma’s family, which makes this a trauma movie. Horror has been hooked on trauma since the mid-2010s. The good ones took something real in a person’s life and turned it into a monster. *The Babadook* (2014) and *It Follows* (2014) did that. So did *Raw* (2016). *The Haunting of Hill House* did it as well as anybody. Eve comes out of that world herself, as one of the stars of its follow-up, *The Haunting of Bly Manor*. Then came the copycats. During and after COVID, trauma horror got rote and boring, a lot like what happened to [erotic thrillers](https://film.danielwipert.com/reviews/the-housemaid/).
 
       This movie gets it right. (Warning: spoilers ahead.) Gemma’s mother looks like a woman losing her mind, but she isn’t. She’s seeing another world, and it’s every bit as terrible as she says. Nobody believes her. That makes her a Cassandra, the prophet from Greek myth who was cursed to tell the truth and never be believed. The trauma comes from the haunting, not from mental illness.
 
@@ -570,7 +572,7 @@ films:
 
       The box office was rough. The film made about $10 million on a $20 million budget. I get it, because this is not an easy movie to sell, or even to describe.
 
-      You may notice that this ranks above several films I scored higher. That's on purpose. The score measures how well a movie works. The rank also rewards how much it dares. I gave [*Mother Mary*](https://film.danielwipert.com/film/20/) (2026) extra points for ambition too. Riley's is so bold that it gets a little more oomph.
+      You may notice that this ranks above several films I scored higher. That's on purpose. The score measures how well a movie works. The rank also rewards how much it dares. I gave [*Mother Mary*](https://film.danielwipert.com/reviews/mother-mary/) (2026) extra points for ambition too. Riley's is so bold that it gets a little more oomph.
 
       So I still can't tell you which shelf it belongs on. The story is truly nonsensical. It's also a wild fucking ride, and a lot of fun. I'll take that over a tidy movie with nothing on its mind.
 
@@ -706,7 +708,7 @@ films:
 
       Or think of a tuned piano, where every note has to be in tune for the song to sound right. The script hits a low C early on, then hits a high C near the end. It’s the same note at a different pitch. Because the film tells us what to look for, the big scene can show and not tell. It’s the same way you write a great pop song: you teach the listener the hook early, so the last chorus hits harder.
 
-      In the box office world, that’s what we used to call four-quadrant filmmaking. It plays to men and women, over and under 25. In other words, everyone. Its neighbor on this list, [*Project Hail Mary*](https://film.danielwipert.com/film/12/) (2026), is tuned like a clock too, but the gears are made of something else. *Project Hail Mary* is clockwork built on plot. *I Play Rocky* is clockwork built on character.
+      In the box office world, that’s what we used to call four-quadrant filmmaking. It plays to men and women, over and under 25. In other words, everyone. Its neighbor on this list, [*Project Hail Mary*](https://film.danielwipert.com/reviews/project-hail-mary/) (2026), is tuned like a clock too, but the gears are made of something else. *Project Hail Mary* is clockwork built on plot. *I Play Rocky* is clockwork built on character.
 
       ## No Map, Just Puzzle Pieces
 
@@ -718,7 +720,7 @@ films:
 
       ## The Ceiling
 
-      Comfort food has its limits, though, and so does this movie. [*I Love Boosters*](https://film.danielwipert.com/film/15/) (2026), [*Obsession*](https://film.danielwipert.com/film/14/) (2025), and *I Play Rocky* sit next to each other on this list for a reason: they all have a ceiling. With *I Love Boosters*, it’s a total inability to tell a cohesive story. With *Obsession*, it’s a script without much depth.
+      Comfort food has its limits, though, and so does this movie. [*I Love Boosters*](https://film.danielwipert.com/reviews/i-love-boosters/) (2026), [*Obsession*](https://film.danielwipert.com/reviews/obsession/) (2025), and *I Play Rocky* sit next to each other on this list for a reason: they all have a ceiling. With *I Love Boosters*, it’s a total inability to tell a cohesive story. With *Obsession*, it’s a script without much depth.
 
       Here, the ceiling is the concept. A true story isn’t the problem, since you can make an insane film out of one. The problem is that this is a movie about making a movie, and a very, very famous one. *Sunset Boulevard* (1950) is set in Hollywood, but it isn’t about a real film getting made. It’s a noir about two people. *The Player* (1992) is about the industry. *I Play Rocky* is rooted in one specific film, and the limitations pile up from there.
 
@@ -835,7 +837,7 @@ films:
     essay: |
       In 1993, David Foster Wallace published “E Unibus Pluram,” an essay about what television had done to American fiction. His target was irony. Irony and ridicule are entertaining and effective, he granted, but they are also “agents of a great despair and stasis in U.S. culture.” An ironist can mock anything and affirm nothing. That detached irony goes back to Gen X, and it runs straight through the alt comedy scene and hipster culture in general. It’s almost dissociative. It can’t say anything about life with a straight face.
 
-      *Gail Daughtry and the Celebrity Sex Pass* (2026) is soaked in it, and it’s a really, really hilarious movie. Both facts explain where it sits on this list. The score measures how well a film does what it set out to do. The rank also rewards ambition. *Gail Daughtry* is the clearest example of that split on the whole list. It scores higher than [*Pillion*](https://film.danielwipert.com/film/10/) (2025) and [*Union County*](https://film.danielwipert.com/film/9/) (2026), and it still ranks below both. They go into the mysterious abyss of the human psyche. *Gail Daughtry* doesn’t try.
+      *Gail Daughtry and the Celebrity Sex Pass* (2026) is soaked in it, and it’s a really, really hilarious movie. Both facts explain where it sits on this list. The score measures how well a film does what it set out to do. The rank also rewards ambition. *Gail Daughtry* is the clearest example of that split on the whole list. It scores higher than [*Pillion*](https://film.danielwipert.com/reviews/pillion/) (2025) and [*Union County*](https://film.danielwipert.com/reviews/union-county/) (2026), and it still ranks below both. They go into the mysterious abyss of the human psyche. *Gail Daughtry* doesn’t try.
 
       ## Wet Hot Summers
 
@@ -843,7 +845,7 @@ films:
 
       I didn’t see *Wet Hot American Summer* (2001) when it came out. I watched it in the summer of 2004, and it became a seminal movie for me and my group of friends. It was just so over the top, so absurdist. We had never seen anything like that before. It became a touchstone for people coming of age in the early aughts. It really just changed how I viewed comedy.
 
-      *Role Models* (2008) went the other way. I saw it in theaters, just out of grad school and trying to figure out my life, and I was pretty underwhelmed. It came at the end of what I call [the golden age of improv](https://film.danielwipert.com/film/17/). The peak was *Knocked Up* (2007) and *Superbad* (2007). The era ended in the summer of 2009 with *The Hangover* (2009), then *Funny People* (2009). In between came a flood of raunchy R-rated comedies, and *Role Models* felt like kind of a boring retread of the Apatow wave.
+      *Role Models* (2008) went the other way. I saw it in theaters, just out of grad school and trying to figure out my life, and I was pretty underwhelmed. It came at the end of what I call [the golden age of improv](https://film.danielwipert.com/reviews/idiots/). The peak was *Knocked Up* (2007) and *Superbad* (2007). The era ended in the summer of 2009 with *The Hangover* (2009), then *Funny People* (2009). In between came a flood of raunchy R-rated comedies, and *Role Models* felt like kind of a boring retread of the Apatow wave.
 
       Then, four or five years ago, during the pandemic, I watched it again and thought, this is way funnier than I remember it being. After I moved in with a good friend, it became a comfort movie at home. I’ve watched it about 10 times since, and I can quote nearly the whole thing. It went from a throwaway retread of the Apatow stuff to one of my classic comedies.
 
@@ -950,7 +952,7 @@ films:
 
       It’s also a brave story to tell. Yes, the book already existed. But it took nerve to film it with an actor from *Harry Potter*, where Melling played Dudley Dursley, and with Skarsgård, who’s not necessarily A-list but isn’t that far off.
 
-      It’s especially brave after #MeToo. It’s my opinion that Gen Z tends to view consent in more black-and-white terms than other generations. I think that creates friction when they try to explore consent, because they just have a map that says it’s black and white when it’s usually not. [*Obsession*](https://film.danielwipert.com/film/14/) (2025) plays with consent, and it repeats that party line: everything must be black and white, and anything that isn’t is evil. That’s my millennial sort of bastardization of their viewpoint, but it’s not that far off.
+      It’s especially brave after #MeToo. It’s my opinion that Gen Z tends to view consent in more black-and-white terms than other generations. I think that creates friction when they try to explore consent, because they just have a map that says it’s black and white when it’s usually not. [*Obsession*](https://film.danielwipert.com/reviews/obsession/) (2025) plays with consent, and it repeats that party line: everything must be black and white, and anything that isn’t is evil. That’s my millennial sort of bastardization of their viewpoint, but it’s not that far off.
 
       *Pillion* dives into the gray area instead. This whole movie is gray area. That ambition, to me, deserves respect and needs to be rewarded with a higher ranking.
 
@@ -1031,7 +1033,7 @@ films:
 
       That’s harder than it sounds. He’s a movie star surrounded by people who lived this. One false note and the whole thing would feel like a performance dropped into a documentary. He never hits one. [The Playlist](https://theplaylist.net/union-county-review-will-poulter-is-sensational-in-an-addiction-drama-that-avoids-sensationalizing-sundance-20260125/) called him sensational, and I agree. His acting is fantastic, and it has earned him a Film Independent Spirit nomination for Best Lead Performance.
 
-      I’ve always been drawn to Will Poulter. He was chilling as a racist cop in *Detroit* (2017). He was very good in the Hulu miniseries *Dopesick*, too, as a Purdue Pharma sales rep pushing OxyContin, so he has already played the crisis from the other side of the counter. He was strong in [*I Love Boosters*](https://film.danielwipert.com/film/15/) (2026) as well.
+      I’ve always been drawn to Will Poulter. He was chilling as a racist cop in *Detroit* (2017). He was very good in the Hulu miniseries *Dopesick*, too, as a Purdue Pharma sales rep pushing OxyContin, so he has already played the crisis from the other side of the counter. He was strong in [*I Love Boosters*](https://film.danielwipert.com/reviews/i-love-boosters/) (2026) as well.
 
       ## After Rock Bottom
 
@@ -1156,7 +1158,7 @@ films:
 
       ## Every Single Wall
 
-      So why do I put it above [*Union County*](https://film.danielwipert.com/film/9/) (2026)? That’s a great film. It’s definitely a great American film about America, and a great work of art. What sets this one apart is Fielder’s absolute fearlessness. It isn’t just that he’s eccentric and curious, an intellectual who wants to understand. That in itself is admirable, and pretty rare among people.
+      So why do I put it above [*Union County*](https://film.danielwipert.com/reviews/union-county/) (2026)? That’s a great film. It’s definitely a great American film about America, and a great work of art. What sets this one apart is Fielder’s absolute fearlessness. It isn’t just that he’s eccentric and curious, an intellectual who wants to understand. That in itself is admirable, and pretty rare among people.
 
       It’s that he has this deep, deep curiosity and passion to understand the world, and then he knocks down every single wall that gets in his way. He constantly takes in new information and is incredibly dynamic in his search for the truth, in a way that is, I think, almost unparalleled these days. His creativity and exploration is honestly a beautiful thing. *Union County* doesn’t have that extra layer of almost transcendental creative passion.
 

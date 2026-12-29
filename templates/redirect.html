@@ -1,0 +1,17 @@
+<!doctype html>
+{# Sends people straight on to another page: an old address like /film/12/, or /top-20/. #}
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>{{ name }} · {{ site.author }}</title>
+  <link rel="canonical" href="{{ site.url }}/{{ url }}">
+  <meta http-equiv="refresh" content="0; url=/{{ url }}">
+  <meta property="og:title" content="{{ heading }}">
+  <meta property="og:url" content="{{ site.url }}/{{ url }}">
+  <meta property="og:image" content="{{ site.url }}/{{ image }}">
+  <meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+  <p>This page has moved to <a href="/{{ url }}">{{ name }}</a>.</p>
+</body>
+</html>

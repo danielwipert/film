@@ -7,9 +7,9 @@
     <div class="tile-coming"><span class="stripe">COMING<br>SOON</span></div>
   </div>
   {% else %}
-  <a class="tile" href="{{ f.url }}" style="{{ inkstyle(f) }}">
+  <a class="tile" href="{{ root }}{{ f.url }}" style="{{ inkstyle(f) }}">
     <div class="tile-strip"><span class="tile-rank">{{ f.label }}</span><span>{% if not is_placeholder(f.director) %}Dir. {{ f.director }}{% endif %}</span></div>
-    <div class="tile-still ht">{% if f.tile_img %}<img{% if f.still_top %} class="keep-top"{% endif %} src="{{ f.tile_img }}" alt="" width="900" height="600" loading="lazy">{% endif %}</div>
+    <div class="tile-still ht">{% if f.tile_img %}<img{% if f.still_top %} class="keep-top"{% endif %} src="{{ root }}{{ f.tile_img }}" alt="" width="900" height="600" loading="lazy">{% endif %}</div>
     <div class="tile-text">
       <span class="tile-title">{{ f.title }}</span>
       <span class="mono small">{{ f.fact_line }}</span>
@@ -19,6 +19,8 @@
 {% endmacro %}
 
 {% block head %}
+  {# The list also shows as the home page. This tells search engines its permanent address. #}
+  <link rel="canonical" href="{{ site.url }}/{{ list_url }}">
   <meta name="description" content="{{ site.author }}'s {{ total }} favorite films of {{ site.year }}.">
   <meta property="og:title" content="{{ site.title }}">
   <meta property="og:url" content="{{ site.url }}/">
@@ -39,7 +41,7 @@
       <div class="swatches" aria-hidden="true">
         {% for k in inks %}<span style="background: {{ k.ink }}"></span>{% endfor %}
       </div>
-      <a class="reviews-link label" href="reviews/">ALL FILM REVIEWS →</a>
+      <a class="reviews-link label" href="{{ root }}reviews/">ALL FILM REVIEWS →</a>
     </div>
   </header>
 
@@ -90,8 +92,8 @@
           <span class="stripe bowlby">COMING SOON</span>
         </div>
         {% else %}
-        <a class="solo" href="{{ f.url }}" style="{{ inkstyle(f) }}; --grow: {{ f.grow }}">
-          <div class="solo-still ht">{% if f.tile_img %}<img{% if f.still_top %} class="keep-top"{% endif %} src="{{ f.tile_img }}" alt="" width="900" height="600" loading="lazy">{% endif %}</div>
+        <a class="solo" href="{{ root }}{{ f.url }}" style="{{ inkstyle(f) }}; --grow: {{ f.grow }}">
+          <div class="solo-still ht">{% if f.tile_img %}<img{% if f.still_top %} class="keep-top"{% endif %} src="{{ root }}{{ f.tile_img }}" alt="" width="900" height="600" loading="lazy">{% endif %}</div>
           <div class="solo-text">
             <span class="solo-rank">No. {{ f.rank }}</span>
             <span class="solo-title">{{ f.title }}</span>
@@ -108,7 +110,7 @@
         <p class="serif italic">Coming soon.</p>
       </div>
       {% else %}
-      <a class="feature" href="{{ feature.url }}" style="{{ inkstyle(feature) }}">
+      <a class="feature" href="{{ root }}{{ feature.url }}" style="{{ inkstyle(feature) }}">
         <p class="label dark">THE FEATURE PRESENTATION</p>
         <p class="feature-rank">No. 1</p>
         <p class="feature-title">{{ feature.title }}</p>
@@ -129,7 +131,7 @@
             {% if f.sealed %}
             <span class="listing-rank">No. {{ f.rank }}</span><span>Coming soon</span><span class="leader"></span><span class="mono small">—</span>
             {% else %}
-            <a href="{{ f.url }}"><span class="listing-rank">No. {{ f.rank }}</span><span>{{ f.title }} ({{ f.year }})</span><span class="leader"></span><span class="mono small">{% if not is_placeholder(f.director) %}Dir. {{ f.director }}{% endif %}</span></a>
+            <a href="{{ root }}{{ f.url }}"><span class="listing-rank">No. {{ f.rank }}</span><span>{{ f.title }} ({{ f.year }})</span><span class="leader"></span><span class="mono small">{% if not is_placeholder(f.director) %}Dir. {{ f.director }}{% endif %}</span></a>
             {% endif %}
           </li>
           {% endfor %}
@@ -139,7 +141,7 @@
       {% if bubble %}
       <ul class="listing listing-bubble">
         {% for f in bubble %}
-        <li style="{{ inkstyle(f) }}"><a href="{{ f.url }}"><span class="listing-rank">Bubble</span><span>{{ f.title }} ({{ f.year }})</span><span class="leader"></span><span class="mono small">{% if not is_placeholder(f.director) %}Dir. {{ f.director }}{% endif %}</span></a></li>
+        <li style="{{ inkstyle(f) }}"><a href="{{ root }}{{ f.url }}"><span class="listing-rank">Bubble</span><span>{{ f.title }} ({{ f.year }})</span><span class="leader"></span><span class="mono small">{% if not is_placeholder(f.director) %}Dir. {{ f.director }}{% endif %}</span></a></li>
         {% endfor %}
       </ul>
       {% endif %}
