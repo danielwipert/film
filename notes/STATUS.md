@@ -1,14 +1,49 @@
-# Review status
+# Handoff: to-do list and review status
+
+Last updated December 28, 2026. Start here to pick the work back up.
+
+## To-do
+
+**Cliff Booth review**
+
+- [ ] Dan: read [draft 1](cliff-booth/draft.md) and send edits. Check these three things:
+  - The sentences marked `[added]`, which Claude wrote.
+  - The "nepo baby" line about Scott Caan.
+  - Whether Charlie really agrees in the film to have Toni killed. The draft goes by a transcript.
+- [ ] Dan: pick the Letterboxd rating, 2.5 or 3 stars.
+- [ ] Claude: apply the edits, take out the `[added]` marks and check the facts again. The "Check before publishing" list is at the top of the [notes](cliff-booth/notes.md).
+- [ ] Claude: put the final review in [reviews/cliff-booth.yaml](../reviews/cliff-booth.yaml) and fill the film facts with the TMDB button. Check them, because the button hasn't been used on a standalone review yet.
+- [ ] Dan: say "publish." Nothing goes live before that.
+
+**Website**
+
+- [ ] Dan: check that the [Top 20 page](https://film.danielwipert.com/top-20/2026/) and a [review page](https://film.danielwipert.com/reviews/mother-mary/) look right.
+- [ ] Dan: update any posts that link to an old address like `/film/12/`. Those links no longer work.
+- [ ] SEO:
+  - Claude: add a sitemap (a file that lists every page) to the site.
+  - Dan: sign in to Google Search Console and submit it, with Claude's steps.
+  - Claude: check how titles and descriptions will look in search results.
+- [ ] Design: give the standalone reviews a very different, more robust look than the Top 20.
+  - Decide first which look a film gets when it has a standalone review and also makes a Top 20.
+
+**Top 20 of 2026**
+
+- [ ] Release Nos. 7 to 1, one at a time. Nos. 7 and 6 still need a review. Nos. 5 to 1 have text to look over first, and Nos. 5 and 3 also need a standfirst (the one-line summary).
+- [ ] Write the editor's note for the Top 20 page. It stays hidden until it's written.
+- [ ] After No. 1 is out, change the home page from the Top 20 to the newest reviews.
+- [ ] Optional: fill in the missing writers for No. 8. The distributor is also blank for every film, and TMDB doesn't supply it.
+
+## Where each review stands
 
 Stages: fact sheet, interview, draft, copy edit, fact check, ready, live.
 
-## Standalone reviews
+### Standalone reviews
 
 | Film | Score | Stage | Next step | Last change | Files |
 | --- | --- | --- | --- | --- | --- |
 | *The Further Mis-Adventures of Cliff Booth* | 55 | Draft | Dan edits draft 1 | December 28, 2026 | [notes](cliff-booth/notes.md), [draft](cliff-booth/draft.md), [review](../reviews/cliff-booth.yaml) |
 
-## Top 20 of 2026
+### Top 20 of 2026
 
 Nos. 7 to 1 aren't released yet. Their text is in [films.yaml](../films.yaml).
 
@@ -29,18 +64,10 @@ Nos. 7 to 1 aren't released yet. Their text is in [films.yaml](../films.yaml).
 | 9 | *Union County* | 84 | Live |
 | 8 | *You Can See Everything* | 85 | Live |
 
-## Site to-do
-
-- [ ] SEO work, once the new addresses are live:
-  - Add a sitemap (a file that lists every page) to the build.
-  - Submit the sitemap to Google Search Console.
-  - Check how titles and descriptions look in search results.
-- [ ] New design for the standalone reviews (Dan, December 28, 2026):
-  - Make them look very different from the Top 20 list, with a more robust design.
-  - To settle first: which look a film gets when it has a standalone review and is also on a Top 20 list.
-
 ## Change log (newest first)
 
+- December 28, 2026: Everything outstanding gathered into one to-do list at the top.
+- December 28, 2026: New addresses published: `/reviews/<name>/` and `/top-20/2026/`.
 - December 28, 2026: SEO follow-up and new review design added to the site to-do.
 - December 28, 2026: Cliff Booth draft 1 written, copy-edited and fact-checked.
 - December 28, 2026: Cliff Booth notes locked by Dan at 43 sections; draft started.
