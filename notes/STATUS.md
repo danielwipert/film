@@ -35,10 +35,13 @@ Nos. 7 to 1 aren't released yet. Their text is in [films.yaml](../films.yaml).
   - Add a sitemap (a file that lists every page) to the build.
   - Submit the sitemap to Google Search Console.
   - Check how titles and descriptions look in search results.
+- [ ] New design for the standalone reviews (Dan, December 28, 2026):
+  - Make them look very different from the Top 20 list, with a more robust design.
+  - To settle first: which look a film gets when it has a standalone review and is also on a Top 20 list.
 
 ## Change log (newest first)
 
-- December 28, 2026: SEO follow-up added to the site to-do.
+- December 28, 2026: SEO follow-up and new review design added to the site to-do.
 - December 28, 2026: Cliff Booth draft 1 written, copy-edited and fact-checked.
 - December 28, 2026: Cliff Booth notes locked by Dan at 43 sections; draft started.
 - December 28, 2026: Cliff Booth interview questions all answered, 42 sections, notes not locked yet.
