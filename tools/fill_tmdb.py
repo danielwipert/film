@@ -245,6 +245,8 @@ def run(tmdb, films_path, force, download=True, stills_only=False):
     for start, end in reversed(film_blocks(lines)):
         rank = find_rank(lines, start)
         _, title = find_field(lines, start, end, "title")
+        if title is None:
+            continue                          # "review: cliff-booth": filled in that review's own file
         _, year = find_field(lines, start, end, "year")
         _, slug = find_field(lines, start, end, "slug")
         _, tmdb_id = find_field(lines, start, end, "tmdb_id")

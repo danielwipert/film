@@ -2,6 +2,7 @@
 {% block site_name %}{% if film.standalone %}{{ site.author }} · Film Reviews{% else %}{{ site.title }}{% endif %}{% endblock %}
 {% block title %}{% if film.standalone %}{{ film.title }} · Film review by {{ site.author }}{% else %}{% if film.bubble %}On the Bubble: {{ film.title }}{% else %}No. {{ film.rank }} {{ film.title }}{% endif %} · {{ site.title }}{% endif %}{% endblock %}
 {% block head %}
+  <link rel="canonical" href="{{ site.url }}/{{ film.url }}">
   <meta name="description" content="{% if film.standalone %}{{ site.author }} reviews {{ film.title }} ({{ film.year }}).{% else %}{% if film.bubble %}On the bubble, just outside {{ site.author }}'s top {{ total }} films of {{ site.year }}{% else %}No. {{ film.rank }} of {{ site.author }}'s top {{ total }} films of {{ site.year }}{% endif %}: {{ film.title }}.{% endif %}">
   <meta property="og:title" content="{{ film.label }}: {{ film.title }}{% if not film.standalone %} · {{ site.title }}{% endif %}">
   <meta property="og:url" content="{{ site.url }}/{{ film.url }}">
@@ -15,8 +16,8 @@
   <section class="cover ht-deep">
     {% if film.cover_img %}<img class="cover-img{% if film.still_top %} cover-top{% endif %}" src="{{ root }}{{ film.cover_img }}" alt="" width="1600" height="1000">{% endif %}
     <nav class="topbar">
-      {% if film.standalone %}<a href="{{ root }}reviews/" class="stripe bowlby">FILM REVIEWS</a>{% else %}<a href="{{ root }}" class="stripe bowlby">TOP {{ total }} FILMS</a>{% endif %}
-      <span class="label tint">{% if film.standalone %}NOW SHOWING{% elif film.bubble %}ON THE BUBBLE{% else %}No. {{ film.rank }} OF {{ total }}{% endif %}</span>
+      {% if film.standalone %}<a href="{{ root }}reviews/" class="stripe bowlby">FILM REVIEWS</a>{% else %}<a href="{{ root }}{{ list_url }}" class="stripe bowlby">TOP {{ total }} FILMS</a>{% endif %}
+      <span class="label tint">{% if film.standalone %}NOW SHOWING{% elif film.bubble %}ON THE BUBBLE{% else %}No. {{ film.rank }} OF {{ site.year }}{% endif %}</span>
     </nav>
     <div class="cover-text">
       <p class="cover-rank{% if film.bubble or film.standalone %} cover-bubble{% endif %}">{{ film.label }}</p>
@@ -88,9 +89,9 @@
 
   <nav class="bottombar" aria-label="Program">
     {% if film.standalone %}<a href="{{ root }}reviews/">← ALL REVIEWS</a>
-    <a href="{{ root }}">TOP {{ total }} FILMS →</a>
+    <a href="{{ root }}{{ list_url }}">TOP {{ total }} FILMS →</a>
     {% else %}{% if film.prev %}<a href="{{ root }}{{ film.prev.url }}">← {{ film.prev.label }}</a>{% else %}<span></span>{% endif %}
-    <a href="{{ root }}">THE PROGRAM</a>
+    <a href="{{ root }}{{ list_url }}">THE PROGRAM</a>
     {% if film.next %}<a href="{{ root }}{{ film.next.url }}">{{ film.next.label }} →</a>{% else %}<span></span>{% endif %}{% endif %}
   </nav>
 </div>

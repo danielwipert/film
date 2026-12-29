@@ -1,6 +1,14 @@
 # Film reviews, and the Top 20 Films of 2026
 
-All of Daniel Wipert's film reviews, at **film.danielwipert.com**. The home page is his top 20 films of the year; `/reviews/` lists every review.
+All of Daniel Wipert's film reviews, at **film.danielwipert.com**.
+
+| Address | What's there |
+| --- | --- |
+| `/` | The home page: this year's Top 20 for now |
+| `/top-20/2026/` | The 2026 list. `/top-20/` leads to the newest list |
+| `/reviews/` | Every review |
+| `/reviews/cliff-booth/` | One film. Every film has one permanent page here, on a list or not |
+
 Home page = a New Beverly-style cinema calendar. Each film page = a Sight & Sound-style program note.
 Built the same way as Uncharted Tracks (the songs site).
 
@@ -63,6 +71,17 @@ python -m http.server 8000 --directory _test_site
 5. To publish, set `reviewed` to today's date and `live: true`, then commit and push.
 
 While it says `live: false`, the review is left off the website completely.
+
+## Putting a review you already wrote on the list
+
+In `films.yaml`, give the film a rank and the name of its review file. That's all it needs:
+
+```yaml
+  - rank: 9
+    review: cliff-booth
+```
+
+The film keeps its page at `/reviews/cliff-booth/`. Once No. 9 is released, the page shows its rank.
 
 ## Releasing the next film
 

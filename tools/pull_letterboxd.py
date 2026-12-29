@@ -184,6 +184,8 @@ def main():
     for start, end in reversed(list(film_blocks(lines))):
         rank = lines[start].split(":", 1)[1].strip()
         _, title = field(lines, start, end, "title")
+        if title is None:
+            continue                          # "review: cliff-booth": the review has its own file
         _, year = field(lines, start, end, "year")
         title = json.loads(title) if title.startswith('"') else title
         mine = sorted((r for r in reviews if r["Name"] == title and r["Year"] == str(year)),

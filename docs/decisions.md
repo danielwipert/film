@@ -40,3 +40,6 @@
 | 2026-12-16 | `still_top: true` per film: the cover starts below the black bar and both crops keep the top edge; used for Idiots | The bar and the crop were hiding the faces | films.yaml, film.html, home.html, site.css |
 | 2026-12-28 | This repo holds every review: the Top 20 stays the home page, standalone reviews live in `reviews/` and show at /reviews/ | One home for all reviews; no second site to look after | reviews/, build.py, reviews.html |
 | 2026-12-28 | Notes, drafts and the status list live in this public repo | Dan is fine with them being readable on GitHub; one repo is simpler | notes/ |
+| 2026-12-28 | Every film has one permanent page at /reviews/<name>/, named by title and not by rank; the Top 20 lives at /top-20/2026/ and links to those pages | Ranks change and every year has a No. 12; a film keeps one page however many lists it's on | build.py, films.yaml |
+| 2026-12-28 | Old /film/12/ style addresses are dropped, with no forwarding | Dan wants a clean slate; the pages were only weeks old | build.py |
+| 2026-12-28 | The Top 20 stays the home page until No. 1 is out | The countdown is still running | build.py |
