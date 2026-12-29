@@ -1,11 +1,31 @@
 # The Further Mis-Adventures of Cliff Booth (2026): review notes
 
-- **Status:** Step 2, interview (nearly done; a few questions left, listed at the end of section 4)
-- **Last change:** 2026-12-28, 9:43 a.m. Central
+- **Status:** Step 2, interview questions all answered. Waiting for Dan to add anything else or lock the notes
+- **Last change:** 2026-12-28, 6:29 p.m. Central
 - **Notes locked:** No. No drafting until Dan says the notes are locked.
 - **Score:** 55/100 (down from a gut score of 62), Dan's score "right now"
 
 "Checked" below means the linked page was opened, unless a line says otherwise.
+
+---
+
+## Notes at a glance (for locking)
+
+*A map of what's below, not a draft. Numbers point to the sections in part 4.*
+
+- **Verdict:** 55/100. Story and directing are both "a swing and a miss" (30).
+- **The paradox:** A great character and the right actor, in the wrong film (27, 39).
+- **Where Dan is coming from:** A Fincher fan who hasn't adored one since *The Social Network* (2010) and lost him at *Gone Girl* (25, 40).
+- **What works:** Brad Pitt in the quiet scenes, Peter Weller as his father, Scott Caan (16, 17, 39, 42).
+- **What doesn't:**
+  - The script: a slice of life with a noir "shoehorned" in, low stakes, and an ending with no motive Dan believed (6, 7, 13, 19 to 23, 39, 41)
+  - Karen: miscast, and the wrong personality for a 1970s agent (1 to 4, 31, 34)
+  - The look: muted, muddled and smoggy (8, 33)
+  - The tennis and lunch scenes, the low point (12, 35)
+  - The "Netflix movie" feeling, a lack of craft (10, 35, 37, 38)
+- **Compared with:** *Once Upon a Time... in Hollywood* (8, 13 to 15, 26, 28), the opening of *Inglourious Basterds* (29), the rowing scene in *The Social Network* (35), *Paper Tiger* (37)
+- **Dan says must be in the review:** Sue Mengers (36), Peter Weller by name (39), being a Fincher fan (25)
+- **Check before publishing:** the runtime, lines quoted from the transcript, the Fincher podcast and Cinemania quotes, the end date of his Netflix deal, when the noir plot starts, and Netflix's camera rule
 
 ---
 
@@ -86,7 +106,7 @@ None found in a quick search. Paste it here word for word if Dan has one.
 
 ## 4. Dan's thoughts (interview)
 
-> **Confirm before drafting:** Dan said they had just finished the film at 6:43 a.m. Central on 2026-12-28. Answers 1 to 8 came before that, so they were probably given partway through. Check with Dan that each one still holds for the whole film, especially 3 (Karen's arc), 6 (the plot) and 7 (slice of life or noir).
+> **Confirmed:** Dan said they had just finished the film at 6:43 a.m. Central on 2026-12-28. Answers 1 to 8 came before that. Dan has since confirmed they still hold for the whole film (section 31).
 
 ### 1. First impressions (2026-12-28)
 
@@ -416,7 +436,7 @@ Asked whether the film earned the payback motive, Dan said:
 > "I did watch The Killer. I thought it was very boring and poor. Not a bad film per se, but certainly very, very mid. And when you have a very mid film coming from a filmmaker like Fincher, who has Michael Fassbender as his star, it just seems like a real big miss to me."
 
 **Fact check** ([Wikipedia](https://en.wikipedia.org/wiki/The_Killer_(2023_film)))
-- *Fassbender as the star:* Correct. He plays an unnamed hitman. This also confirms *The Killer* and "the hitman movie" in section 24 are the same film.
+- *Fassbender as the star:* Correct. He plays an unnamed hitman. "The hitman movie" in section 24 may be a different film, *Hit Man* (see section 38).
 - *Best objection:* Critics mostly liked it: 85% on Rotten Tomatoes and 73 on Metacritic.
 - *Useful link:* Andrew Kevin Walker, who wrote *Seven*, wrote the script. The same writer and director made one of Dan's favorites.
 
@@ -518,15 +538,143 @@ A longer first answer, heard on the call just before (speech recognition; confir
 - *Settles who gets the blame (section 27):* Both. The story and the directing.
 - *"Swing and a miss":* A baseball metaphor, so it stays (spec, section 6). It answers the "grand slam home runs" of the first film (section 26), and could be the closing line or the standfirst.
 
-**Still to ask, most useful first:**
-1. Do answers 1 to 8 still hold now that Dan has seen the whole film?
-2. Was *Cliff Booth* seen on Netflix or in IMAX, and on what screen? (It matters for "muted and muddled.")
-3. Is the film too kinetic for Cliff, or stuck in between? (Partly answered: "lands flat.")
-4. What should a Cliff Booth film have been about?
-5. What made the tennis and lunch scenes uncinematic, and is that the "Netflix movie" feeling?
-6. Which Pitt moment proves he carries the film, and what surprised Dan about Caan?
-7. Does Toni count as reason enough for Cliff to risk his life?
-8. Which film is Fincher's turning point, and why does *Dragon Tattoo* work when *Gone Girl* doesn't?
+### 31. The early opinions hold, and Karen got worse (spoken, evening of 2026-12-28)
+
+Asked whether the opinions given before finishing the film still hold (Debicki miscast, a slight noir that starts too late, muted and muddled), Dan said:
+
+> "No, those are all sort of, I sort of said that when we started the notes when I was kind of midway through the watch. But all those actually kept and I think got worse."
+
+> "I mean, I don't know how to say her name, Debicki. I've seen her in a few things. I forget what she's famous for. I think maybe The Crown. Um, but yeah, her like her final scene is really the demo derby, sort of sequence. And I just like I didn't buy her at all. Like I didn't buy that she was into Cliff. I could buy that she's an uppity, former movie critic, blah blah blah blah blah, who's an agent. Sort of."
+
+> "Here's the thing too, and I think that Tarantino gets this wrong. I don't think movie agents back then were like her. [...] it's almost like he fishhorn or shoehorned his character from the movie critic into this film, which he's almost maybe has admitted to on one level. But she just doesn't work. She's not convincing. Her portrayal and sort of transformation from kind of being not super into Cliff to like all of a sudden like falling for him is seems completely absurd to me."
+
+**Fact check**
+- *Answers 1 to 8:* Confirmed by Dan for the whole film.
+- *The Crown:* Correct. She played Princess Diana. Said "deh-BICK-ee."
+- *Final scene is the derby:* Close. The derby night is her last big sequence. In the [transcript](https://scrapsfromtheloft.com/movies/the-further-mis-adventures-of-cliff-booth-2026-transcript/), she and Cliff then go to a bar and walk to her car, and later she phones a radio station to dedicate a song to him. Say "her last big sequence."
+- *"Movie agents back then weren't like her":* Supported. Dan means personality, not gender. See section 34.
+- *"Shoehorned from The Movie Critic":* Partly supported. Fincher says Karen's speech was an essay Tarantino wrote for *The Movie Critic*, and that Tarantino asked him to find it a place (section 15). Nobody has said the whole character was. Asked how much came from it, Debicki said, "I don't actually know the answer to that question." Write "her big speech was."
+- *"Falling for him seems absurd":* Opinion. It goes with section 3.
+
+### 32. How Dan watched it (spoken, evening of 2026-12-28)
+
+> "On Netflix at home. But a good TV. It's a type of TV where you can tell the difference between film and like digital. Like you can just see it."
+
+- *Version:* The Netflix cut, with the changed wagon shot. The review should say it was watched at home, since the film also played in IMAX.
+- *Film or digital:* Dan's eye is right. The first film was shot on 35mm; this one was shot digitally, then printed to film and scanned back in (section 8).
+
+### 33. The look: money and locations, but no beauty (spoken, evening of 2026-12-28)
+
+> "I think too, like continuing on with my thoughts about the look of it, I don't know. Like, and this came up even with the trailer. [...] The trailer just looked super muddled, and like the actual movie itself doesn't really remedy that hardly at all. Like, there's not a lot of beautiful sequences here, despite shooting in beautiful locations. And despite a lot of money being put into this, maybe we can take a look at the cinematographer and see what was going on there. I don't know if Fincher was his own cinematographer,"
+
+**Fact check**
+- *Cinematographer:* Not Fincher. [Erik Messerschmidt](https://en.wikipedia.org/wiki/Erik_Messerschmidt) shot it. He also shot *Mindhunter* (16 episodes), *Mank* (which won him the Oscar) and *The Killer* for Fincher.
+- *The pattern:* [Jeff Cronenweth](https://en.wikipedia.org/wiki/Jeff_Cronenweth) shot *Fight Club*, *The Social Network*, *Dragon Tattoo* and *Gone Girl*, and did only the last few days of extra shooting here. So Dan's drift away from Fincher's work overlaps with the change of cinematographer. Two limits: *Gone Girl*, Dan's turning point, was Cronenweth too, and overlap isn't proof of cause.
+- *"A lot of money":* Correct. $120 million to $123 million, per Fincher.
+- *Best objection:* The look is on purpose (section 8): 1970s smog, and "not as hopeful as the first film."
+
+### 34. Karen has the wrong personality for a 1970s agent (spoken, evening of 2026-12-28)
+
+> "I wasn't talking about gender. I was talking about being an agent in that time period was not some uppity, stuffy thing. It was, in my recollection from what I know about Hollywood and the system, very much about chutzpah and sort of being a big sort of character. Those people did well in that industry, even on the agent side. [...] It's more personality type and who does well in an agent. You're a mover and a shaker. Right? Like that's a very specific type of person. That's more akin to like a used car salesman than a stuffy librarian, which is what she comes across as."
+
+**Fact check**
+- *Supported by the era's most famous agent.* Sue Mengers represented Barbra Streisand, Gene Hackman and Faye Dunaway, among others ([Wikipedia](https://en.wikipedia.org/wiki/Sue_Mengers)). [Sight and Sound](https://bfi.org.uk/sight-and-sound/news/sue-mengers-1932-2011) says she had a "mouth like a truck driver" and quotes her: "I'm so driven I would have signed Martin Bormann."
+- *Keep it to "the type who did well":* One agent is a strong example, not proof about all of them.
+- *Best objection:* Debicki calls Karen "sort of *accidentally* an agent," a critic whose first dream fell apart (Yahoo interview), so not fitting in may be the point.
+- *Keep:* "more akin to a used car salesman than a stuffy librarian."
+
+### 35. What "a Netflix movie" means (spoken, evening of 2026-12-28; Dan paused partway)
+
+> "It looks incredibly muddled. And smoggy, which whatever. That's fine if that's historically accurate. But that doesn't make for a good viewing experience, number one. The Netflix feeling that I'm talking about is a much deeper point. And it's not just about cinematography, it's about the entire production of the film. The production design, the casting, the costumes, the hair and makeup,"
+
+> "that tennis sort of sequence was particularly bad, specifically because like Fincher, who is known for these action sequences, specifically the one I'm pointing out is the rowing crew scene. In Social Network. He tries to replicate that here with a tennis game between like middle-aged people. Like it's honestly patently absurd. When I was watching it, I thought it was almost a joke. But it's not a joke."
+
+> "It to me speaks to something that is almost ineffable about what makes great film versus streaming films, which are [...] almost like universally not good."
+
+**Fact check**
+- *The rowing scene:* Correct. It's the Henley Royal Regatta sequence in *The Social Network*, known for its tilt-shift look ([SlashFilm](https://www.slashfilm.com/512968/david-finchers-explains-henley-royal-regatta-tiltshift-scene-the-social-network/)). It's a strong comparison: the same director's stylized sports sequence, 16 years apart.
+- *"He tries to replicate that":* Dan's reading. A quick search found no source saying Fincher meant it. Write "it plays like a copy of."
+- *"But it's not a joke":* **Needs care.** Decider's critic took it as comedy: "brief but hilarious," with a smashed racket as the punchline. Stronger: if it's a joke, it isn't funny.
+- *"Streaming films [...] universally not good":* Opinion, and an easy target. *Mank*, a Netflix film Dan hasn't seen, had ten Oscar nominations and won two. "Almost" helps; "so many streaming films" would be safer.
+- *Costumes and production design:* Trish Summerville and Donald Graham Burt.
+
+### 36. MUST INCLUDE: Sue Mengers (spoken, evening of 2026-12-28)
+
+> "So we need to have that, and I want that in the review about Sue. [...] I think that's another thing that just took me out of this film. We know, generally speaking, anybody who has any sort of historical or contextual knowledge about the industry knows that it is composed of very eccentric, very outgoing people. Right? You don't get a lot of quiet, studious people or agents in Hollywood. Like that doesn't even make any sense. You would how would you be successful? So I want that point taken in an essay about Sue, but how her characters doesn't make any sense."
+
+- **Dan's instruction:** The review must use Sue Mengers to show why Karen doesn't work as a 1970s agent. Facts and quotes are in section 34.
+
+### 37. Streaming films and craft (spoken, evening of 2026-12-28)
+
+> "I don't want to say that all streaming movies are bad. What I do want to say is there is a conspicuous lack of craft in Netflix movies, Amazon movies, that you do not see when a movie is done at a major studio. I don't know specifically what is going on. Someone could probably write a book about what is happening here. All I know is that movies produced for streamers are inherently feel less refined."
+
+> "I literally turned this movie off when it was done. I was like, okay, fine. And I wanted to start another one this morning, so I started Paper Tiger. [...] Immediately, it looked 10 times better than um, than Cliff Booth. Like it was like night and day better. And I was like, well, this is what a film looks like. I don't know if it was shot on film or what. [...] But ultimately, I think it's just this. If you see it, you know it. And I think that like streaming movies, just for some reason, have way less craft in them, and I don't really know why."
+
+**Fact check**
+- *This replaces* "almost like universally not good" in section 35. Dan does not want to say all streaming films are bad.
+- *[Paper Tiger](https://en.wikipedia.org/wiki/Paper_Tiger_(2026_film))* (2026): directed by James Gray and shot on 35mm by Joaquín Baca-Asay.
+- *"Major studio":* Not correct for *Paper Tiger*. It's independent, released in the US by Neon, on a $15 million budget. That's about an eighth of *Cliff Booth*'s $120 million or more. So the contrast to draw is streaming against films made for theaters, not streaming against major studios.
+- *A possible reason:* Netflix requires approved cameras with a true 4K sensor for its features, unless it approves an exception. Ari Mattes argued in [The Conversation](https://theconversation.com/films-made-for-netflix-look-more-like-tv-shows-heres-the-technical-reason-why-160259) (2021) that the images look too clean, using Fincher's *Mank* as an example. The rule may have changed since, so recheck.
+- *Best objections:* Films made for theaters are often digital too, and *The Social Network*, Dan's favorite for beauty, should be checked on this. Fincher calls Netflix the best experience he's had, so he doesn't blame it (section 25).
+
+### 38. "Why is this shot like a drug ad?" (spoken, evening of 2026-12-28)
+
+> "I think it's something that I've noticed over and over and over again. With specifically Netflix films, streaming originals, and we can even use The Killer. Not The Killer. Was it The Hitman? Um, by Richard Linklater. Uh, I remember being very excited about that movie. That was a big deal. It's going to be a Netflix movie. And I started watching it. And I was like, why is this shot like a drug ad? Why is this shot like an ad for a drug that cures psoriasis? Right? Like there's something so bizarrely uncinematic about a lot of the streaming original movies, even from, I think the more scary thing is these are movies coming from absolute pros and masters at filmmaking. So it's a little bit bizarre as to why these films are coming across that way."
+
+**Fact check**
+- *The film:* *Hit Man* (2023), directed by Richard Linklater, with Glen Powell ([Wikipedia](https://en.wikipedia.org/wiki/Hit_Man_(2023_film))).
+- *"Streaming original":* **Wrong for this film.** It was made independently on an $8.8 million budget. Netflix bought the rights for $20 million after it premiered at Venice in September 2023. It can't show what Netflix does to a production.
+- *Safer example:* *The Killer*, which Netflix did make.
+- *Best objection:* Critics loved *Hit Man* (95% on Rotten Tomatoes, 82 on Metacritic).
+- *Correction to section 24:* "The hitman movie" there may have meant *Hit Man*, not *The Killer*. Dan dislikes the look of both.
+- *Keep:* the psoriasis ad line.
+
+### 39. Pitt in the quiet scenes, and the script (spoken, evening of 2026-12-28)
+
+Asked which moment proves Pitt carries the film, Dan said:
+
+> "I mean, nothing does, because I feel like every scene that he's in, I'm just so centered on him. I mean, it's even the domestic scenes with his father. By the way, we need to call out, I forget who the actor is. It's the guy who played RoboCop. The original RoboCop, but he plays Cliff's father. He's phenomenal in this. He's not in it a ton, and he's mostly just sitting in a chair, like asleep or like being an ornery old man. So good. Those scenes with Cliff and his father, these are domestic scenes. They shouldn't mean anything. But he's just magnetic on screen as this character."
+
+> "Now, Brad Pitt, he has good roles, bad roles. [...] He's one of the best actors out there, who does not get credit for being one of the best actors out there. I mean, Fight Club, Seven, there's like a million others that you can name off. Uh, but it's really in those quieter moments here where he shines. And you're just like, man, I could watch this guy on screen. For just hours upon hours living his life. Which is what this movie I thought was supposed to be, but it's not."
+
+> "I mean, they shoehorned this freaking bizarro noir plot in there, and it's just like, what? [...] The writing in this is just, I find, to be quite poor. And was not well thought out, I don't think, as a script. Which is really a slight against Tarantino, I guess."
+
+- **Dan's instruction:** Call out Peter Weller (Gus Booth) by name.
+- *"Does not get credit":* **Risky.** Pitt won the supporting actor Oscar for playing Cliff in the first film. "Still underrated" is safer.
+- *What the film should have been:* Answered. Cliff living his life, not a noir. This updates section 7, where Dan said either could have worked.
+- *The script:* Dan calls the writing "quite poor." With section 30, the blame is on both story and directing.
+
+### 40. Fincher's turning point, settled (spoken, evening of 2026-12-28)
+
+Asked whether *The Social Network* was the last one Dan loved and *Gone Girl* was where Dan lost him:
+
+> "Yes, that's correct, 100%."
+
+- This settles the question left open in section 25. *Zodiac* was the first warning sign, *The Social Network* the last great one, and *Gone Girl* the break.
+
+### 41. Toni isn't reason enough (spoiler) (spoken, evening of 2026-12-28)
+
+Asked whether Dan believed Cliff cared about Toni enough to risk his life:
+
+> "No. Not at all. It made no sense to me."
+
+- With section 23, neither motive (Toni or Hot Rod) convinced Dan. That's the core complaint about the ending.
+
+### 42. Scott Caan, and a mishmash of performances (spoken, evening of 2026-12-28)
+
+> "Yeah, I haven't loved his acting. I love his father. His father is one of my favorite actors. Specifically him in Thief. It's definitely one of my favorite now. Films, and he's just a phenomenal actor. Also, The Gambler. He's so good in."
+
+> "Scott [Caan] to me has always been a guy who felt a little bit like a nepo baby. Like riding in the on the coattails of his father. And he didn't really ever seem to come into his own. But here he did. Here I don't know, he just really, like, again, with like the Brad Pitt thing, lights up the screen when he's on it. It's like, I believe his character. I believe that he's that guy. And he really just, I think, hits a home run."
+
+> "It's such an odd movie where you have such good performances. Like Brad Pitt's phenomenal. Um, uh, Peter, whatever his name is, Weller, the father, is phenomenal. Scott [Caan] is just fantastic. Probably the best acting I've ever seen him do. And then you have these side characters like [Debicki] and whoever plays the wife who's supposed to get killed. It's Mike Flanagan's wife in real life. She's not very good. And she tends to be very, very good and stuff. So it's a really mishmash of performances and sort of ups and downs with this movie."
+
+**Fact check**
+- *James Caan:* *Thief* (1981, Michael Mann) and *The Gambler* (1974, Karel Reisz). He died in July 2022 ([Wikipedia](https://en.wikipedia.org/wiki/James_Caan)).
+- *"Nepo baby":* Fine as Dan's impression ("always felt a little like"), and the praise answers it. Don't state it as fact.
+- *"Mike Flanagan's wife":* **Wrong, leave it out.** Toni is played by Carla Gugino. She isn't married to Flanagan; she has been with Sebastián Gutiérrez since 1996. She works with Flanagan often: *Gerald's Game*, *The Haunting of Hill House*, *Bly Manor* and *The Fall of the House of Usher* ([Wikipedia](https://en.wikipedia.org/wiki/Carla_Gugino)).
+- *Gugino "not very good":* Opinion. Critics who agree blame the part: RogerEbert.com says she is "totally wasted here," and ReelViews calls the role underwritten. That also fits Dan's own standard of rarely blaming the actor.
+- *Pattern:* The three men Dan praises have the fuller parts. The two women's roles are the ones Dan finds weakest. Dan hasn't said this; ask before using it.
+- *"Hits a home run":* Baseball, so it stays.
 
 ## 5. Facts to watch
 
