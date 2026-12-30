@@ -24,7 +24,7 @@
 
 site:
   hidden_preview: false         # true = keep search engines away. false = open to everyone (since Dec 16).
-  countdown_at: 8              # lowest live rank. 12 = On the Bubble + No. 20 down to No. 12 show. 1 = all films live.
+  countdown_at: 7              # lowest live rank. 12 = On the Bubble + No. 20 down to No. 12 show. 1 = all films live.
   url: "https://film.danielwipert.com"
   year: 2026
   list_size: 20
@@ -1165,17 +1165,63 @@ films:
     country: "USA"
     runtime: 107
     language: "English"
-    writers: "Tom Dean, William Thomas Dean IV"
+    writers: "Tom Dean"
     stars: "Samara Weaving, Kyle Gallner, Kyra Sedgwick, Jon Gries"
     cinematographer: "Jean-Philippe Bernier"
     production: "Bee-Hive Productions, Star Thrower Entertainment"
-    distributor: "[Distributor]"
+    distributor: "Magnolia Pictures"
     trailer_url: "https://www.youtube.com/watch?v=fNdC6SJ-TxY"
     where_to_watch: [{"label": "Netflix", "url": "https://www.themoviedb.org/movie/1329471-carolina-caroline/watch?locale=US"}]
-    standfirst: "[One sentence on why this film made the list.]"
+    standfirst: "A deceptively simple crime romance about two people caught in a massive ocean of emotion."
     pull_quote: ""
     essay: |
-      [Your essay or Letterboxd review goes here.]
+      Out at a quarry at night, Caroline strips off her clothes in the headlights of the car and jumps into the water, and Oliver dives in after her. I really loved this scene. It’s hypnotic, and the desire between them is palpable. There tends to be an almost magnetic or gravitational force that brings young people together when they’re attracted to each other, and *Carolina Caroline* (2025) puts you right inside it.
+
+      I was very surprised by how strongly I felt it. I’d been hearing about this movie for maybe a year, and it kept popping up on streaming services and Letterboxd. What I found was a pretty classic crime noir romance. Caroline (Samara Weaving) works at a gas station in a small Texas town. She falls for Oliver (Kyle Gallner), a con man, and the two of them start robbing banks across the South on the way to find the mother who left her. It’s a deceptively simple story, and that’s when these noir romances work best.
+
+      ## A Home Run
+
+      The romance has to carry a story that simple. Romance is a trope in so many different movies: rom-coms, noir films, crime films, comedies. But realistic romance is incredibly difficult to depict, because it relies so heavily on very good writing, very good acting and just plain chemistry between the two leads. *Carolina Caroline* is a home run in that department. The attraction feels authentic and grounded, like it came out of lived experience.
+
+      The crux of why it works is the two characters, and Tom Dean’s script writes them very, very, very well. Caroline comes across as a bit naive, but she’s not totally naive. She’s a novice when it comes to crime, but she has some street smarts, and she reads people really well.
+
+      I know Weaving more as a kinetic and ironic actor. Think *Ready or Not* (2019). She visually pops on screen. Here her intense beauty is played down, and the emphasis is on her emotional action. One thing I had not seen from her was a deep emotional well, and this role stretched her until we got it. Sheila O’Malley at [RogerEbert.com](https://www.rogerebert.com/reviews/carolina-caroline-samara-weaving-kyle-gallner-film-review-2026) writes that Caroline “got her heart broken before she even had a memory, and life has never been right for her since.”
+
+      ## Just Unknowable Enough
+
+      Caroline’s heartbreak gets explained. Oliver mostly doesn’t, and that makes him an even more fascinating character. When you write a criminal, or anyone who socially transgresses, there’s an immediate reflex to give him some sort of clear motive. Right, well, you know, his father beat him.
+
+      This film resists that reflex. Oliver has his arguments for robbing banks, but we don’t really know, fully, why he chooses crime, and he’s still a mystery by the end. Gallner gives him one consistent vibe throughout the movie: slick, sly, just gliding along. In [Variety](https://au.variety.com/2026/film/reviews/carolina-caroline-review-37373/), Guy Lodge writes that Gallner “keeps Oliver just unknowable enough to sustain an edgy crackle of tension.” I agree, and I think the mystery feeds the relationship.
+
+      ## Off the Mile Markers
+
+      Lodge also grants that the premise “could be copy-pasted from innumerable American road movies,” before arguing that the film adds up to more than that. He’s right on both counts. The film reminds me a lot of Nicholas Ray’s *They Live by Night* (1948), with its young lovers on the run. *Gun Crazy* (1950) and *Bonnie and Clyde* (1967) are on the same road.
+
+      I was surprised by how much this film leans into genre without feeling like a genre work. It isn’t hitting the touchstones and the mile markers. It didn’t feel rote, or like a well-trodden path. It felt kind of fresh. The look helps. It’s sultry, so it fits the noir story, and there’s maybe even a little erotic thriller going on.
+
+      ## In the Ocean
+
+      What the film takes from noir runs deeper than the look. There are forces in the world that are stronger than us, that control us. Maybe not completely, but the way the ocean forces you one way or another when you’re in it. We don’t really have particular words for them. We say love, we say loyalty, we say family. But they’re these very, very big, monstrous things, almost like a massive cloud in the sky. We like to think that we can navigate the world by our own will. It turns out we’re really just in this massive ocean of emotion and history and desire, and we can’t fully control what we’re doing.
+
+      That’s the core of what noir is really about. It’s the same thing I took from *Paper Tiger* (2026): the world is so much bigger than you. *Carolina Caroline* gives us the feeling that these two people were fated to come together.
+
+      (Warning: spoilers from here on.) It gives us the feeling that they were fated to end, too. Oliver kills a cop on the run. Later the police surround the two of them at a roadhouse. Oliver fires into the air so Caroline can get away, then fires toward the police, and they kill him. His death was unexpected, and it felt jarring in a good way. He spends the whole movie gliding along, but in the end he makes sure his lover isn’t caught, so there was something deeper going on. There’s something almost poetically fatalistic and tragic about the whole thing, almost Shakespearean.
+
+      ## A Few Missing Beats
+
+      I just wish a little more happened before we got there. The story works because it’s distilled, but it almost feels like we’re missing a few story beats. I felt it most in the search for the mother, which was a little undercooked to me. Oliver can stay a mystery. The mother is the reason they’re headed to South Carolina in the first place.
+
+      ## A World of Its Own
+
+      *Carolina Caroline* is a companion piece to [*Union County*](https://film.danielwipert.com/reviews/union-county/) (2026). They’re two sides of rural America, or maybe of American rural noir, with people struggling on the outskirts. I know these places well. I’ve lived in Georgia, North Carolina, Virginia, St. Louis and Nashville, and I know what happens to the vibe when you get outside the bigger cities. It’s quiet, it’s isolating, and things feel a little bit more desperate.
+
+      The two films get at those places from opposite directions. *Union County* feels like a real place and a real story, a naturalistic depiction of addiction in America. *Carolina Caroline* feels almost like a storybook reality. It’s more formalist, a world built rather than observed.
+
+      That formalism is why I put it above both *Union County* and [*You Can See Everything*](https://film.danielwipert.com/reviews/you-can-see-everything/) (2026), Nathan Fielder and Lance Oppenheim’s absurdist attempt at creative nonfiction. I give more credit when you create a world of your own. There is something deeply alluring about an imagined reality. There’s something freeing about it, and it almost allows us to get closer to the emotional reality of our lives.
+
+      That’s what happens in those headlights. The quarry and the car belong to the storybook. The pull between those two people is real.
+
+      Current Rating: 86/100
 
   - rank: 6
     slug: the-invite-2026

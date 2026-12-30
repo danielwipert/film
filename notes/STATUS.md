@@ -1,6 +1,6 @@
 # Handoff: to-do list and review status
 
-Last updated December 28, 2026. Start here to pick the work back up.
+Last updated December 30, 2026. Start here to pick the work back up.
 
 ## To-do
 
@@ -28,7 +28,8 @@ Last updated December 28, 2026. Start here to pick the work back up.
 
 **Top 20 of 2026**
 
-- [ ] Release Nos. 7 to 1, one at a time. Nos. 7 and 6 still need a review. Nos. 5 to 1 have text to look over first, and Nos. 5 and 3 also need a standfirst (the one-line summary).
+- [ ] Release Nos. 6 to 1, one at a time. No. 6 still needs a review. Nos. 5 to 1 have text to look over first, and Nos. 5 and 3 also need a standfirst (the one-line summary).
+- [ ] *Carolina Caroline*: Dan line edits the live review. Claude links the *Paper Tiger* mention once that review is live.
 - [ ] Write the editor's note for the Top 20 page. It stays hidden until it's written.
 - [ ] After No. 1 is out, change the home page from the Top 20 to the newest reviews.
 - [ ] Optional: fill in the missing writers for No. 8. The distributor is also blank for every film, and TMDB doesn't supply it.
@@ -45,7 +46,7 @@ Stages: fact sheet, interview, draft, copy edit, fact check, ready, live.
 
 ### Top 20 of 2026
 
-Nos. 7 to 1 aren't released yet. Their text is in [films.yaml](../films.yaml).
+Nos. 6 to 1 aren't released yet. Their text is in [films.yaml](../films.yaml).
 
 | No. | Film | Score | Stage |
 | --- | --- | --- | --- |
@@ -63,9 +64,11 @@ Nos. 7 to 1 aren't released yet. Their text is in [films.yaml](../films.yaml).
 | 10 | *Pillion* | 83 | Live |
 | 9 | *Union County* | 84 | Live |
 | 8 | *You Can See Everything* | 85 | Live |
+| 7 | *Carolina Caroline* | 86 | Live |
 
 ## Change log (newest first)
 
+- December 30, 2026, 3:42 p.m. Central: *Carolina Caroline* published as No. 7. Dan will line edit the live version.
 - December 29, 2026, 10:00 p.m. Central: *Resident Evil* republished with Dan's line edit.
 - December 28, 2026, 9:30 p.m. Central: *The Housemaid* republished with Dan's line edit; Dan cut the last section, "Spill the Tea."
 - December 28, 2026, 9:00 p.m. Central: *Mother Mary* republished with Dan's line edit; the last section, "For Those Who Like the Abyss," was cut by Dan.
