@@ -68,6 +68,7 @@ Nos. 6 to 1 aren't released yet. Their text is in [films.yaml](../films.yaml).
 
 ## Change log (newest first)
 
+- December 31, 2026, 7:05 a.m. Central: *I Love Boosters* republished with Dan's line edit.
 - December 30, 2026, 9:55 p.m. Central: *Insidious: Out of the Further* republished with Dan's line edit.
 - December 30, 2026, 9:30 p.m. Central: *Idiots* republished with Dan's line edit.
 - December 30, 2026, 7:00 p.m. Central: *Resident Evil* republished with the repetition cut (18 small edits Dan approved).
