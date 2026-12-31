@@ -68,6 +68,7 @@ Nos. 6 to 1 aren't released yet. Their text is in [films.yaml](../films.yaml).
 
 ## Change log (newest first)
 
+- December 30, 2026, 7:00 p.m. Central: *Resident Evil* republished with the repetition cut (18 small edits Dan approved).
 - December 30, 2026, 3:42 p.m. Central: *Carolina Caroline* published as No. 7. Dan will line edit the live version.
 - December 29, 2026, 10:00 p.m. Central: *Resident Evil* republished with Dan's line edit.
 - December 28, 2026, 9:30 p.m. Central: *The Housemaid* republished with Dan's line edit; Dan cut the last section, "Spill the Tea."
