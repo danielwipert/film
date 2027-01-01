@@ -68,6 +68,7 @@ Nos. 6 to 1 aren't released yet. Their text is in [films.yaml](../films.yaml).
 
 ## Change log (newest first)
 
+- January 1, 2027, 3:20 p.m. Central: *I Play Rocky* republished with Dan's line edit.
 - December 31, 2026, 7:45 a.m. Central: *Obsession* republished with Dan's line edit.
 - December 31, 2026, 7:05 a.m. Central: *I Love Boosters* republished with Dan's line edit.
 - December 30, 2026, 9:55 p.m. Central: *Insidious: Out of the Further* republished with Dan's line edit.
