@@ -35,7 +35,7 @@ These apply to every review on film.danielwipert.com, whether Dan writes it or C
 4. **Make each point once.** If a later passage makes the same point in new words, keep the stronger one. Bring an idea back only if it adds something new.
 5. **Deliberate repeats stay.** Keep a refrain, a callback or a repeat for rhythm or a laugh. If it's unclear whether Dan meant it, flag it and let him decide.
 
-**Check before Dan sees a draft:** Read it once just for repeats, including the standfirst and headers. Fix the clear ones and list the judgment calls for Dan.
+**When to check:** In each Edit Pass, the New Yorker Copy Editor reads the review once just for repeats, including the standfirst and headers. Fix the clear ones and list the judgment calls for Dan.
 
 ### Conventions
 
@@ -47,13 +47,31 @@ These apply to every review on film.danielwipert.com, whether Dan writes it or C
 
 ### How a review gets made
 
-1. **Interview first.** Ask Dan questions one at a time and keep his answers in a notes doc. No review prose until he says so.
-2. **Draft from the notes,** using "From notes to draft" below. For a rewrite, find his original dictated notes as well as the live review.
-3. **Mark new ideas `[added]`** and settle each one with Dan.
-4. **Check for repeats** before Dan sees the draft, using "Repetition" above.
-5. **Dan edits,** then Claude copy edits and lists every change.
-6. **Check the facts:** directors, stars, years, box office, and every quote at its source.
-7. **Publish only after Dan's OK.**
+1. **Fact sheet.** Claude builds a notes doc with the basic facts before Dan talks.
+2. **Interview.** Claude asks Dan questions one at a time and records his answers in the notes doc. No review prose until Dan says to draft.
+3. **Outline.** Claude offers a few short outline options as a logic gate, and Dan picks one.
+4. **Draft.** Claude turns the notes into a well-organized essay that follows the outline. The only job here is getting Dan's voice and ideas down in a good order.
+   - Claude adds only short links between ideas, facts the reader needs and up to three critic quotes, each from a different critic or source. Every addition is marked `[added]`.
+   - Claude checks the draft against Dan's best lines in the notes and lists up to five that were left out under the draft. Dan says if any go back in.
+5. **Edit Pass 1.** The four editors below read the draft before Dan does.
+6. **Line edit.** Dan edits the essay, settles each `[added]` mark and looks at the left-out lines.
+7. **Edit Pass 2.** The same four editors read it again, in the same order. Claude lists the changes for Dan.
+8. **Dan's OK.** Nothing is published without it.
+9. **Publish.** Claude publishes the review and checks the live page.
+10. **Log it.** Claude updates the status doc.
+
+For a rewrite, find Dan's original dictated notes as well as the live review. Draft with "From notes to draft" below. The review spec (`Film_Review_Spec.md` in the project files) lists the same steps. Change both together.
+
+### The Edit Pass
+
+Four separate editors read the essay one after another, and each has one job:
+
+1. **Flow Editor.** Makes the prose super smooth and easy to read.
+2. **New Yorker Copy Editor.** Old school, like Harold Ross with a cigar in his mouth, making sure the copy is world class. This editor also does the repeat check.
+3. **Voice Editor.** Compares the essay with Dan's notes and restores anything that stopped sounding like Dan or misrepresents what he said. In Edit Pass 2, Dan's line edit counts as his voice too.
+4. **Fact Checker.** The wonky nerd, at the level of the *Financial Times*. Checks every fact, quote and source. Works with no context and is never the writer.
+
+The Edit Pass runs at least twice: after the draft and again after Dan's line edit. No editor changes Dan's opinions or cuts his best lines.
 
 Model: *Clayface* (published December 22, 2026).
 
@@ -571,13 +589,13 @@ Write one sentence for each. If you cannot answer the first, keep researching.
 
 ### Five passes after you draft
 
-Leave the draft overnight if you can. Then make one pass at a time, in this order, so you never polish a paragraph you are about to cut.
+Leave the draft overnight if you can. Then make one pass at a time, in this order, so you never polish a paragraph you are about to cut. Film reviews go through the Edit Pass in the site rules, and its editors can use these checks.
 
 1. **Argument.** Read only the first sentence of each paragraph. Move or cut whatever does not serve your claim, question or purpose. Then read the whole draft and check that no line contradicts another.
 2. **Evidence.** Check every name, number, date and quote against its source. Label inferences as inferences.
 3. **Fairness.** Reread the draft as the people you describe or disagree with would. Strengthen their case where it feels thin.
 4. **Sentences.** Follow the steps under “Smoothing a draft,” then replace abstract nouns.
-5. **Words.** Search for the words and constructions in the lists above, but leave deliberate voice choices alone. If the draft began as dictated notes, check that every vivid line survived. For a review, read once just for repeats, following “Repetition” in the site rules. Then try to cut a tenth of the length.
+5. **Words.** Search for the words and constructions in the lists above, but leave deliberate voice choices alone. If the draft began as dictated notes, check that every vivid line survived. Then try to cut a tenth of the length, except in a film review.
 
 ### Final check
 
@@ -620,7 +638,7 @@ Use exact nouns and physical verbs. Cut stock abstractions.
 Vary sentence length. Keep subject and verb close together.
 Repeat plain terms (names, genre words, craft terms) instead of straining for synonyms.
 In a review, use descriptive words, phrases and images once, and make each point once. Keep deliberate repeats.
-Before the author sees a review draft, read it once just for repeats, including the standfirst and headers. Fix the clear ones and list the judgment calls.
+In a review, check for repeats during the Edit Pass, including the standfirst and headers. Fix the clear ones and list the judgment calls.
 Move between close-up, mechanism and wide view.
 Do not announce or over-explain.
 Quote only when the exact words matter.
@@ -650,4 +668,6 @@ These decisions were made on December 22, 2026, unless a row gives another date.
 | What to add after the first test | A voice rule and a contradiction check | The word rules would have cut deliberate slang, and no pass looked for contradictions | Voice; Five passes |
 | How closely to follow dictated notes | Keep the phrases, fix the structure | Keeps the voice and the flow | Voice |
 | When words can repeat (January 2, 2027) | Plain terms can. Descriptive words, phrases and points get one use. Deliberate repeats stay. | Dan kept finding repeats while line editing | Repetition, in the site rules |
+| How a review gets drafted (January 2, 2027) | Dan picks from a few outlines. The draft adds only short links, needed facts and up to three critic quotes. Up to five left-out lines are listed under it. | The draft is only for Dan's voice and ideas, in a good order | How a review gets made, in the site rules |
+| How a review gets edited (January 2, 2027) | An Edit Pass before and after Dan's line edit: Flow Editor, New Yorker Copy Editor, Voice Editor, Fact Checker. The repeat check moves to the Copy Editor, and reviews skip "cut a tenth." | One job per editor, and polishing stays out of the draft | The Edit Pass, in the site rules |
 | Whether the habits list is right | Open: check it against raw dictated notes | The list comes from one LLM-drafted review | Voice |
