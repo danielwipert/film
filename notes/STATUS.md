@@ -68,6 +68,7 @@ Nos. 6 to 1 aren't released yet. Their text is in [films.yaml](../films.yaml).
 
 ## Change log (newest first)
 
+- January 2, 2027, 11:05 a.m. Central: *Gail Daughtry and the Celebrity Sex Pass* republished after a full copy edit.
 - January 2, 2027, 10:40 a.m. Central: repetition check on all 15 live essays (*Clayface* and Nos. 20 to 7), using the new rule in the style guide.
 - January 1, 2027, 10:10 p.m. Central: *Gail Daughtry and the Celebrity Sex Pass* republished with Dan's line edit and a cut for repetition.
 - January 1, 2027, 9:30 p.m. Central: swapped two ranks. *I Play Rocky* is now No. 12 and *Project Hail Mary* is No. 13.
