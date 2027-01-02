@@ -58,7 +58,8 @@ These apply to every review on film.danielwipert.com, whether Dan writes it or C
 7. **Edit Pass 2.** The same four editors read it again, in the same order. Claude lists the changes for Dan.
 8. **Dan's OK.** Nothing is published without it.
 9. **Publish.** Claude publishes the review and checks the live page.
-10. **Log it.** Claude updates the status doc.
+10. **Letterboxd.** Claude adds the final text to the Letterboxd copies page, and Dan pastes it there.
+11. **Log it.** Claude updates the status doc.
 
 For a rewrite, find Dan's original dictated notes as well as the live review. Draft with "From notes to draft" below. The review spec (`Film_Review_Spec.md` in the project files) lists the same steps. Change both together.
 

@@ -29,6 +29,7 @@ Built the same way as Uncharted Tracks (the songs site).
 | `templates/` | The page layouts (HTML with blanks that `build.py` fills in), including the "Please stand by" 404 page. |
 | `static/` | The stylesheet, the favicon files (`static/img/icons/`) and the original film stills (`static/img/stills/`). |
 | `tools/pull_letterboxd.py` | Copies your Letterboxd reviews into `films.yaml` from your Letterboxd data export. |
+| `tools/make_letterboxd.py` | The other direction: turns finished reviews into text to paste into Letterboxd. |
 | `tools/fill_tmdb.py` | Fills directors, credits, runtimes, trailers, where to watch and a still for each film from TMDB. |
 | `.github/workflows/tmdb.yml` | The "Fill film facts from TMDB" button in the Actions tab. |
 | `tests/films_test.yaml` | Stand-in data with the whole countdown live, for checking the design. |
@@ -88,6 +89,20 @@ The film keeps its page at `/reviews/cliff-booth/`. Once No. 9 is released, the 
 1. In `films.yaml`, fill in the film: director, essay, standfirst, credits.
 2. Lower `countdown_at` by one (21 = nothing live, 20 = No. 20 is live, ... 1 = all out).
 3. Save, commit and push. GitHub builds and publishes the site in about a minute.
+
+## Making a Letterboxd version
+
+1. Run this from the repo folder, with the name at the end of each film's web address:
+
+   ```
+   python tools/make_letterboxd.py pillion union-county
+   ```
+
+2. Open `_letterboxd/index.html` in your browser.
+3. Press **Copy review**, then paste it into your review on Letterboxd.
+4. If the page says the review has spoilers, mark it that way on Letterboxd too.
+
+Don't run `pull_letterboxd.py --force` afterward. It would replace the essays in `films.yaml` with the pasted Letterboxd versions.
 
 ## Adding a film still
 
