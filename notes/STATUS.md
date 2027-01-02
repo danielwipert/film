@@ -58,8 +58,8 @@ Nos. 6 to 1 aren't released yet. Their text is in [films.yaml](../films.yaml).
 | 16 | *Insidious: Out of the Further* | 73 | Live |
 | 15 | *I Love Boosters* | 67 | Live |
 | 14 | *Obsession* | 74 | Live |
-| 13 | *I Play Rocky* | 76 | Live |
-| 12 | *Project Hail Mary* | 75 | Live |
+| 13 | *Project Hail Mary* | 75 | Live |
+| 12 | *I Play Rocky* | 76 | Live |
 | 11 | *Gail Daughtry and the Celebrity Sex Pass* | 85 | Live |
 | 10 | *Pillion* | 83 | Live |
 | 9 | *Union County* | 84 | Live |
@@ -68,6 +68,7 @@ Nos. 6 to 1 aren't released yet. Their text is in [films.yaml](../films.yaml).
 
 ## Change log (newest first)
 
+- January 1, 2027, 9:30 p.m. Central: swapped two ranks. *I Play Rocky* is now No. 12 and *Project Hail Mary* is No. 13.
 - January 1, 2027, 3:45 p.m. Central: *Project Hail Mary* republished with Dan's line edit.
 - January 1, 2027, 3:20 p.m. Central: *I Play Rocky* republished with Dan's line edit.
 - December 31, 2026, 7:45 a.m. Central: *Obsession* republished with Dan's line edit.
