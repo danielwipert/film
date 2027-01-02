@@ -43,3 +43,4 @@
 | 2026-12-28 | Every film has one permanent page at /reviews/<name>/, named by title and not by rank; the Top 20 lives at /top-20/2026/ and links to those pages | Ranks change and every year has a No. 12; a film keeps one page however many lists it's on | build.py, films.yaml |
 | 2026-12-28 | Old /film/12/ style addresses are dropped, with no forwarding | Dan wants a clean slate; the pages were only weeks old | build.py |
 | 2026-12-28 | The Top 20 stays the home page until No. 1 is out | The countdown is still running | build.py |
+| 2027-01-02 | Repetition rule added: plain terms can repeat; descriptive words, phrases and points get one use; check for repeats before Dan sees a draft | Dan kept finding repeated words and phrases while line editing | STYLE_GUIDE.md |

@@ -25,6 +25,18 @@ These apply to every review on film.danielwipert.com, whether Dan writes it or C
 - **Credits:** two films at most in one sentence.
 - **Baseball metaphors stay,** even when another review already uses one.
 
+### Repetition
+
+**Make every repeat earn its place**
+
+1. **Plain terms can repeat.** Names, genre words and craft terms, such as "absurdist," "noir" or "parody," are fine to reuse. If a natural alternative fits, such as "alt comedy," use it. Never swap in a strained synonym or one that changes the meaning.
+2. **Descriptive words get one use.** Praise, strong adjectives and vivid verbs, such as "magical" or "fantastic," appear once per review. On a second use, cut it or say something more specific.
+3. **Phrases and images get one use.** This covers metaphors, jokes and distinctive turns of phrase. Check the standfirst and headers too, since they often give away a line from the body.
+4. **Make each point once.** If a later passage makes the same point in new words, keep the stronger one. Bring an idea back only if it adds something new.
+5. **Deliberate repeats stay.** Keep a refrain, a callback or a repeat for rhythm or a laugh. If it's unclear whether Dan meant it, flag it and let him decide.
+
+**Check before Dan sees a draft:** Read it once just for repeats, including the standfirst and headers. Fix the clear ones and list the judgment calls for Dan.
+
 ### Conventions
 
 - **Film titles:** always in italics (`*Anchorman*` in `films.yaml`), and TV shows and series too. No italics in headings or the standfirst, because the site styles those.
@@ -38,9 +50,10 @@ These apply to every review on film.danielwipert.com, whether Dan writes it or C
 1. **Interview first.** Ask Dan questions one at a time and keep his answers in a notes doc. No review prose until he says so.
 2. **Draft from the notes,** using "From notes to draft" below. For a rewrite, find his original dictated notes as well as the live review.
 3. **Mark new ideas `[added]`** and settle each one with Dan.
-4. **Dan edits,** then Claude copy edits and lists every change.
-5. **Check the facts:** directors, stars, years, box office, and every quote at its source.
-6. **Publish only after Dan's OK.**
+4. **Check for repeats** before Dan sees the draft, using "Repetition" above.
+5. **Dan edits,** then Claude copy edits and lists every change.
+6. **Check the facts:** directors, stars, years, box office, and every quote at its source.
+7. **Publish only after Dan's OK.**
 
 Model: *Clayface* (published December 22, 2026).
 
@@ -351,7 +364,7 @@ Prose feels effortless when each sentence begins where the reader already is and
 
 **2. Keep the cast small.** Underline the subject of every sentence in a paragraph. They should name one or two people or things, or form a chain like the one above. Five unrelated subjects make a paragraph feel jumpy even when its logic is sound.
 
-**3. Repeat the key word.** Do not call the same thing “the company,” “the firm” and “the retail giant” to avoid repetition. The reader will wonder whether they are three things. Use the same noun, or a pronoun with only one possible owner.
+**3. Repeat plain terms.** This covers names, genre words and craft terms, not descriptive words or phrases (see “Repetition” in the site rules). Do not call the same thing “the company,” “the firm” and “the retail giant” to avoid repetition. The reader will wonder whether they are three things. Use the same noun, or a pronoun with only one possible owner.
 
 **4. Point clearly.** Follow “this” with a noun: “this delay,” “this bargain.” A bare “this” sends the reader back to search.
 
@@ -564,7 +577,7 @@ Leave the draft overnight if you can. Then make one pass at a time, in this orde
 2. **Evidence.** Check every name, number, date and quote against its source. Label inferences as inferences.
 3. **Fairness.** Reread the draft as the people you describe or disagree with would. Strengthen their case where it feels thin.
 4. **Sentences.** Follow the steps under “Smoothing a draft,” then replace abstract nouns.
-5. **Words.** Search for the words and constructions in the lists above, but leave deliberate voice choices alone. If the draft began as dictated notes, check that every vivid line survived. Then try to cut a tenth of the length.
+5. **Words.** Search for the words and constructions in the lists above, but leave deliberate voice choices alone. If the draft began as dictated notes, check that every vivid line survived. For a review, read once just for repeats, following “Repetition” in the site rules. Then try to cut a tenth of the length.
 
 ### Final check
 
@@ -605,7 +618,9 @@ USUALLY (break one only if the reader gains)
 Open on something concrete and specific, then zoom out.
 Use exact nouns and physical verbs. Cut stock abstractions.
 Vary sentence length. Keep subject and verb close together.
-Repeat key terms instead of varying them.
+Repeat plain terms (names, genre words, craft terms) instead of straining for synonyms.
+In a review, use descriptive words, phrases and images once, and make each point once. Keep deliberate repeats.
+Before the author sees a review draft, read it once just for repeats, including the standfirst and headers. Fix the clear ones and list the judgment calls.
 Move between close-up, mechanism and wide view.
 Do not announce or over-explain.
 Quote only when the exact words matter.
@@ -623,7 +638,7 @@ If rules conflict: accuracy, clarity, fairness, purpose, flow, style.
 
 ## Decision log
 
-These decisions were made on December 22, 2026. The last row is still open.
+These decisions were made on December 22, 2026, unless a row gives another date. The last row is still open.
 
 | Decision | Choice | Why | Where it lives |
 | --- | --- | --- | --- |
@@ -634,4 +649,5 @@ These decisions were made on December 22, 2026. The last row is still open.
 | How to start a draft | One-table mode picker at the top | Takes under a minute | Pick your mode |
 | What to add after the first test | A voice rule and a contradiction check | The word rules would have cut deliberate slang, and no pass looked for contradictions | Voice; Five passes |
 | How closely to follow dictated notes | Keep the phrases, fix the structure | Keeps the voice and the flow | Voice |
+| When words can repeat (January 2, 2027) | Plain terms can. Descriptive words, phrases and points get one use. Deliberate repeats stay. | Dan kept finding repeats while line editing | Repetition, in the site rules |
 | Whether the habits list is right | Open: check it against raw dictated notes | The list comes from one LLM-drafted review | Voice |
