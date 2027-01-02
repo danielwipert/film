@@ -36,7 +36,7 @@ Last updated December 30, 2026. Start here to pick the work back up.
 
 ## Where each review stands
 
-Stages: fact sheet, interview, draft, copy edit, fact check, ready, live.
+Stages: fact sheet, interview, outline, draft, Edit Pass 1, line edit, Edit Pass 2, ready, live.
 
 ### Standalone reviews
 

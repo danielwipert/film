@@ -44,3 +44,4 @@
 | 2026-12-28 | Old /film/12/ style addresses are dropped, with no forwarding | Dan wants a clean slate; the pages were only weeks old | build.py |
 | 2026-12-28 | The Top 20 stays the home page until No. 1 is out | The countdown is still running | build.py |
 | 2027-01-02 | Repetition rule added: plain terms can repeat; descriptive words, phrases and points get one use; check for repeats before Dan sees a draft | Dan kept finding repeated words and phrases while line editing | STYLE_GUIDE.md |
+| 2027-01-02 | New review process: Dan picks an outline, then draft, Edit Pass 1, Dan's line edit, Edit Pass 2, Dan's OK. The Edit Pass is four editors: Flow, New Yorker Copy, Voice, Fact Checker. The repeat check moves from the draft to the Copy Editor | The draft is only for Dan's voice and ideas; each editor has one job | STYLE_GUIDE.md, Film_Review_Spec.md (project files) |
