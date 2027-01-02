@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Letterboxd copies</title>
+<meta name="claude:search" content="Film reviews formatted for Letterboxd. Pick a film, press Copy review and paste it into Letterboxd. Each film shows a preview and whether to tick the spoiler box.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Sans:ital,wght@0,400;0,600;1,400&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#15181b);--ink:light-dark(#15181b,#f1f3f4);--line:light-dark(#d5d9dc,#3a4147);--top:#1f4e8c;--go:#ffc931}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+header{background:var(--top);color:#fff;padding:28px 20px}
+header>*,main{max-width:720px;margin-inline:auto}
+h1{font:400 clamp(32px,7vw,48px)/1.1 Anton,Impact,sans-serif;margin:0 auto 12px}
+ol{padding-left:1.3em;margin-block:0}
+main{padding:0 20px 60px}
+section{padding:28px 0;border-bottom:1px solid var(--line)}
+h2{font:400 30px/1.15 Anton,Impact,sans-serif;margin:0 0 12px}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+button,.row a{font:600 16px/1 "IBM Plex Sans",system-ui,sans-serif;min-height:48px;padding:0 20px;border-radius:6px;display:inline-flex;align-items:center;cursor:pointer}
+button{background:var(--go);color:#15181b;border:0}
+.row a{color:inherit;border:1px solid var(--line);text-decoration:none}
+:focus-visible{outline:3px solid light-dark(#1f4e8c,#8fbcf5);outline-offset:2px}
+.tip{margin:14px 0 0}
+summary{cursor:pointer;padding:12px 0;font-weight:600}
+.review{white-space:pre-wrap;overflow-wrap:anywhere}
+.review a{color:light-dark(#1f4e8c,#8fbcf5)}
+textarea{width:100%;height:200px;font-size:16px;margin-top:14px}
+</style></head><body>
+<header><h1>Letterboxd copies</h1>
+<ol><li>Press <b>Copy review</b>.</li><li>Open the film on Letterboxd, edit your review and paste over the old text.</li><li>Save.</li></ol></header>
+<main id="films"></main>
+<script>{
+const films=/*FILMS*/[];
+const make=(tag,text,parent)=>{const e=document.createElement(tag);if(text)e.textContent=text;parent?.append(e);return e};
+for(const f of films){
+  const s=make('section','',document.getElementById('films'));
+  s.id=f.name;
+  make('h2',`${f.title} (${f.year})`,s);
+  const row=make('div','',s);row.className='row';
+  const b=make('button','Copy review',row);
+  b.onclick=async()=>{
+    try{await navigator.clipboard.writeText(f.text);b.textContent='Copied';setTimeout(()=>b.textContent='Copy review',2000)}
+    catch{let t=s.querySelector('textarea');if(!t){t=document.createElement('textarea');t.readOnly=true;t.setAttribute('aria-label','Review text to copy');t.value=f.text;row.after(t)}t.focus();t.select();b.textContent='Press Ctrl+C or Cmd+C'}
+  };
+  if(f.url){const a=make('a','Open on Letterboxd',row);a.href=f.url;a.target='_blank';a.rel='noopener'}
+  if(f.spoilers)make('p','This one has spoilers, so mark it as containing spoilers on Letterboxd.',s).className='tip';
+  const d=make('details','',s);d.open=films.length===1;
+  make('summary','Preview',d);
+  const r=make('div','',d);r.className='review';r.innerHTML=f.text; // our own text, made by make_letterboxd.py
+}
+}</script></body></html>
