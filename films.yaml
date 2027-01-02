@@ -885,6 +885,7 @@ films:
     letterboxd_url: "https://letterboxd.com/daniel_wipert/film/pillion-2025/"
     backdrop: 5
     still: "img/stills/pillion-2025.jpg"
+    still_top: true
     tmdb_id: 1287141
     director: "Harry Lighton"
     country: "UK / Ireland"
