@@ -68,6 +68,7 @@ Nos. 6 to 1 aren't released yet. Their text is in [films.yaml](../films.yaml).
 
 ## Change log (newest first)
 
+- January 2, 2027, 12:16 p.m. Central: *Pillion* still moved so both heads show.
 - January 2, 2027, 12:12 p.m. Central: *Pillion* republished with Dan's line edit and two Edit Passes.
 - January 2, 2027, 11:05 a.m. Central: *Gail Daughtry and the Celebrity Sex Pass* republished after a full copy edit.
 - January 2, 2027, 10:40 a.m. Central: repetition check on all 15 live essays (*Clayface* and Nos. 20 to 7), using the new rule in the style guide.
